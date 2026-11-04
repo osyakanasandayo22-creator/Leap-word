@@ -1,0 +1,1028 @@
+[
+  {
+    "wordNo": 2101,
+    "word": "cardiologist",
+    "meaning": "心臓専門医",
+    "sentence": "He consulted a (   ).",
+    "jp": "彼は心臓専門医に相談した。",
+    "jpBlank": "彼は(   )に相談した。",
+    "jpAnswer": "心臓専門医"
+  },
+  {
+    "wordNo": 2102,
+    "word": "kidneys",
+    "meaning": "腎臓",
+    "sentence": "The (   ) filter the blood.",
+    "jp": "腎臓は血液をろ過する。",
+    "jpBlank": "(   )は血液をろ過する。",
+    "jpAnswer": "腎臓"
+  },
+  {
+    "wordNo": 2103,
+    "word": "posture",
+    "meaning": "姿勢",
+    "sentence": "Try to maintain good (   ).",
+    "jp": "よい姿勢を保つようにしなさい。",
+    "jpBlank": "よい(   )を保つようにしなさい。",
+    "jpAnswer": "姿勢"
+  },
+  {
+    "wordNo": 2104,
+    "word": "metabolism",
+    "meaning": "新陳代謝",
+    "sentence": "Exercise can raise your (   ).",
+    "jp": "運動は新陳代謝を高めることがある。",
+    "jpBlank": "運動は(   )を高めることがある。",
+    "jpAnswer": "新陳代謝"
+  },
+  {
+    "wordNo": 2105,
+    "word": "famine",
+    "meaning": "飢饉",
+    "sentence": "The country suffered from (   ).",
+    "jp": "その国は飢饉に苦しんだ。",
+    "jpBlank": "その国は(   )に苦しんだ。",
+    "jpAnswer": "飢饉"
+  },
+  {
+    "wordNo": 2106,
+    "word": "riot",
+    "meaning": "暴動",
+    "sentence": "A (   ) broke out in the city.",
+    "jp": "都市で暴動が起きた。",
+    "jpBlank": "都市で(   )が起きた。",
+    "jpAnswer": "暴動"
+  },
+  {
+    "wordNo": 2107,
+    "word": "asylum",
+    "meaning": "亡命",
+    "sentence": "They sought (   ) in a neighboring country.",
+    "jp": "彼らは隣国に亡命を求めた。",
+    "jpBlank": "彼らは隣国に(   )を求めた。",
+    "jpAnswer": "亡命"
+  },
+  {
+    "wordNo": 2108,
+    "word": "workforce",
+    "meaning": "労働力",
+    "sentence": "The company reduced its (   ).",
+    "jp": "その会社は労働力を削減した。",
+    "jpBlank": "その会社は(   )を削減した。",
+    "jpAnswer": "労働力"
+  },
+  {
+    "wordNo": 2109,
+    "word": "prefecture",
+    "meaning": "県",
+    "sentence": "He lives in a northern (   ).",
+    "jp": "彼は北部の県に住んでいる。",
+    "jpBlank": "彼は北部の(   )に住んでいる。",
+    "jpAnswer": "県"
+  },
+  {
+    "wordNo": 2110,
+    "word": "hierarchy",
+    "meaning": "階層構造",
+    "sentence": "The organization has a strict (   ).",
+    "jp": "その組織には厳格な階層構造がある。",
+    "jpBlank": "その組織には厳格な(   )がある。",
+    "jpAnswer": "階層構造"
+  },
+  {
+    "wordNo": 2111,
+    "word": "autonomy",
+    "meaning": "自治権",
+    "sentence": "The region demanded greater (   ).",
+    "jp": "その地域はさらに大きな自治権を求めた。",
+    "jpBlank": "その地域はさらに大きな(   )を求めた。",
+    "jpAnswer": "自治権"
+  },
+  {
+    "wordNo": 2112,
+    "word": "delegation",
+    "meaning": "代表団",
+    "sentence": "A (   ) visited the country.",
+    "jp": "代表団がその国を訪れた。",
+    "jpBlank": "(   )がその国を訪れた。",
+    "jpAnswer": "代表団"
+  },
+  {
+    "wordNo": 2113,
+    "word": "Congress",
+    "meaning": "議会",
+    "sentence": "The bill passed through (   ).",
+    "jp": "法案は議会を通過した。",
+    "jpBlank": "法案は(   )を通過した。",
+    "jpAnswer": "議会"
+  },
+  {
+    "wordNo": 2114,
+    "word": "census",
+    "meaning": "国勢調査",
+    "sentence": "A (   ) is taken every ten years.",
+    "jp": "10年ごとに国勢調査が行われる。",
+    "jpBlank": "10年ごとに(   )が行われる。",
+    "jpAnswer": "国勢調査"
+  },
+  {
+    "wordNo": 2115,
+    "word": "monarch",
+    "meaning": "君主",
+    "sentence": "The country is ruled by a (   ).",
+    "jp": "その国は君主によって統治されている。",
+    "jpBlank": "その国は(   )によって統治されている。",
+    "jpAnswer": "君主"
+  },
+  {
+    "wordNo": 2116,
+    "word": "monopoly",
+    "meaning": "独占",
+    "sentence": "The company has a (   ) on the market.",
+    "jp": "その会社は市場を独占している。",
+    "jpBlank": "その会社は市場を(   )している。",
+    "jpAnswer": "独占"
+  },
+  {
+    "wordNo": 2117,
+    "word": "surplus",
+    "meaning": "黒字",
+    "sentence": "The company reported a (   ).",
+    "jp": "その会社は黒字を報告した。",
+    "jpBlank": "その会社は(   )を報告した。",
+    "jpAnswer": "黒字"
+  },
+  {
+    "wordNo": 2117,
+    "word": "surplus",
+    "meaning": "余剰",
+    "sentence": "We sold the (   ) goods.",
+    "jp": "私たちは余剰の商品を売った。",
+    "jpBlank": "私たちは(   )の商品を売った。",
+    "jpAnswer": "余剰"
+  },
+  {
+    "wordNo": 2118,
+    "word": "expertise",
+    "meaning": "専門的知識",
+    "sentence": "She has (   ) in this field.",
+    "jp": "彼女はこの分野の専門的知識を持っている。",
+    "jpBlank": "彼女はこの分野の(   )を持っている。",
+    "jpAnswer": "専門的知識"
+  },
+  {
+    "wordNo": 2119,
+    "word": "quota",
+    "meaning": "割り当て",
+    "sentence": "We met our monthly (   ).",
+    "jp": "私たちは月間の割り当てを達成した。",
+    "jpBlank": "私たちは月間の(   )を達成した。",
+    "jpAnswer": "割り当て"
+  },
+  {
+    "wordNo": 2120,
+    "word": "subordinate",
+    "meaning": "部下",
+    "sentence": "He is my (   ).",
+    "jp": "彼は私の部下だ。",
+    "jpBlank": "彼は私の(   )だ。",
+    "jpAnswer": "部下"
+  },
+  {
+    "wordNo": 2120,
+    "word": "subordinate",
+    "meaning": "下位の",
+    "sentence": "Their needs are (   ) to ours.",
+    "jp": "彼らの要求は私たちの要求より下位のものだ。",
+    "jpBlank": "彼らの要求は私たちの要求より(   )ものだ。",
+    "jpAnswer": "下位の"
+  },
+  {
+    "wordNo": 2121,
+    "word": "warehouse",
+    "meaning": "倉庫",
+    "sentence": "The goods are stored in a (   ).",
+    "jp": "商品は倉庫に保管されている。",
+    "jpBlank": "商品は(   )に保管されている。",
+    "jpAnswer": "倉庫"
+  },
+  {
+    "wordNo": 2122,
+    "word": "peasants",
+    "meaning": "小作農",
+    "sentence": "The land was cultivated by (   ).",
+    "jp": "土地は小作農によって耕作されていた。",
+    "jpBlank": "土地は(   )によって耕作されていた。",
+    "jpAnswer": "小作農"
+  },
+  {
+    "wordNo": 2123,
+    "word": "correlation",
+    "meaning": "相関関係",
+    "sentence": "There is a (   ) between the two factors.",
+    "jp": "2つの要因の間には相関関係がある。",
+    "jpBlank": "2つの要因の間には(   )がある。",
+    "jpAnswer": "相関関係"
+  },
+  {
+    "wordNo": 2124,
+    "word": "asymmetry",
+    "meaning": "非対称",
+    "sentence": "The design is characterized by (   ).",
+    "jp": "そのデザインは非対称を特徴としている。",
+    "jpBlank": "そのデザインは(   )を特徴としている。",
+    "jpAnswer": "非対称"
+  },
+  {
+    "wordNo": 2125,
+    "word": "disparity",
+    "meaning": "格差",
+    "sentence": "We must reduce the (   ) between rich and poor.",
+    "jp": "私たちは貧富の格差を減らさなければならない。",
+    "jpBlank": "私たちは貧富の(   )を減らさなければならない。",
+    "jpAnswer": "格差"
+  },
+  {
+    "wordNo": 2126,
+    "word": "divergence",
+    "meaning": "乖離",
+    "sentence": "There is a (   ) between ideal and reality.",
+    "jp": "理想と現実の間には乖離がある。",
+    "jpBlank": "理想と現実の間には(   )がある。",
+    "jpAnswer": "乖離"
+  },
+  {
+    "wordNo": 2127,
+    "word": "clash",
+    "meaning": "衝突",
+    "sentence": "There was a (   ) between the two groups.",
+    "jp": "2つの集団の間に衝突があった。",
+    "jpBlank": "2つの集団の間に(   )があった。",
+    "jpAnswer": "衝突"
+  },
+  {
+    "wordNo": 2127,
+    "word": "clash",
+    "meaning": "衝突する",
+    "sentence": "Their opinions (   ) with ours.",
+    "jp": "彼らの意見は私たちの意見と衝突する。",
+    "jpBlank": "彼らの意見は私たちの意見と(   )。",
+    "jpAnswer": "衝突する"
+  },
+  {
+    "wordNo": 2128,
+    "word": "persecution",
+    "meaning": "迫害",
+    "sentence": "They fled religious (   ).",
+    "jp": "彼らは宗教的な迫害から逃れた。",
+    "jpBlank": "彼らは宗教的な(   )から逃れた。",
+    "jpAnswer": "迫害"
+  },
+  {
+    "wordNo": 2129,
+    "word": "genocide",
+    "meaning": "大量虐殺",
+    "sentence": "The museum records the history of (   ).",
+    "jp": "その博物館は大量虐殺の歴史を記録している。",
+    "jpBlank": "その博物館は(   )の歴史を記録している。",
+    "jpAnswer": "大量虐殺"
+  },
+  {
+    "wordNo": 2130,
+    "word": "atrocities",
+    "meaning": "残虐行為",
+    "sentence": "They committed (   ) against civilians.",
+    "jp": "彼らは民間人に対して残虐行為を行った。",
+    "jpBlank": "彼らは民間人に対して(   )を行った。",
+    "jpAnswer": "残虐行為"
+  },
+  {
+    "wordNo": 2131,
+    "word": "bribe",
+    "meaning": "賄賂",
+    "sentence": "The official accepted a (   ).",
+    "jp": "役人は賄賂を受け取った。",
+    "jpBlank": "役人は(   )を受け取った。",
+    "jpAnswer": "賄賂"
+  },
+  {
+    "wordNo": 2132,
+    "word": "culprit",
+    "meaning": "犯人",
+    "sentence": "The police found the real (   ).",
+    "jp": "警察は本当の犯人を見つけた。",
+    "jpBlank": "警察は本当の(   )を見つけた。",
+    "jpAnswer": "犯人"
+  },
+  {
+    "wordNo": 2132,
+    "word": "culprit",
+    "meaning": "元凶",
+    "sentence": "Stress may be the (   ).",
+    "jp": "ストレスが元凶かもしれない。",
+    "jpBlank": "ストレスが(   )かもしれない。",
+    "jpAnswer": "元凶"
+  },
+  {
+    "wordNo": 2133,
+    "word": "hostage",
+    "meaning": "人質",
+    "sentence": "They held him (   ).",
+    "jp": "彼らは彼を人質に取った。",
+    "jpBlank": "彼らは彼を(   )に取った。",
+    "jpAnswer": "人質"
+  },
+  {
+    "wordNo": 2134,
+    "word": "conspiracy",
+    "meaning": "陰謀",
+    "sentence": "They uncovered a (   ).",
+    "jp": "彼らは陰謀を暴いた。",
+    "jpBlank": "彼らは(   )を暴いた。",
+    "jpAnswer": "陰謀"
+  },
+  {
+    "wordNo": 2135,
+    "word": "peril",
+    "meaning": "危機",
+    "sentence": "The travelers were in great (   ).",
+    "jp": "旅行者たちは大きな危機にあった。",
+    "jpBlank": "旅行者たちは大きな(   )にあった。",
+    "jpAnswer": "危機"
+  },
+  {
+    "wordNo": 2136,
+    "word": "pitfall",
+    "meaning": "落とし穴",
+    "sentence": "We must avoid this (   ).",
+    "jp": "私たちはこの落とし穴を避けなければならない。",
+    "jpBlank": "私たちはこの(   )を避けなければならない。",
+    "jpAnswer": "落とし穴"
+  },
+  {
+    "wordNo": 2137,
+    "word": "itinerary",
+    "meaning": "旅程",
+    "sentence": "Please check the travel (   ).",
+    "jp": "旅行の旅程を確認してください。",
+    "jpBlank": "旅行の(   )を確認してください。",
+    "jpAnswer": "旅程"
+  },
+  {
+    "wordNo": 2138,
+    "word": "upheaval",
+    "meaning": "大変動",
+    "sentence": "The country experienced a political (   ).",
+    "jp": "その国は政治的な大変動を経験した。",
+    "jpBlank": "その国は政治的な(   )を経験した。",
+    "jpAnswer": "大変動"
+  },
+  {
+    "wordNo": 2139,
+    "word": "commencement",
+    "meaning": "開始",
+    "sentence": "The (   ) of the project was delayed.",
+    "jp": "計画の開始が遅れた。",
+    "jpBlank": "計画の(   )が遅れた。",
+    "jpAnswer": "開始"
+  },
+  {
+    "wordNo": 2139,
+    "word": "commencement",
+    "meaning": "卒業式",
+    "sentence": "She attended her son's (   ).",
+    "jp": "彼女は息子の卒業式に出席した。",
+    "jpBlank": "彼女は息子の(   )に出席した。",
+    "jpAnswer": "卒業式"
+  },
+  {
+    "wordNo": 2140,
+    "word": "threshold",
+    "meaning": "始まり",
+    "sentence": "We are at the (   ) of a new era.",
+    "jp": "私たちは新時代の始まりにいる。",
+    "jpBlank": "私たちは新時代の(   )にいる。",
+    "jpAnswer": "始まり"
+  },
+  {
+    "wordNo": 2141,
+    "word": "onset",
+    "meaning": "始まり",
+    "sentence": "The (   ) of the disease was sudden.",
+    "jp": "病気の始まりは突然だった。",
+    "jpBlank": "病気の(   )は突然だった。",
+    "jpAnswer": "始まり"
+  },
+  {
+    "wordNo": 2142,
+    "word": "momentum",
+    "meaning": "勢い",
+    "sentence": "The movement is gaining (   ).",
+    "jp": "その運動は勢いを増している。",
+    "jpBlank": "その運動は(   )を増している。",
+    "jpAnswer": "勢い"
+  },
+  {
+    "wordNo": 2143,
+    "word": "deterrent",
+    "meaning": "抑止力となるもの",
+    "sentence": "The law acts as a (   ) to crime.",
+    "jp": "その法律は犯罪の抑止力となるものとして働く。",
+    "jpBlank": "その法律は犯罪の(   )として働く。",
+    "jpAnswer": "抑止力となるもの"
+  },
+  {
+    "wordNo": 2144,
+    "word": "geometry",
+    "meaning": "幾何学",
+    "sentence": "She studies (   ).",
+    "jp": "彼女は幾何学を学んでいる。",
+    "jpBlank": "彼女は(   )を学んでいる。",
+    "jpAnswer": "幾何学"
+  },
+  {
+    "wordNo": 2145,
+    "word": "anthropologist",
+    "meaning": "人類学者",
+    "sentence": "An (   ) studied their culture.",
+    "jp": "人類学者が彼らの文化を研究した。",
+    "jpBlank": "(   )が彼らの文化を研究した。",
+    "jpAnswer": "人類学者"
+  },
+  {
+    "wordNo": 2146,
+    "word": "internship",
+    "meaning": "実務研修",
+    "sentence": "He completed a six-month (   ).",
+    "jp": "彼は半年間の実務研修を終えた。",
+    "jpBlank": "彼は半年間の(   )を終えた。",
+    "jpAnswer": "実務研修"
+  },
+  {
+    "wordNo": 2147,
+    "word": "paradigm",
+    "meaning": "理論的枠組み",
+    "sentence": "The discovery changed the scientific (   ).",
+    "jp": "その発見は科学の理論的枠組みを変えた。",
+    "jpBlank": "その発見は科学の(   )を変えた。",
+    "jpAnswer": "理論的枠組み"
+  },
+  {
+    "wordNo": 2148,
+    "word": "altruism",
+    "meaning": "利他主義",
+    "sentence": "Her actions show true (   ).",
+    "jp": "彼女の行動は真の利他主義を示している。",
+    "jpBlank": "彼女の行動は真の(   )を示している。",
+    "jpAnswer": "利他主義"
+  },
+  {
+    "wordNo": 2149,
+    "word": "claustrophobia",
+    "meaning": "閉所恐怖症",
+    "sentence": "He has (   ).",
+    "jp": "彼は閉所恐怖症だ。",
+    "jpBlank": "彼は(   )だ。",
+    "jpAnswer": "閉所恐怖症"
+  },
+  {
+    "wordNo": 2150,
+    "word": "Antarctic",
+    "meaning": "南極地方",
+    "sentence": "They explored the (   ).",
+    "jp": "彼らは南極地方を探検した。",
+    "jpBlank": "彼らは(   )を探検した。",
+    "jpAnswer": "南極地方"
+  },
+  {
+    "wordNo": 2151,
+    "word": "latitude",
+    "meaning": "緯度",
+    "sentence": "The city lies at a high (   ).",
+    "jp": "その都市は高い緯度に位置する。",
+    "jpBlank": "その都市は高い(   )に位置する。",
+    "jpAnswer": "緯度"
+  },
+  {
+    "wordNo": 2152,
+    "word": "odor",
+    "meaning": "臭い",
+    "sentence": "There was an unpleasant (   ).",
+    "jp": "不快な臭いがした。",
+    "jpBlank": "不快な(   )がした。",
+    "jpAnswer": "臭い"
+  },
+  {
+    "wordNo": 2153,
+    "word": "meadow",
+    "meaning": "牧草地",
+    "sentence": "Cows grazed in the (   ).",
+    "jp": "牛が牧草地で草を食べていた。",
+    "jpBlank": "牛が(   )で草を食べていた。",
+    "jpAnswer": "牧草地"
+  },
+  {
+    "wordNo": 2154,
+    "word": "calamity",
+    "meaning": "大きな災害",
+    "sentence": "The war was a (   ).",
+    "jp": "戦争は大きな災害だった。",
+    "jpBlank": "戦争は(   )だった。",
+    "jpAnswer": "大きな災害"
+  },
+  {
+    "wordNo": 2155,
+    "word": "precipitation",
+    "meaning": "降水量",
+    "sentence": "Annual (   ) is increasing.",
+    "jp": "年間降水量が増えている。",
+    "jpBlank": "年間(   )が増えている。",
+    "jpAnswer": "降水量"
+  },
+  {
+    "wordNo": 2156,
+    "word": "meteor",
+    "meaning": "流星",
+    "sentence": "A (   ) crossed the night sky.",
+    "jp": "流星が夜空を横切った。",
+    "jpBlank": "(   )が夜空を横切った。",
+    "jpAnswer": "流星"
+  },
+  {
+    "wordNo": 2157,
+    "word": "asteroid",
+    "meaning": "小惑星",
+    "sentence": "An (   ) passed near Earth.",
+    "jp": "小惑星が地球の近くを通過した。",
+    "jpBlank": "(   )が地球の近くを通過した。",
+    "jpAnswer": "小惑星"
+  },
+  {
+    "wordNo": 2158,
+    "word": "eclipse",
+    "meaning": "食",
+    "sentence": "We observed a solar (   ).",
+    "jp": "私たちは日食を観測した。",
+    "jpBlank": "私たちは日(   )を観測した。",
+    "jpAnswer": "食"
+  },
+  {
+    "wordNo": 2159,
+    "word": "glacier",
+    "meaning": "氷河",
+    "sentence": "The (   ) is melting.",
+    "jp": "氷河が解けている。",
+    "jpBlank": "(   )が解けている。",
+    "jpAnswer": "氷河"
+  },
+  {
+    "wordNo": 2160,
+    "word": "peninsula",
+    "meaning": "半島",
+    "sentence": "They live on a (   ).",
+    "jp": "彼らは半島に住んでいる。",
+    "jpBlank": "彼らは(   )に住んでいる。",
+    "jpAnswer": "半島"
+  },
+  {
+    "wordNo": 2161,
+    "word": "Hemisphere",
+    "meaning": "半球",
+    "sentence": "Japan is in the Northern (   ).",
+    "jp": "日本は北半球にある。",
+    "jpBlank": "日本は北(   )にある。",
+    "jpAnswer": "半球"
+  },
+  {
+    "wordNo": 2162,
+    "word": "lump",
+    "meaning": "塊",
+    "sentence": "He found a (   ) of coal.",
+    "jp": "彼は石炭の塊を見つけた。",
+    "jpBlank": "彼は石炭の(   )を見つけた。",
+    "jpAnswer": "塊"
+  },
+  {
+    "wordNo": 2162,
+    "word": "lump",
+    "meaning": "しこり",
+    "sentence": "She discovered a (   ) in her neck.",
+    "jp": "彼女は首にしこりを見つけた。",
+    "jpBlank": "彼女は首に(   )を見つけた。",
+    "jpAnswer": "しこり"
+  },
+  {
+    "wordNo": 2162,
+    "word": "lumped",
+    "meaning": "ひとまとめにした",
+    "sentence": "They (   ) the costs together.",
+    "jp": "彼らは費用をひとまとめにした。",
+    "jpBlank": "彼らは費用を(   )。",
+    "jpAnswer": "ひとまとめにした"
+  },
+  {
+    "wordNo": 2163,
+    "word": "cluster",
+    "meaning": "集団",
+    "sentence": "A (   ) of stars was visible.",
+    "jp": "星の集団が見えた。",
+    "jpBlank": "星の(   )が見えた。",
+    "jpAnswer": "集団"
+  },
+  {
+    "wordNo": 2164,
+    "word": "offspring",
+    "meaning": "子",
+    "sentence": "The bird feeds its (   ).",
+    "jp": "その鳥は子に餌を与える。",
+    "jpBlank": "その鳥は(   )に餌を与える。",
+    "jpAnswer": "子"
+  },
+  {
+    "wordNo": 2165,
+    "word": "livestock",
+    "meaning": "家畜",
+    "sentence": "They raise (   ).",
+    "jp": "彼らは家畜を飼っている。",
+    "jpBlank": "彼らは(   )を飼っている。",
+    "jpAnswer": "家畜"
+  },
+  {
+    "wordNo": 2166,
+    "word": "carnivore",
+    "meaning": "肉食動物",
+    "sentence": "A lion is a (   ).",
+    "jp": "ライオンは肉食動物だ。",
+    "jpBlank": "ライオンは(   )だ。",
+    "jpAnswer": "肉食動物"
+  },
+  {
+    "wordNo": 2167,
+    "word": "vertebrates",
+    "meaning": "脊椎動物",
+    "sentence": "Fish are (   ).",
+    "jp": "魚は脊椎動物だ。",
+    "jpBlank": "魚は(   )だ。",
+    "jpAnswer": "脊椎動物"
+  },
+  {
+    "wordNo": 2167,
+    "word": "vertebrate",
+    "meaning": "脊椎動物の",
+    "sentence": "She studies (   ) anatomy.",
+    "jp": "彼女は脊椎動物の構造を研究している。",
+    "jpBlank": "彼女は(   )構造を研究している。",
+    "jpAnswer": "脊椎動物の"
+  },
+  {
+    "wordNo": 2168,
+    "word": "primates",
+    "meaning": "霊長類",
+    "sentence": "Many (   ) live in trees.",
+    "jp": "多くの霊長類は木の上で生活する。",
+    "jpBlank": "多くの(   )は木の上で生活する。",
+    "jpAnswer": "霊長類"
+  },
+  {
+    "wordNo": 2169,
+    "word": "parasite",
+    "meaning": "寄生虫",
+    "sentence": "The fish was infected with a (   ).",
+    "jp": "その魚には寄生虫が寄生していた。",
+    "jpBlank": "その魚には(   )が寄生していた。",
+    "jpAnswer": "寄生虫"
+  },
+  {
+    "wordNo": 2170,
+    "word": "cortex",
+    "meaning": "皮質",
+    "sentence": "The cerebral (   ) processes information.",
+    "jp": "大脳皮質は情報を処理する。",
+    "jpBlank": "大脳(   )は情報を処理する。",
+    "jpAnswer": "皮質"
+  },
+  {
+    "wordNo": 2171,
+    "word": "siblings",
+    "meaning": "兄弟姉妹",
+    "sentence": "I have three (   ).",
+    "jp": "私には3人の兄弟姉妹がいる。",
+    "jpBlank": "私には3人の(   )がいる。",
+    "jpAnswer": "兄弟姉妹"
+  },
+  {
+    "wordNo": 2172,
+    "word": "extrovert",
+    "meaning": "外向的な人",
+    "sentence": "She is an (   ).",
+    "jp": "彼女は外向的な人だ。",
+    "jpBlank": "彼女は(   )だ。",
+    "jpAnswer": "外向的な人"
+  },
+  {
+    "wordNo": 2173,
+    "word": "stigma",
+    "meaning": "汚名",
+    "sentence": "There is still a (   ) attached to the illness.",
+    "jp": "その病気にはまだ汚名が伴っている。",
+    "jpBlank": "その病気にはまだ(   )が伴っている。",
+    "jpAnswer": "汚名"
+  },
+  {
+    "wordNo": 2174,
+    "word": "plight",
+    "meaning": "窮状",
+    "sentence": "We must help children in this (   ).",
+    "jp": "この窮状にある子どもたちを助けなければならない。",
+    "jpBlank": "この(   )にある子どもたちを助けなければならない。",
+    "jpAnswer": "窮状"
+  },
+  {
+    "wordNo": 2175,
+    "word": "turmoil",
+    "meaning": "混乱",
+    "sentence": "The country was thrown into (   ).",
+    "jp": "その国は混乱に陥った。",
+    "jpBlank": "その国は(   )に陥った。",
+    "jpAnswer": "混乱"
+  },
+  {
+    "wordNo": 2176,
+    "word": "fallacy",
+    "meaning": "誤謬",
+    "sentence": "That argument is based on a (   ).",
+    "jp": "その議論は誤謬に基づいている。",
+    "jpBlank": "その議論は(   )に基づいている。",
+    "jpAnswer": "誤謬"
+  },
+  {
+    "wordNo": 2177,
+    "word": "loophole",
+    "meaning": "抜け穴",
+    "sentence": "They found a (   ) in the law.",
+    "jp": "彼らは法律の抜け穴を見つけた。",
+    "jpBlank": "彼らは法律の(   )を見つけた。",
+    "jpAnswer": "抜け穴"
+  },
+  {
+    "wordNo": 2178,
+    "word": "congestion",
+    "meaning": "渋滞",
+    "sentence": "Traffic (   ) is a serious problem.",
+    "jp": "交通渋滞は深刻な問題だ。",
+    "jpBlank": "交通(   )は深刻な問題だ。",
+    "jpAnswer": "渋滞"
+  },
+  {
+    "wordNo": 2179,
+    "word": "vacuum",
+    "meaning": "空白",
+    "sentence": "There was a political (   ).",
+    "jp": "政治的な空白があった。",
+    "jpBlank": "政治的な(   )があった。",
+    "jpAnswer": "空白"
+  },
+  {
+    "wordNo": 2179,
+    "word": "vacuum",
+    "meaning": "掃除機をかけて",
+    "sentence": "Please (   ) the carpet.",
+    "jp": "カーペットに掃除機をかけてください。",
+    "jpBlank": "カーペットに(   )ください。",
+    "jpAnswer": "掃除機をかけて"
+  },
+  {
+    "wordNo": 2180,
+    "word": "digit",
+    "meaning": "桁",
+    "sentence": "Write a seven-(   ) number.",
+    "jp": "7桁の数字を書きなさい。",
+    "jpBlank": "7(   )の数字を書きなさい。",
+    "jpAnswer": "桁"
+  },
+  {
+    "wordNo": 2181,
+    "word": "bulk",
+    "meaning": "大半",
+    "sentence": "The (   ) of the work is finished.",
+    "jp": "仕事の大半は終わっている。",
+    "jpBlank": "仕事の(   )は終わっている。",
+    "jpAnswer": "大半"
+  },
+  {
+    "wordNo": 2182,
+    "word": "longevity",
+    "meaning": "長寿",
+    "sentence": "Her family is known for its (   ).",
+    "jp": "彼女の家族は長寿で知られている。",
+    "jpBlank": "彼女の家族は(   )で知られている。",
+    "jpAnswer": "長寿"
+  },
+  {
+    "wordNo": 2183,
+    "word": "detour",
+    "meaning": "回り道",
+    "sentence": "We made a (   ).",
+    "jp": "私たちは回り道をした。",
+    "jpBlank": "私たちは(   )をした。",
+    "jpAnswer": "回り道"
+  },
+  {
+    "wordNo": 2184,
+    "word": "sewage",
+    "meaning": "下水",
+    "sentence": "The river was polluted by (   ).",
+    "jp": "川は下水によって汚染された。",
+    "jpBlank": "川は(   )によって汚染された。",
+    "jpAnswer": "下水"
+  },
+  {
+    "wordNo": 2185,
+    "word": "landfill",
+    "meaning": "埋め立て地",
+    "sentence": "The waste was sent to (   ).",
+    "jp": "廃棄物は埋め立て地に送られた。",
+    "jpBlank": "廃棄物は(   )に送られた。",
+    "jpAnswer": "埋め立て地"
+  },
+  {
+    "wordNo": 2186,
+    "word": "appliances",
+    "meaning": "器具",
+    "sentence": "The shop sells household (   ).",
+    "jp": "その店は家庭用器具を売っている。",
+    "jpBlank": "その店は家庭用(   )を売っている。",
+    "jpAnswer": "器具"
+  },
+  {
+    "wordNo": 2187,
+    "word": "cuisine",
+    "meaning": "料理",
+    "sentence": "I enjoy Spanish (   ).",
+    "jp": "私はスペイン料理を楽しむ。",
+    "jpBlank": "私はスペイン(   )を楽しむ。",
+    "jpAnswer": "料理"
+  },
+  {
+    "wordNo": 2188,
+    "word": "beverage",
+    "meaning": "飲料",
+    "sentence": "Tea is a popular (   ).",
+    "jp": "茶は人気のある飲料だ。",
+    "jpBlank": "茶は人気のある(   )だ。",
+    "jpAnswer": "飲料"
+  },
+  {
+    "wordNo": 2189,
+    "word": "staple",
+    "meaning": "主要産物",
+    "sentence": "Rice is a (   ) in Japan.",
+    "jp": "米は日本の主要産物だ。",
+    "jpBlank": "米は日本の(   )だ。",
+    "jpAnswer": "主要産物"
+  },
+  {
+    "wordNo": 2189,
+    "word": "staple",
+    "meaning": "主要な",
+    "sentence": "Rice is a (   ) food in Japan.",
+    "jp": "米は日本の主要な食料だ。",
+    "jpBlank": "米は日本の(   )食料だ。",
+    "jpAnswer": "主要な"
+  },
+  {
+    "wordNo": 2190,
+    "word": "scenarios",
+    "meaning": "筋書き",
+    "sentence": "We considered several possible (   ).",
+    "jp": "私たちはいくつかの考えられる筋書きを検討した。",
+    "jpBlank": "私たちはいくつかの考えられる(   )を検討した。",
+    "jpAnswer": "筋書き"
+  },
+  {
+    "wordNo": 2191,
+    "word": "autograph",
+    "meaning": "サイン",
+    "sentence": "She asked for his (   ).",
+    "jp": "彼女は彼のサインを求めた。",
+    "jpBlank": "彼女は彼の(   )を求めた。",
+    "jpAnswer": "サイン"
+  },
+  {
+    "wordNo": 2192,
+    "word": "archives",
+    "meaning": "公文書保管所",
+    "sentence": "We searched the national (   ).",
+    "jp": "私たちは国立の公文書保管所を調べた。",
+    "jpBlank": "私たちは国立の(   )を調べた。",
+    "jpAnswer": "公文書保管所"
+  },
+  {
+    "wordNo": 2192,
+    "word": "archive",
+    "meaning": "記録文書",
+    "sentence": "The (   ) contains old letters.",
+    "jp": "その記録文書には古い手紙が含まれている。",
+    "jpBlank": "その(   )には古い手紙が含まれている。",
+    "jpAnswer": "記録文書"
+  },
+  {
+    "wordNo": 2193,
+    "word": "rhetoric",
+    "meaning": "修辞法",
+    "sentence": "He studied classical (   ).",
+    "jp": "彼は古典の修辞法を学んだ。",
+    "jpBlank": "彼は古典の(   )を学んだ。",
+    "jpAnswer": "修辞法"
+  },
+  {
+    "wordNo": 2193,
+    "word": "rhetorical",
+    "meaning": "修辞的な",
+    "sentence": "She asked a (   ) question.",
+    "jp": "彼女は修辞的な質問をした。",
+    "jpBlank": "彼女は(   )質問をした。",
+    "jpAnswer": "修辞的な"
+  },
+  {
+    "wordNo": 2194,
+    "word": "connotation",
+    "meaning": "含意",
+    "sentence": "The word has a negative (   ).",
+    "jp": "その単語には否定的な含意がある。",
+    "jpBlank": "その単語には否定的な(   )がある。",
+    "jpAnswer": "含意"
+  },
+  {
+    "wordNo": 2195,
+    "word": "anecdote",
+    "meaning": "逸話",
+    "sentence": "He told an amusing (   ).",
+    "jp": "彼は面白い逸話を語った。",
+    "jpBlank": "彼は面白い(   )を語った。",
+    "jpAnswer": "逸話"
+  },
+  {
+    "wordNo": 2196,
+    "word": "Lord",
+    "meaning": "神",
+    "sentence": "They prayed to the (   ).",
+    "jp": "彼らは神に祈った。",
+    "jpBlank": "彼らは(   )に祈った。",
+    "jpAnswer": "神"
+  },
+  {
+    "wordNo": 2196,
+    "word": "lord",
+    "meaning": "領主",
+    "sentence": "The castle belonged to a (   ).",
+    "jp": "その城は領主のものだった。",
+    "jpBlank": "その城は(   )のものだった。",
+    "jpAnswer": "領主"
+  },
+  {
+    "wordNo": 2197,
+    "word": "saint",
+    "meaning": "聖人",
+    "sentence": "He was declared a (   ).",
+    "jp": "彼は聖人と認められた。",
+    "jpBlank": "彼は(   )と認められた。",
+    "jpAnswer": "聖人"
+  },
+  {
+    "wordNo": 2197,
+    "word": "saint",
+    "meaning": "高徳の人",
+    "sentence": "She is a (   ) to help so patiently.",
+    "jp": "あれほど辛抱強く助けてくれるとは、彼女は高徳の人だ。",
+    "jpBlank": "あれほど辛抱強く助けてくれるとは、彼女は(   )だ。",
+    "jpAnswer": "高徳の人"
+  },
+  {
+    "wordNo": 2198,
+    "word": "prophet",
+    "meaning": "預言者",
+    "sentence": "The (   ) spoke to the people.",
+    "jp": "預言者は人々に語りかけた。",
+    "jpBlank": "(   )は人々に語りかけた。",
+    "jpAnswer": "預言者"
+  },
+  {
+    "wordNo": 2199,
+    "word": "pilgrims",
+    "meaning": "巡礼者",
+    "sentence": "The (   ) traveled to a holy place.",
+    "jp": "巡礼者たちは聖地へ旅した。",
+    "jpBlank": "(   )たちは聖地へ旅した。",
+    "jpAnswer": "巡礼者"
+  },
+  {
+    "wordNo": 2200,
+    "word": "salvation",
+    "meaning": "救済",
+    "sentence": "They prayed for (   ).",
+    "jp": "彼らは救済を求めて祈った。",
+    "jpBlank": "彼らは(   )を求めて祈った。",
+    "jpAnswer": "救済"
+  }
+]

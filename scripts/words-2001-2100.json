@@ -1,0 +1,1109 @@
+[
+  {
+    "wordNo": 2001,
+    "word": "roam",
+    "meaning": "歩き回る",
+    "sentence": "Wild animals (   ) freely here.",
+    "jp": "野生動物がここでは自由に歩き回る。",
+    "jpBlank": "野生動物がここでは自由に(   )。",
+    "jpAnswer": "歩き回る"
+  },
+  {
+    "wordNo": 2002,
+    "word": "stroll",
+    "meaning": "散策する",
+    "sentence": "We (   ) along the river.",
+    "jp": "私たちは川沿いを散策する。",
+    "jpBlank": "私たちは川沿いを(   )。",
+    "jpAnswer": "散策する"
+  },
+  {
+    "wordNo": 2003,
+    "word": "circulates",
+    "meaning": "循環する",
+    "sentence": "Blood (   ) through the body.",
+    "jp": "血液は体内を循環する。",
+    "jpBlank": "血液は体内を(   )。",
+    "jpAnswer": "循環する"
+  },
+  {
+    "wordNo": 2003,
+    "word": "circulates",
+    "meaning": "循環させる",
+    "sentence": "The pump (   ) hot water.",
+    "jp": "そのポンプは温水を循環させる。",
+    "jpBlank": "そのポンプは温水を(   )。",
+    "jpAnswer": "循環させる"
+  },
+  {
+    "wordNo": 2004,
+    "word": "wane",
+    "meaning": "衰え",
+    "sentence": "His popularity began to (   ).",
+    "jp": "彼の人気は衰え始めた。",
+    "jpBlank": "彼の人気は(   )始めた。",
+    "jpAnswer": "衰え"
+  },
+  {
+    "wordNo": 2005,
+    "word": "deteriorate",
+    "meaning": "悪化し",
+    "sentence": "Water quality continues to (   ).",
+    "jp": "水質は悪化し続けている。",
+    "jpBlank": "水質は(   )続けている。",
+    "jpAnswer": "悪化し"
+  },
+  {
+    "wordNo": 2006,
+    "word": "plunged",
+    "meaning": "突っ込んだ",
+    "sentence": "The car (   ) into the river.",
+    "jp": "車が川に突っ込んだ。",
+    "jpBlank": "車が川に(   )。",
+    "jpAnswer": "突っ込んだ"
+  },
+  {
+    "wordNo": 2006,
+    "word": "plunged",
+    "meaning": "突っ込んだ",
+    "sentence": "She (   ) her hand into the water.",
+    "jp": "彼女は水に手を突っ込んだ。",
+    "jpBlank": "彼女は水に手を(   )。",
+    "jpAnswer": "突っ込んだ"
+  },
+  {
+    "wordNo": 2007,
+    "word": "backfired",
+    "meaning": "裏目に出た",
+    "sentence": "Our new policy (   ).",
+    "jp": "私たちの新しい方針は裏目に出た。",
+    "jpBlank": "私たちの新しい方針は(   )。",
+    "jpAnswer": "裏目に出た"
+  },
+  {
+    "wordNo": 2008,
+    "word": "cram",
+    "meaning": "詰め込み勉強をする",
+    "sentence": "I (   ) for exams.",
+    "jp": "私は試験のために詰め込み勉強をする。",
+    "jpBlank": "私は試験のために(   )。",
+    "jpAnswer": "詰め込み勉強をする"
+  },
+  {
+    "wordNo": 2008,
+    "word": "crammed",
+    "meaning": "詰め込んだ",
+    "sentence": "She (   ) books into her bag.",
+    "jp": "彼女はかばんに本を詰め込んだ。",
+    "jpBlank": "彼女はかばんに本を(   )。",
+    "jpAnswer": "詰め込んだ"
+  },
+  {
+    "wordNo": 2009,
+    "word": "speculate",
+    "meaning": "推測する",
+    "sentence": "We can only (   ) about the future.",
+    "jp": "私たちは未来について推測することしかできない。",
+    "jpBlank": "私たちは未来について(   )ことしかできない。",
+    "jpAnswer": "推測する"
+  },
+  {
+    "wordNo": 2009,
+    "word": "speculates",
+    "meaning": "投機する",
+    "sentence": "He (   ) in stocks.",
+    "jp": "彼は株に投機する。",
+    "jpBlank": "彼は株に(   )。",
+    "jpAnswer": "投機する"
+  },
+  {
+    "wordNo": 2010,
+    "word": "evaporates",
+    "meaning": "蒸発する",
+    "sentence": "Water (   ) when heated.",
+    "jp": "水は熱せられると蒸発する。",
+    "jpBlank": "水は熱せられると(   )。",
+    "jpAnswer": "蒸発する"
+  },
+  {
+    "wordNo": 2011,
+    "word": "vomited",
+    "meaning": "吐いた",
+    "sentence": "I felt sick and (   ).",
+    "jp": "私は気分が悪くなって吐いた。",
+    "jpBlank": "私は気分が悪くなって(   )。",
+    "jpAnswer": "吐いた"
+  },
+  {
+    "wordNo": 2011,
+    "word": "vomited",
+    "meaning": "吐いた",
+    "sentence": "He (   ) everything he had eaten.",
+    "jp": "彼は食べたものをすべて吐いた。",
+    "jpBlank": "彼は食べたものをすべて(   )。",
+    "jpAnswer": "吐いた"
+  },
+  {
+    "wordNo": 2012,
+    "word": "frowned",
+    "meaning": "眉をひそめた",
+    "sentence": "She (   ) at his behavior.",
+    "jp": "彼女は彼の振る舞いに眉をひそめた。",
+    "jpBlank": "彼女は彼の振る舞いに(   )。",
+    "jpAnswer": "眉をひそめた"
+  },
+  {
+    "wordNo": 2013,
+    "word": "hatched",
+    "meaning": "かえった",
+    "sentence": "The chicks (   ) this morning.",
+    "jp": "ひなは今朝かえった。",
+    "jpBlank": "ひなは今朝(   )。",
+    "jpAnswer": "かえった"
+  },
+  {
+    "wordNo": 2013,
+    "word": "hatched",
+    "meaning": "かえした",
+    "sentence": "The hen (   ) the eggs.",
+    "jp": "雌鶏が卵をかえした。",
+    "jpBlank": "雌鶏が卵を(   )。",
+    "jpAnswer": "かえした"
+  },
+  {
+    "wordNo": 2013,
+    "word": "hatched",
+    "meaning": "立てた",
+    "sentence": "They (   ) a secret plan.",
+    "jp": "彼らは秘密の計画を立てた。",
+    "jpBlank": "彼らは秘密の計画を(   )。",
+    "jpAnswer": "立てた"
+  },
+  {
+    "wordNo": 2014,
+    "word": "clung",
+    "meaning": "しがみついた",
+    "sentence": "The child (   ) to his mother.",
+    "jp": "子どもは母親にしがみついた。",
+    "jpBlank": "子どもは母親に(   )。",
+    "jpAnswer": "しがみついた"
+  },
+  {
+    "wordNo": 2015,
+    "word": "adhere",
+    "meaning": "忠実に従う",
+    "sentence": "We (   ) to our principles.",
+    "jp": "私たちは自分たちの原則に忠実に従う。",
+    "jpBlank": "私たちは自分たちの原則に(   )。",
+    "jpAnswer": "忠実に従う"
+  },
+  {
+    "wordNo": 2016,
+    "word": "collaborate",
+    "meaning": "共同して働く",
+    "sentence": "Scientists (   ) to develop a vaccine.",
+    "jp": "科学者たちはワクチン開発のために共同して働く。",
+    "jpBlank": "科学者たちはワクチン開発のために(   )。",
+    "jpAnswer": "共同して働く"
+  },
+  {
+    "wordNo": 2017,
+    "word": "lag",
+    "meaning": "遅れている",
+    "sentence": "We (   ) behind other countries.",
+    "jp": "私たちはほかの国に遅れている。",
+    "jpBlank": "私たちはほかの国に(   )。",
+    "jpAnswer": "遅れている"
+  },
+  {
+    "wordNo": 2018,
+    "word": "caters",
+    "meaning": "要望に応える",
+    "sentence": "This hotel (   ) for tourists.",
+    "jp": "このホテルは旅行者の要望に応える。",
+    "jpBlank": "このホテルは旅行者の(   )。",
+    "jpAnswer": "要望に応える"
+  },
+  {
+    "wordNo": 2018,
+    "word": "cater",
+    "meaning": "料理を提供する",
+    "sentence": "They (   ) a banquet.",
+    "jp": "彼らは宴会の料理を提供する。",
+    "jpBlank": "彼らは宴会の(   )。",
+    "jpAnswer": "料理を提供する"
+  },
+  {
+    "wordNo": 2019,
+    "word": "flushed",
+    "meaning": "紅潮した",
+    "sentence": "She (   ) with anger.",
+    "jp": "彼女は怒りで紅潮した。",
+    "jpBlank": "彼女は怒りで(   )。",
+    "jpAnswer": "紅潮した"
+  },
+  {
+    "wordNo": 2019,
+    "word": "flush",
+    "meaning": "水を流して",
+    "sentence": "Please (   ) the toilet.",
+    "jp": "トイレの水を流してください。",
+    "jpBlank": "トイレの(   )ください。",
+    "jpAnswer": "水を流して"
+  },
+  {
+    "wordNo": 2020,
+    "word": "ascribed",
+    "meaning": "原因は不運にあると主張した",
+    "sentence": "He (   ) his failure to bad luck.",
+    "jp": "彼は失敗の原因は不運にあると主張した。",
+    "jpBlank": "彼は失敗の(   )。",
+    "jpAnswer": "原因は不運にあると主張した"
+  },
+  {
+    "wordNo": 2021,
+    "word": "endorse",
+    "meaning": "支持する",
+    "sentence": "We (   ) the proposal.",
+    "jp": "私たちはその提案を支持する。",
+    "jpBlank": "私たちはその提案を(   )。",
+    "jpAnswer": "支持する"
+  },
+  {
+    "wordNo": 2022,
+    "word": "disclose",
+    "meaning": "明かす",
+    "sentence": "He refused to (   ) his identity.",
+    "jp": "彼は正体を明かすことを拒んだ。",
+    "jpBlank": "彼は正体を(   )ことを拒んだ。",
+    "jpAnswer": "明かす"
+  },
+  {
+    "wordNo": 2023,
+    "word": "improvised",
+    "meaning": "即興で作った",
+    "sentence": "She (   ) a speech.",
+    "jp": "彼女はスピーチを即興で作った。",
+    "jpBlank": "彼女はスピーチを(   )。",
+    "jpAnswer": "即興で作った"
+  },
+  {
+    "wordNo": 2024,
+    "word": "transplanted",
+    "meaning": "移植した",
+    "sentence": "Doctors (   ) a heart into the boy.",
+    "jp": "医師たちは少年に心臓を移植した。",
+    "jpBlank": "医師たちは少年に心臓を(   )。",
+    "jpAnswer": "移植した"
+  },
+  {
+    "wordNo": 2024,
+    "word": "transplant",
+    "meaning": "移植",
+    "sentence": "He received a heart (   ).",
+    "jp": "彼は心臓移植を受けた。",
+    "jpBlank": "彼は心臓(   )を受けた。",
+    "jpAnswer": "移植"
+  },
+  {
+    "wordNo": 2025,
+    "word": "encompasses",
+    "meaning": "含む",
+    "sentence": "The course (   ) many disciplines.",
+    "jp": "その授業は多くの学問分野を含む。",
+    "jpBlank": "その授業は多くの学問分野を(   )。",
+    "jpAnswer": "含む"
+  },
+  {
+    "wordNo": 2026,
+    "word": "forged",
+    "meaning": "築いた",
+    "sentence": "They (   ) a close bond.",
+    "jp": "彼らは緊密な絆を築いた。",
+    "jpBlank": "彼らは緊密な絆を(   )。",
+    "jpAnswer": "築いた"
+  },
+  {
+    "wordNo": 2026,
+    "word": "forged",
+    "meaning": "偽造された",
+    "sentence": "He used a (   ) passport.",
+    "jp": "彼は偽造されたパスポートを使った。",
+    "jpBlank": "彼は(   )パスポートを使った。",
+    "jpAnswer": "偽造された"
+  },
+  {
+    "wordNo": 2027,
+    "word": "entangled",
+    "meaning": "絡まった",
+    "sentence": "My foot got (   ) in a net.",
+    "jp": "私の足が網に絡まった。",
+    "jpBlank": "私の足が網に(   )。",
+    "jpAnswer": "絡まった"
+  },
+  {
+    "wordNo": 2028,
+    "word": "entails",
+    "meaning": "伴う",
+    "sentence": "This job (   ) a lot of traveling.",
+    "jp": "この仕事は多くの出張を伴う。",
+    "jpBlank": "この仕事は多くの出張を(   )。",
+    "jpAnswer": "伴う"
+  },
+  {
+    "wordNo": 2029,
+    "word": "heralded",
+    "meaning": "先触れとなった",
+    "sentence": "The discovery (   ) a new era.",
+    "jp": "その発見は新しい時代の先触れとなった。",
+    "jpBlank": "その発見は新しい時代の(   )。",
+    "jpAnswer": "先触れとなった"
+  },
+  {
+    "wordNo": 2030,
+    "word": "surpassed",
+    "meaning": "上回った",
+    "sentence": "The results (   ) our expectations.",
+    "jp": "結果は私たちの予想を上回った。",
+    "jpBlank": "結果は私たちの予想を(   )。",
+    "jpAnswer": "上回った"
+  },
+  {
+    "wordNo": 2031,
+    "word": "transcends",
+    "meaning": "超える",
+    "sentence": "The experience (   ) human understanding.",
+    "jp": "その経験は人間の理解を超える。",
+    "jpBlank": "その経験は人間の理解を(   )。",
+    "jpAnswer": "超える"
+  },
+  {
+    "wordNo": 2032,
+    "word": "flattered",
+    "meaning": "お世辞を言った",
+    "sentence": "He (   ) her about her cooking.",
+    "jp": "彼は彼女の料理についてお世辞を言った。",
+    "jpBlank": "彼は彼女の料理について(   )。",
+    "jpAnswer": "お世辞を言った"
+  },
+  {
+    "wordNo": 2033,
+    "word": "enacted",
+    "meaning": "制定した",
+    "sentence": "The government (   ) a new law.",
+    "jp": "政府は新しい法律を制定した。",
+    "jpBlank": "政府は新しい法律を(   )。",
+    "jpAnswer": "制定した"
+  },
+  {
+    "wordNo": 2034,
+    "word": "amended",
+    "meaning": "修正した",
+    "sentence": "They (   ) the Constitution.",
+    "jp": "彼らは憲法を修正した。",
+    "jpBlank": "彼らは憲法を(   )。",
+    "jpAnswer": "修正した"
+  },
+  {
+    "wordNo": 2035,
+    "word": "kidnapped",
+    "meaning": "誘拐された",
+    "sentence": "The child was (   ).",
+    "jp": "その子は誘拐された。",
+    "jpBlank": "その子は(   )。",
+    "jpAnswer": "誘拐された"
+  },
+  {
+    "wordNo": 2036,
+    "word": "smuggled",
+    "meaning": "密輸した",
+    "sentence": "They (   ) goods into the country.",
+    "jp": "彼らはその国へ品物を密輸した。",
+    "jpBlank": "彼らはその国へ品物を(   )。",
+    "jpAnswer": "密輸した"
+  },
+  {
+    "wordNo": 2037,
+    "word": "convicted",
+    "meaning": "有罪判決を受けた",
+    "sentence": "He was (   ) of theft.",
+    "jp": "彼は窃盗の有罪判決を受けた。",
+    "jpBlank": "彼は窃盗の(   )。",
+    "jpAnswer": "有罪判決を受けた"
+  },
+  {
+    "wordNo": 2037,
+    "word": "convict",
+    "meaning": "有罪判決を受けた人",
+    "sentence": "He is a former (   ).",
+    "jp": "彼は以前有罪判決を受けた人だ。",
+    "jpBlank": "彼は以前(   )だ。",
+    "jpAnswer": "有罪判決を受けた人"
+  },
+  {
+    "wordNo": 2038,
+    "word": "hindered",
+    "meaning": "妨げた",
+    "sentence": "The crisis (   ) economic growth.",
+    "jp": "危機は経済成長を妨げた。",
+    "jpBlank": "危機は経済成長を(   )。",
+    "jpAnswer": "妨げた"
+  },
+  {
+    "wordNo": 2039,
+    "word": "inflicted",
+    "meaning": "与えた",
+    "sentence": "The attack (   ) pain on innocent people.",
+    "jp": "攻撃は無実の人々に苦痛を与えた。",
+    "jpBlank": "攻撃は無実の人々に苦痛を(   )。",
+    "jpAnswer": "与えた"
+  },
+  {
+    "wordNo": 2040,
+    "word": "alleviated",
+    "meaning": "軽減した",
+    "sentence": "The medicine (   ) the pain.",
+    "jp": "薬は痛みを軽減した。",
+    "jpBlank": "薬は痛みを(   )。",
+    "jpAnswer": "軽減した"
+  },
+  {
+    "wordNo": 2041,
+    "word": "eradicate",
+    "meaning": "根絶し",
+    "sentence": "We must (   ) the disease.",
+    "jp": "私たちはその病気を根絶しなければならない。",
+    "jpBlank": "私たちはその病気を(   )なければならない。",
+    "jpAnswer": "根絶し"
+  },
+  {
+    "wordNo": 2042,
+    "word": "expelled",
+    "meaning": "退学処分にされた",
+    "sentence": "He was (   ) from school.",
+    "jp": "彼は学校から退学処分にされた。",
+    "jpBlank": "彼は学校から(   )。",
+    "jpAnswer": "退学処分にされた"
+  },
+  {
+    "wordNo": 2043,
+    "word": "omit",
+    "meaning": "省かないで",
+    "sentence": "Do not (   ) this paragraph.",
+    "jp": "この段落を省かないでください。",
+    "jpBlank": "この段落を(   )ください。",
+    "jpAnswer": "省かないで"
+  },
+  {
+    "wordNo": 2044,
+    "word": "discarded",
+    "meaning": "捨てた",
+    "sentence": "He (   ) an old coat.",
+    "jp": "彼は古いコートを捨てた。",
+    "jpBlank": "彼は古いコートを(   )。",
+    "jpAnswer": "捨てた"
+  },
+  {
+    "wordNo": 2045,
+    "word": "curb",
+    "meaning": "抑制し",
+    "sentence": "We must (   ) the spread of the disease.",
+    "jp": "私たちは病気の広がりを抑制しなければならない。",
+    "jpBlank": "私たちは病気の広がりを(   )なければならない。",
+    "jpAnswer": "抑制し"
+  },
+  {
+    "wordNo": 2045,
+    "word": "curb",
+    "meaning": "縁石",
+    "sentence": "She stood on the (   ).",
+    "jp": "彼女は縁石の上に立った。",
+    "jpBlank": "彼女は(   )の上に立った。",
+    "jpAnswer": "縁石"
+  },
+  {
+    "wordNo": 2046,
+    "word": "restrained",
+    "meaning": "抑制した",
+    "sentence": "He (   ) his anger.",
+    "jp": "彼は怒りを抑制した。",
+    "jpBlank": "彼は怒りを(   )。",
+    "jpAnswer": "抑制した"
+  },
+  {
+    "wordNo": 2047,
+    "word": "inhibits",
+    "meaning": "抑制する",
+    "sentence": "This drug (   ) tumor growth.",
+    "jp": "この薬は腫瘍の成長を抑制する。",
+    "jpBlank": "この薬は腫瘍の成長を(   )。",
+    "jpAnswer": "抑制する"
+  },
+  {
+    "wordNo": 2048,
+    "word": "hampered",
+    "meaning": "妨げた",
+    "sentence": "Fog (   ) our search.",
+    "jp": "霧が私たちの捜索を妨げた。",
+    "jpBlank": "霧が私たちの捜索を(   )。",
+    "jpAnswer": "妨げた"
+  },
+  {
+    "wordNo": 2049,
+    "word": "lured",
+    "meaning": "誘い込んだ",
+    "sentence": "The advertisement (   ) him into a trap.",
+    "jp": "広告は彼を罠に誘い込んだ。",
+    "jpBlank": "広告は彼を罠に(   )。",
+    "jpAnswer": "誘い込んだ"
+  },
+  {
+    "wordNo": 2049,
+    "word": "lure",
+    "meaning": "魅力",
+    "sentence": "The (   ) of easy money was strong.",
+    "jp": "楽に得られる金の魅力は強かった。",
+    "jpBlank": "楽に得られる金の(   )は強かった。",
+    "jpAnswer": "魅力"
+  },
+  {
+    "wordNo": 2050,
+    "word": "reassured",
+    "meaning": "安心させた",
+    "sentence": "She (   ) the anxious child.",
+    "jp": "彼女は不安な子どもを安心させた。",
+    "jpBlank": "彼女は不安な子どもを(   )。",
+    "jpAnswer": "安心させた"
+  },
+  {
+    "wordNo": 2051,
+    "word": "dictated",
+    "meaning": "書き取らせた",
+    "sentence": "He (   ) a letter to his secretary.",
+    "jp": "彼は秘書に手紙を書き取らせた。",
+    "jpBlank": "彼は秘書に手紙を(   )。",
+    "jpAnswer": "書き取らせた"
+  },
+  {
+    "wordNo": 2051,
+    "word": "dictate",
+    "meaning": "規定する",
+    "sentence": "The rules (   ) what we can do.",
+    "jp": "規則が私たちにできることを規定する。",
+    "jpBlank": "規則が私たちにできることを(   )。",
+    "jpAnswer": "規定する"
+  },
+  {
+    "wordNo": 2052,
+    "word": "provoked",
+    "meaning": "引き起こした",
+    "sentence": "His remarks (   ) protests.",
+    "jp": "彼の発言は抗議を引き起こした。",
+    "jpBlank": "彼の発言は抗議を(   )。",
+    "jpAnswer": "引き起こした"
+  },
+  {
+    "wordNo": 2052,
+    "word": "provoke",
+    "meaning": "怒らせないで",
+    "sentence": "Do not (   ) him.",
+    "jp": "彼を怒らせないで。",
+    "jpBlank": "彼を(   )。",
+    "jpAnswer": "怒らせないで"
+  },
+  {
+    "wordNo": 2053,
+    "word": "refined",
+    "meaning": "洗練させた",
+    "sentence": "She (   ) her writing skills.",
+    "jp": "彼女は文章を書く技術を洗練させた。",
+    "jpBlank": "彼女は文章を書く技術を(   )。",
+    "jpAnswer": "洗練させた"
+  },
+  {
+    "wordNo": 2054,
+    "word": "enlightened",
+    "meaning": "啓蒙した",
+    "sentence": "The book (   ) us.",
+    "jp": "その本は私たちを啓蒙した。",
+    "jpBlank": "その本は私たちを(   )。",
+    "jpAnswer": "啓蒙した"
+  },
+  {
+    "wordNo": 2055,
+    "word": "unleashed",
+    "meaning": "爆発させた",
+    "sentence": "His words (   ) their anger.",
+    "jp": "彼の言葉が彼らの怒りを爆発させた。",
+    "jpBlank": "彼の言葉が彼らの怒りを(   )。",
+    "jpAnswer": "爆発させた"
+  },
+  {
+    "wordNo": 2056,
+    "word": "prolonged",
+    "meaning": "長引かせた",
+    "sentence": "They (   ) their stay.",
+    "jp": "彼らは滞在を長引かせた。",
+    "jpBlank": "彼らは滞在を(   )。",
+    "jpAnswer": "長引かせた"
+  },
+  {
+    "wordNo": 2057,
+    "word": "mitigate",
+    "meaning": "緩和し",
+    "sentence": "We must (   ) the effects of climate change.",
+    "jp": "私たちは気候変動の影響を緩和しなければならない。",
+    "jpBlank": "私たちは気候変動の影響を(   )なければならない。",
+    "jpAnswer": "緩和し"
+  },
+  {
+    "wordNo": 2058,
+    "word": "grind",
+    "meaning": "ひいて",
+    "sentence": "They (   ) corn into flour.",
+    "jp": "彼らはトウモロコシをひいて粉にする。",
+    "jpBlank": "彼らはトウモロコシを(   )粉にする。",
+    "jpAnswer": "ひいて"
+  },
+  {
+    "wordNo": 2059,
+    "word": "withstand",
+    "meaning": "耐えられる",
+    "sentence": "The building can (   ) earthquakes.",
+    "jp": "その建物は地震に耐えられる。",
+    "jpBlank": "その建物は地震に(   )。",
+    "jpAnswer": "耐えられる"
+  },
+  {
+    "wordNo": 2060,
+    "word": "exerts",
+    "meaning": "働かせる",
+    "sentence": "She (   ) a strong influence on us.",
+    "jp": "彼女は私たちに強い影響力を働かせる。",
+    "jpBlank": "彼女は私たちに強い影響力を(   )。",
+    "jpAnswer": "働かせる"
+  },
+  {
+    "wordNo": 2061,
+    "word": "summoned",
+    "meaning": "召喚された",
+    "sentence": "The ambassador was (   ) home.",
+    "jp": "大使は本国に召喚された。",
+    "jpBlank": "大使は本国に(   )。",
+    "jpAnswer": "召喚された"
+  },
+  {
+    "wordNo": 2061,
+    "word": "summoned",
+    "meaning": "奮い立たせた",
+    "sentence": "He (   ) all his courage.",
+    "jp": "彼は勇気をすべて奮い立たせた。",
+    "jpBlank": "彼は勇気をすべて(   )。",
+    "jpAnswer": "奮い立たせた"
+  },
+  {
+    "wordNo": 2062,
+    "word": "thrust",
+    "meaning": "突き刺した",
+    "sentence": "He (   ) a fork into the cheese.",
+    "jp": "彼はチーズにフォークを突き刺した。",
+    "jpBlank": "彼はチーズにフォークを(   )。",
+    "jpAnswer": "突き刺した"
+  },
+  {
+    "wordNo": 2062,
+    "word": "thrust",
+    "meaning": "強く押して",
+    "sentence": "She (   ) the door shut.",
+    "jp": "彼女はドアを強く押して閉めた。",
+    "jpBlank": "彼女はドアを(   )閉めた。",
+    "jpAnswer": "強く押して"
+  },
+  {
+    "wordNo": 2063,
+    "word": "pierced",
+    "meaning": "穴を開けてもらった",
+    "sentence": "She had her ears (   ).",
+    "jp": "彼女は耳に穴を開けてもらった。",
+    "jpBlank": "彼女は耳に(   )。",
+    "jpAnswer": "穴を開けてもらった"
+  },
+  {
+    "wordNo": 2064,
+    "word": "harness",
+    "meaning": "利用する",
+    "sentence": "We (   ) the power of nature.",
+    "jp": "私たちは自然の力を利用する。",
+    "jpBlank": "私たちは自然の力を(   )。",
+    "jpAnswer": "利用する"
+  },
+  {
+    "wordNo": 2065,
+    "word": "excavated",
+    "meaning": "発掘した",
+    "sentence": "They (   ) an ancient town.",
+    "jp": "彼らは古代の町を発掘した。",
+    "jpBlank": "彼らは古代の町を(   )。",
+    "jpAnswer": "発掘した"
+  },
+  {
+    "wordNo": 2066,
+    "word": "evaded",
+    "meaning": "逃れた",
+    "sentence": "He (   ) taxes.",
+    "jp": "彼は税金の支払いを逃れた。",
+    "jpBlank": "彼は税金の支払いを(   )。",
+    "jpAnswer": "逃れた"
+  },
+  {
+    "wordNo": 2067,
+    "word": "embodies",
+    "meaning": "具現化する",
+    "sentence": "The statue (   ) our ideals.",
+    "jp": "その像は私たちの理想を具現化する。",
+    "jpBlank": "その像は私たちの理想を(   )。",
+    "jpAnswer": "具現化する"
+  },
+  {
+    "wordNo": 2068,
+    "word": "assimilated",
+    "meaning": "吸収した",
+    "sentence": "She (   ) new ideas.",
+    "jp": "彼女は新しい考えを吸収した。",
+    "jpBlank": "彼女は新しい考えを(   )。",
+    "jpAnswer": "吸収した"
+  },
+  {
+    "wordNo": 2068,
+    "word": "assimilated",
+    "meaning": "同化した",
+    "sentence": "They were (   ) into society.",
+    "jp": "彼らは社会に同化した。",
+    "jpBlank": "彼らは社会に(   )。",
+    "jpAnswer": "同化した"
+  },
+  {
+    "wordNo": 2069,
+    "word": "discern",
+    "meaning": "見分ける",
+    "sentence": "He could (   ) a slight difference.",
+    "jp": "彼はわずかな違いを見分けることができた。",
+    "jpBlank": "彼はわずかな違いを(   )ことができた。",
+    "jpAnswer": "見分ける"
+  },
+  {
+    "wordNo": 2070,
+    "word": "scrutinized",
+    "meaning": "詳細に調べた",
+    "sentence": "We (   ) the document.",
+    "jp": "私たちは文書を詳細に調べた。",
+    "jpBlank": "私たちは文書を(   )。",
+    "jpAnswer": "詳細に調べた"
+  },
+  {
+    "wordNo": 2071,
+    "word": "streamlined",
+    "meaning": "合理化した",
+    "sentence": "They (   ) the production process.",
+    "jp": "彼らは製造過程を合理化した。",
+    "jpBlank": "彼らは製造過程を(   )。",
+    "jpAnswer": "合理化した"
+  },
+  {
+    "wordNo": 2072,
+    "word": "mentor",
+    "meaning": "指導者",
+    "sentence": "My (   ) gave me advice.",
+    "jp": "私の指導者が助言をくれた。",
+    "jpBlank": "私の(   )が助言をくれた。",
+    "jpAnswer": "指導者"
+  },
+  {
+    "wordNo": 2072,
+    "word": "mentors",
+    "meaning": "指導する",
+    "sentence": "She (   ) young researchers.",
+    "jp": "彼女は若い研究者を指導する。",
+    "jpBlank": "彼女は若い研究者を(   )。",
+    "jpAnswer": "指導する"
+  },
+  {
+    "wordNo": 2073,
+    "word": "contemplates",
+    "meaning": "熟考している",
+    "sentence": "She (   ) marrying him.",
+    "jp": "彼女は彼との結婚を熟考している。",
+    "jpBlank": "彼女は彼との結婚を(   )。",
+    "jpAnswer": "熟考している"
+  },
+  {
+    "wordNo": 2074,
+    "word": "conjecture",
+    "meaning": "推測する",
+    "sentence": "We (   ) that he will win.",
+    "jp": "私たちは彼が勝つと推測する。",
+    "jpBlank": "私たちは彼が勝つと(   )。",
+    "jpAnswer": "推測する"
+  },
+  {
+    "wordNo": 2075,
+    "word": "presume",
+    "meaning": "推定する",
+    "sentence": "I (   ) that he is honest.",
+    "jp": "私は彼が正直だと推定する。",
+    "jpBlank": "私は彼が正直だと(   )。",
+    "jpAnswer": "推定する"
+  },
+  {
+    "wordNo": 2075,
+    "word": "presumes",
+    "meaning": "前提とする",
+    "sentence": "This course (   ) some knowledge of Latin.",
+    "jp": "この授業はラテン語の知識をある程度前提とする。",
+    "jpBlank": "この授業はラテン語の知識をある程度(   )。",
+    "jpAnswer": "前提とする"
+  },
+  {
+    "wordNo": 2076,
+    "word": "gauge",
+    "meaning": "評価しないで",
+    "sentence": "Do not (   ) others by your own standards.",
+    "jp": "自分の基準で他人を評価しないで。",
+    "jpBlank": "自分の基準で他人を(   )。",
+    "jpAnswer": "評価しないで"
+  },
+  {
+    "wordNo": 2077,
+    "word": "verify",
+    "meaning": "確かめ",
+    "sentence": "We must (   ) the results.",
+    "jp": "私たちは結果を確かめなければならない。",
+    "jpBlank": "私たちは結果を(   )なければならない。",
+    "jpAnswer": "確かめ"
+  },
+  {
+    "wordNo": 2078,
+    "word": "pledged",
+    "meaning": "誓った",
+    "sentence": "He (   ) to curb inflation.",
+    "jp": "彼はインフレを抑えると誓った。",
+    "jpBlank": "彼はインフレを抑えると(   )。",
+    "jpAnswer": "誓った"
+  },
+  {
+    "wordNo": 2079,
+    "word": "dismayed",
+    "meaning": "狼狽させた",
+    "sentence": "The news (   ) her.",
+    "jp": "その知らせは彼女を狼狽させた。",
+    "jpBlank": "その知らせは彼女を(   )。",
+    "jpAnswer": "狼狽させた"
+  },
+  {
+    "wordNo": 2080,
+    "word": "lamented",
+    "meaning": "深く悲しんだ",
+    "sentence": "They (   ) the leader's death.",
+    "jp": "彼らは指導者の死を深く悲しんだ。",
+    "jpBlank": "彼らは指導者の死を(   )。",
+    "jpAnswer": "深く悲しんだ"
+  },
+  {
+    "wordNo": 2081,
+    "word": "perplexed",
+    "meaning": "困惑させた",
+    "sentence": "The question (   ) me.",
+    "jp": "その質問は私を困惑させた。",
+    "jpBlank": "その質問は私を(   )。",
+    "jpAnswer": "困惑させた"
+  },
+  {
+    "wordNo": 2082,
+    "word": "disgusted",
+    "meaning": "嫌悪を抱かせた",
+    "sentence": "The smell (   ) me.",
+    "jp": "その臭いは私に嫌悪を抱かせた。",
+    "jpBlank": "その臭いは私に(   )。",
+    "jpAnswer": "嫌悪を抱かせた"
+  },
+  {
+    "wordNo": 2082,
+    "word": "disgust",
+    "meaning": "嫌悪",
+    "sentence": "She felt (   ).",
+    "jp": "彼女は嫌悪を感じた。",
+    "jpBlank": "彼女は(   )を感じた。",
+    "jpAnswer": "嫌悪"
+  },
+  {
+    "wordNo": 2083,
+    "word": "evoked",
+    "meaning": "呼び起こした",
+    "sentence": "The song (   ) childhood memories.",
+    "jp": "その歌は子どものころの記憶を呼び起こした。",
+    "jpBlank": "その歌は子どものころの記憶を(   )。",
+    "jpAnswer": "呼び起こした"
+  },
+  {
+    "wordNo": 2084,
+    "word": "harbored",
+    "meaning": "心に抱いていた",
+    "sentence": "He (   ) resentment against them.",
+    "jp": "彼は彼らへの恨みを心に抱いていた。",
+    "jpBlank": "彼は彼らへの恨みを(   )。",
+    "jpAnswer": "心に抱いていた"
+  },
+  {
+    "wordNo": 2084,
+    "word": "harbor",
+    "meaning": "住みついている",
+    "sentence": "This towel may (   ) germs.",
+    "jp": "このタオルには細菌が住みついているかもしれない。",
+    "jpBlank": "このタオルには細菌が(   )かもしれない。",
+    "jpAnswer": "住みついている"
+  },
+  {
+    "wordNo": 2085,
+    "word": "friction",
+    "meaning": "摩擦",
+    "sentence": "There is trade (   ) between the two countries.",
+    "jp": "両国間には貿易摩擦がある。",
+    "jpBlank": "両国間には貿易(   )がある。",
+    "jpAnswer": "摩擦"
+  },
+  {
+    "wordNo": 2086,
+    "word": "mutation",
+    "meaning": "突然変異",
+    "sentence": "The disease is caused by a genetic (   ).",
+    "jp": "その病気は遺伝子の突然変異によって起こる。",
+    "jpBlank": "その病気は遺伝子の(   )によって起こる。",
+    "jpAnswer": "突然変異"
+  },
+  {
+    "wordNo": 2087,
+    "word": "heredity",
+    "meaning": "遺伝",
+    "sentence": "We studied Mendel's laws of (   ).",
+    "jp": "私たちはメンデルの遺伝の法則を学んだ。",
+    "jpBlank": "私たちはメンデルの(   )の法則を学んだ。",
+    "jpAnswer": "遺伝"
+  },
+  {
+    "wordNo": 2088,
+    "word": "synthesis",
+    "meaning": "合成",
+    "sentence": "The process involves the (   ) of proteins.",
+    "jp": "その過程にはタンパク質の合成が関わる。",
+    "jpBlank": "その過程にはタンパク質の(   )が関わる。",
+    "jpAnswer": "合成"
+  },
+  {
+    "wordNo": 2089,
+    "word": "veterinarian",
+    "meaning": "獣医",
+    "sentence": "A (   ) examined the dog.",
+    "jp": "獣医が犬を診察した。",
+    "jpBlank": "(   )が犬を診察した。",
+    "jpAnswer": "獣医"
+  },
+  {
+    "wordNo": 2090,
+    "word": "epidemic",
+    "meaning": "流行病",
+    "sentence": "An (   ) spread through the town.",
+    "jp": "流行病が町中に広がった。",
+    "jpBlank": "(   )が町中に広がった。",
+    "jpAnswer": "流行病"
+  },
+  {
+    "wordNo": 2091,
+    "word": "obesity",
+    "meaning": "肥満",
+    "sentence": "Exercise helps prevent (   ).",
+    "jp": "運動は肥満の予防に役立つ。",
+    "jpBlank": "運動は(   )の予防に役立つ。",
+    "jpAnswer": "肥満"
+  },
+  {
+    "wordNo": 2092,
+    "word": "neuron",
+    "meaning": "神経単位",
+    "sentence": "A (   ) transmits signals.",
+    "jp": "神経単位が信号を伝える。",
+    "jpBlank": "(   )が信号を伝える。",
+    "jpAnswer": "神経単位"
+  },
+  {
+    "wordNo": 2093,
+    "word": "dementia",
+    "meaning": "認知症",
+    "sentence": "She cares for patients with (   ).",
+    "jp": "彼女は認知症の患者を世話している。",
+    "jpBlank": "彼女は(   )の患者を世話している。",
+    "jpAnswer": "認知症"
+  },
+  {
+    "wordNo": 2094,
+    "word": "diabetes",
+    "meaning": "糖尿病",
+    "sentence": "He suffers from (   ).",
+    "jp": "彼は糖尿病を患っている。",
+    "jpBlank": "彼は(   )を患っている。",
+    "jpAnswer": "糖尿病"
+  },
+  {
+    "wordNo": 2095,
+    "word": "placebo",
+    "meaning": "偽薬",
+    "sentence": "Some patients received a (   ).",
+    "jp": "一部の患者は偽薬を投与された。",
+    "jpBlank": "一部の患者は(   )を投与された。",
+    "jpAnswer": "偽薬"
+  },
+  {
+    "wordNo": 2096,
+    "word": "malnutrition",
+    "meaning": "栄養失調",
+    "sentence": "The children suffered from (   ).",
+    "jp": "子どもたちは栄養失調に苦しんだ。",
+    "jpBlank": "子どもたちは(   )に苦しんだ。",
+    "jpAnswer": "栄養失調"
+  },
+  {
+    "wordNo": 2097,
+    "word": "dehydration",
+    "meaning": "脱水",
+    "sentence": "Drink water to avoid (   ).",
+    "jp": "脱水を避けるために水を飲みなさい。",
+    "jpBlank": "(   )を避けるために水を飲みなさい。",
+    "jpAnswer": "脱水"
+  },
+  {
+    "wordNo": 2098,
+    "word": "abortion",
+    "meaning": "人工妊娠中絶",
+    "sentence": "They debated the issue of (   ).",
+    "jp": "彼らは人工妊娠中絶の問題について議論した。",
+    "jpBlank": "彼らは(   )の問題について議論した。",
+    "jpAnswer": "人工妊娠中絶"
+  },
+  {
+    "wordNo": 2099,
+    "word": "antibiotic",
+    "meaning": "抗生物質",
+    "sentence": "The doctor prescribed an (   ).",
+    "jp": "医師は抗生物質を処方した。",
+    "jpBlank": "医師は(   )を処方した。",
+    "jpAnswer": "抗生物質"
+  },
+  {
+    "wordNo": 2100,
+    "word": "psychiatry",
+    "meaning": "精神医学",
+    "sentence": "She specializes in (   ).",
+    "jp": "彼女は精神医学を専門としている。",
+    "jpBlank": "彼女は(   )を専門としている。",
+    "jpAnswer": "精神医学"
+  }
+]

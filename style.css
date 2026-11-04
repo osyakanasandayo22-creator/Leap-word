@@ -1494,6 +1494,19 @@ body.scene-correct.fx-combo-2 {
   background: radial-gradient(circle at 55% 20%, #ede9fe 0%, #f5f7fb 38%, #ffffff 100%) !important;
 }
 
+/* 同じ詳細度のコンボ背景がダークテーマを上書きしないようにする。 */
+body.dark.scene-correct.fx-combo-1 {
+  background: radial-gradient(circle at 45% 20%, #102a43 0%, #020617 38%, #020617 100%) !important;
+}
+
+body.dark.scene-correct.fx-combo-2 {
+  background: radial-gradient(circle at 55% 20%, #262044 0%, #020617 38%, #020617 100%) !important;
+}
+
+body.dark.scene-correct::after {
+  background: radial-gradient(circle at 50% 25%, rgba(56,189,248,0.14), transparent 45%);
+}
+
 /* UIパーツ連動（全体がシステムとして反応） */
 body.scene-correct #answerInput,
 body.scene-correct #judgeBtn {
@@ -1578,6 +1591,13 @@ body.scene-correct .global-fx::after {
   0% { opacity: 0; transform: translateY(10px) scale(0.98); }
   25% { opacity: 1; transform: translateY(0px) scale(1); }
   100% { opacity: 0; transform: translateY(-6px) scale(1.02); }
+}
+
+body.dark.scene-correct .global-fx::after {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(56,189,248,0.10), transparent 42%),
+    radial-gradient(circle at 85% 20%, rgba(124,58,237,0.12), transparent 45%);
+  mix-blend-mode: normal;
 }
 
 /* 不正解時の歪み（wave） */
@@ -1722,4 +1742,4 @@ body.dark .combo-display {
 }
 
 
-  
+

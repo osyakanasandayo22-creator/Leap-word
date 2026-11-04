@@ -1,20 +1,22 @@
-const CACHE_NAME = 'leap-cache-v12';
+const CACHE_NAME = 'leap-cache-v14';
 const urlsToCache = [
-  '/',
-  '/index.html',
-  '/style.css',
-  '/script.js',
-  '/クイズ正解2.mp3',
-  '/images/logo.png',
-  '/images/icon-192.png',
-  '/images/icon-512.png'
+  './',
+  './index.html',
+  './style.css',
+  './script.js',
+  './manifest.json',
+  './クイズ正解2.mp3',
+  './images/logo.png',
+  './images/月のアイコン.png',
+  './images/icon-192.png',
+  './images/icon-512.png'
 ];
 
 // インストール時にキャッシュする
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(urlsToCache);
+      return cache.addAll(urlsToCache).then(() => self.skipWaiting());
     })
   );
 });
@@ -40,6 +42,6 @@ self.addEventListener('activate', (event) => {
           }
         })
       )
-    )
+    ).then(() => self.clients.claim())
   );
 });

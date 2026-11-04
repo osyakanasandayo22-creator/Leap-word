@@ -1,0 +1,1289 @@
+[
+  {
+    "wordNo": 1901,
+    "word": "thread",
+    "meaning": "糸",
+    "sentence": "sew with silk (   )",
+    "jp": "絹糸で縫う",
+    "jpBlank": "絹(   )で縫う",
+    "jpAnswer": "糸"
+  },
+  {
+    "wordNo": 1901,
+    "word": "thread",
+    "meaning": "糸を通す",
+    "sentence": "(   ) a needle",
+    "jp": "針に糸を通す",
+    "jpBlank": "針に(   )",
+    "jpAnswer": "糸を通す"
+  },
+  {
+    "wordNo": 1902,
+    "word": "ornaments",
+    "meaning": "飾り",
+    "sentence": "Christmas tree (   )",
+    "jp": "クリスマスツリーの飾り",
+    "jpBlank": "クリスマスツリーの(   )",
+    "jpAnswer": "飾り"
+  },
+  {
+    "wordNo": 1903,
+    "word": "cosmetics",
+    "meaning": "化粧品",
+    "sentence": "buy (   ) at a duty-free shop",
+    "jp": "免税店で化粧品を買う",
+    "jpBlank": "免税店で(   )を買う",
+    "jpAnswer": "化粧品"
+  },
+  {
+    "wordNo": 1903,
+    "word": "cosmetic",
+    "meaning": "美容",
+    "sentence": "undergo (   ) surgery on my eyelids",
+    "jp": "まぶたの美容整形手術を受ける",
+    "jpBlank": "まぶたの(   )整形手術を受ける",
+    "jpAnswer": "美容"
+  },
+  {
+    "wordNo": 1904,
+    "word": "chamber",
+    "meaning": "室",
+    "sentence": "a gas (   )",
+    "jp": "ガス室",
+    "jpBlank": "ガス(   )",
+    "jpAnswer": "室"
+  },
+  {
+    "wordNo": 1904,
+    "word": "chamber",
+    "meaning": "会議所",
+    "sentence": "a (   ) of commerce and industry",
+    "jp": "商工会議所",
+    "jpBlank": "商工(   )",
+    "jpAnswer": "会議所"
+  },
+  {
+    "wordNo": 1905,
+    "word": "commodity",
+    "meaning": "商品",
+    "sentence": "(   ) prices",
+    "jp": "さまざまな商品の値段である物価",
+    "jpBlank": "さまざまな(   )の値段である物価",
+    "jpAnswer": "商品"
+  },
+  {
+    "wordNo": 1905,
+    "word": "commodities",
+    "meaning": "必需品",
+    "sentence": "basic (   )",
+    "jp": "基本的な生活必需品",
+    "jpBlank": "基本的な生活(   )",
+    "jpAnswer": "必需品"
+  },
+  {
+    "wordNo": 1906,
+    "word": "dwell",
+    "meaning": "住む",
+    "sentence": "(   ) in a cave",
+    "jp": "洞窟に住む",
+    "jpBlank": "洞窟に(   )",
+    "jpAnswer": "住む"
+  },
+  {
+    "wordNo": 1906,
+    "word": "dwell",
+    "meaning": "くどくど考える",
+    "sentence": "(   ) on the past",
+    "jp": "過去についてくどくど考える",
+    "jpBlank": "過去について(   )",
+    "jpAnswer": "くどくど考える"
+  },
+  {
+    "wordNo": 1907,
+    "word": "acoustic",
+    "meaning": "音響",
+    "sentence": "great (   ) effects",
+    "jp": "すばらしい音響効果",
+    "jpBlank": "すばらしい(   )効果",
+    "jpAnswer": "音響"
+  },
+  {
+    "wordNo": 1907,
+    "word": "acoustic",
+    "meaning": "アコースティック",
+    "sentence": "an (   ) guitar",
+    "jp": "アコースティックギター",
+    "jpBlank": "(   )ギター",
+    "jpAnswer": "アコースティック"
+  },
+  {
+    "wordNo": 1908,
+    "word": "recipe",
+    "meaning": "調理法",
+    "sentence": "learn the (   ) for this stew",
+    "jp": "このシチューの調理法を学ぶ",
+    "jpBlank": "このシチューの(   )を学ぶ",
+    "jpAnswer": "調理法"
+  },
+  {
+    "wordNo": 1908,
+    "word": "recipe",
+    "meaning": "引き起こすもの",
+    "sentence": "a (   ) for disaster",
+    "jp": "大惨事を引き起こすもの",
+    "jpBlank": "大惨事を(   )",
+    "jpAnswer": "引き起こすもの"
+  },
+  {
+    "wordNo": 1909,
+    "word": "intake",
+    "meaning": "摂取",
+    "sentence": "a high fat (   )",
+    "jp": "高脂肪摂取",
+    "jpBlank": "高脂肪(   )",
+    "jpAnswer": "摂取"
+  },
+  {
+    "wordNo": 1910,
+    "word": "precedes",
+    "meaning": "前に来る",
+    "sentence": "In English, the subject (   ) the verb.",
+    "jp": "英語では主語は動詞の前に来る。",
+    "jpBlank": "英語では主語は動詞の(   )。",
+    "jpAnswer": "前に来る"
+  },
+  {
+    "wordNo": 1911,
+    "word": "phases",
+    "meaning": "段階",
+    "sentence": "four (   ) in the lifecycle of a butterfly",
+    "jp": "チョウの一生の4つの段階",
+    "jpBlank": "チョウの一生の4つの(   )",
+    "jpAnswer": "段階"
+  },
+  {
+    "wordNo": 1912,
+    "word": "priority",
+    "meaning": "最優先",
+    "sentence": "Safety is our highest (   ).",
+    "jp": "安全が最優先だ。",
+    "jpBlank": "安全が(   )だ。",
+    "jpAnswer": "最優先"
+  },
+  {
+    "wordNo": 1913,
+    "word": "premise",
+    "meaning": "前提",
+    "sentence": "the (   ) that everyone is equal",
+    "jp": "皆平等であるという前提",
+    "jpBlank": "皆平等であるという(   )",
+    "jpAnswer": "前提"
+  },
+  {
+    "wordNo": 1913,
+    "word": "premises",
+    "meaning": "敷地",
+    "sentence": "Smoking is not allowed on the (   ).",
+    "jp": "敷地内は禁煙です。",
+    "jpBlank": "(   )内は禁煙です。",
+    "jpAnswer": "敷地"
+  },
+  {
+    "wordNo": 1914,
+    "word": "tomb",
+    "meaning": "墓",
+    "sentence": "offer flowers before my grandfather's (   )",
+    "jp": "祖父の墓の前に花を供える",
+    "jpBlank": "祖父の(   )の前に花を供える",
+    "jpAnswer": "墓"
+  },
+  {
+    "wordNo": 1915,
+    "word": "legend",
+    "meaning": "伝説",
+    "sentence": "according to (   )",
+    "jp": "伝説によると",
+    "jpBlank": "(   )によると",
+    "jpAnswer": "伝説"
+  },
+  {
+    "wordNo": 1915,
+    "word": "legend",
+    "meaning": "伝説的人物",
+    "sentence": "a living (   ) of boxing",
+    "jp": "ボクシングの生きた伝説的人物",
+    "jpBlank": "ボクシングの生きた(   )",
+    "jpAnswer": "伝説的人物"
+  },
+  {
+    "wordNo": 1916,
+    "word": "masterpiece",
+    "meaning": "傑作",
+    "sentence": "a (   ) by Leonardo da Vinci",
+    "jp": "レオナルド・ダ・ヴィンチの傑作",
+    "jpBlank": "レオナルド・ダ・ヴィンチの(   )",
+    "jpAnswer": "傑作"
+  },
+  {
+    "wordNo": 1917,
+    "word": "ritual",
+    "meaning": "儀式",
+    "sentence": "perform a (   )",
+    "jp": "儀式を行う",
+    "jpBlank": "(   )を行う",
+    "jpAnswer": "儀式"
+  },
+  {
+    "wordNo": 1917,
+    "word": "ritual",
+    "meaning": "儀式の",
+    "sentence": "(   ) dances",
+    "jp": "儀式の舞踊",
+    "jpBlank": "(   )舞踊",
+    "jpAnswer": "儀式の"
+  },
+  {
+    "wordNo": 1918,
+    "word": "worship",
+    "meaning": "崇拝",
+    "sentence": "an object of (   )",
+    "jp": "崇拝の対象",
+    "jpBlank": "(   )の対象",
+    "jpAnswer": "崇拝"
+  },
+  {
+    "wordNo": 1918,
+    "word": "worship",
+    "meaning": "崇拝する",
+    "sentence": "(   ) an idol",
+    "jp": "偶像を崇拝する",
+    "jpBlank": "偶像を(   )",
+    "jpAnswer": "崇拝する"
+  },
+  {
+    "wordNo": 1918,
+    "word": "worship",
+    "meaning": "お参りする",
+    "sentence": "(   ) at a shrine",
+    "jp": "神社でお参りする",
+    "jpBlank": "神社で(   )",
+    "jpAnswer": "お参りする"
+  },
+  {
+    "wordNo": 1919,
+    "word": "doctrine",
+    "meaning": "教義",
+    "sentence": "follow Jewish (   )",
+    "jp": "ユダヤ教の教義に従う",
+    "jpBlank": "ユダヤ教の(   )に従う",
+    "jpAnswer": "教義"
+  },
+  {
+    "wordNo": 1920,
+    "word": "legacy",
+    "meaning": "遺産",
+    "sentence": "leave a (   ) of plastic waste on our planet",
+    "jp": "地球にプラスチック廃棄物という遺産を残す",
+    "jpBlank": "地球にプラスチック廃棄物という(   )を残す",
+    "jpAnswer": "遺産"
+  },
+  {
+    "wordNo": 1921,
+    "word": "sins",
+    "meaning": "罪",
+    "sentence": "confess my (   )",
+    "jp": "罪を認める",
+    "jpBlank": "(   )を認める",
+    "jpAnswer": "罪"
+  },
+  {
+    "wordNo": 1922,
+    "word": "swear",
+    "meaning": "誓う",
+    "sentence": "(   ) on the Bible",
+    "jp": "聖書に手をのせて誓う",
+    "jpBlank": "聖書に手をのせて(   )",
+    "jpAnswer": "誓う"
+  },
+  {
+    "wordNo": 1922,
+    "word": "swear",
+    "meaning": "罵る",
+    "sentence": "(   ) at her husband",
+    "jp": "彼女の夫を罵る",
+    "jpBlank": "彼女の夫を(   )",
+    "jpAnswer": "罵る"
+  },
+  {
+    "wordNo": 1923,
+    "word": "confess",
+    "meaning": "自白する",
+    "sentence": "(   ) to the crime",
+    "jp": "犯罪を自白する",
+    "jpBlank": "犯罪を(   )",
+    "jpAnswer": "自白する"
+  },
+  {
+    "wordNo": 1923,
+    "word": "confess",
+    "meaning": "認める",
+    "sentence": "(   ) my ignorance",
+    "jp": "無知を認める",
+    "jpBlank": "無知を(   )",
+    "jpAnswer": "認める"
+  },
+  {
+    "wordNo": 1924,
+    "word": "carve",
+    "meaning": "刻む",
+    "sentence": "(   ) her initials into a tree",
+    "jp": "木に彼女のイニシャルを刻む",
+    "jpBlank": "木に彼女のイニシャルを(   )",
+    "jpAnswer": "刻む"
+  },
+  {
+    "wordNo": 1925,
+    "word": "murmur",
+    "meaning": "ささやく",
+    "sentence": "(   ) in her ear",
+    "jp": "彼女の耳元でささやく",
+    "jpBlank": "彼女の耳元で(   )",
+    "jpAnswer": "ささやく"
+  },
+  {
+    "wordNo": 1926,
+    "word": "verbal",
+    "meaning": "言葉による",
+    "sentence": "(   ) communication",
+    "jp": "言葉による意思の疎通",
+    "jpBlank": "(   )意思の疎通",
+    "jpAnswer": "言葉による"
+  },
+  {
+    "wordNo": 1927,
+    "word": "oral",
+    "meaning": "口述",
+    "sentence": "a 15-minute (   ) exam",
+    "jp": "15分間の口述試験",
+    "jpBlank": "15分間の(   )試験",
+    "jpAnswer": "口述"
+  },
+  {
+    "wordNo": 1927,
+    "word": "oral",
+    "meaning": "口腔",
+    "sentence": "(   ) surgery",
+    "jp": "口腔外科",
+    "jpBlank": "(   )外科",
+    "jpAnswer": "口腔"
+  },
+  {
+    "wordNo": 1928,
+    "word": "eloquent",
+    "meaning": "雄弁な",
+    "sentence": "make an (   ) speech",
+    "jp": "雄弁な演説をする",
+    "jpBlank": "(   )演説をする",
+    "jpAnswer": "雄弁な"
+  },
+  {
+    "wordNo": 1929,
+    "word": "linguistic",
+    "meaning": "言語",
+    "sentence": "a child's (   ) ability",
+    "jp": "子どもの言語能力",
+    "jpBlank": "子どもの(   )能力",
+    "jpAnswer": "言語"
+  },
+  {
+    "wordNo": 1930,
+    "word": "metaphor",
+    "meaning": "比喩表現",
+    "sentence": "The rose is a (   ) for love in the West.",
+    "jp": "西洋ではバラは愛の比喩表現だ。",
+    "jpBlank": "西洋ではバラは愛の(   )だ。",
+    "jpAnswer": "比喩表現"
+  },
+  {
+    "wordNo": 1931,
+    "word": "prose",
+    "meaning": "散文",
+    "sentence": "a book written in (   )",
+    "jp": "散文で書かれた本",
+    "jpBlank": "(   )で書かれた本",
+    "jpAnswer": "散文"
+  },
+  {
+    "wordNo": 1932,
+    "word": "narrative",
+    "meaning": "語り",
+    "sentence": "a first-person (   )",
+    "jp": "一人称の語り",
+    "jpBlank": "一人称の(   )",
+    "jpAnswer": "語り"
+  },
+  {
+    "wordNo": 1933,
+    "word": "plot",
+    "meaning": "筋",
+    "sentence": "the (   ) of the movie",
+    "jp": "その映画の筋",
+    "jpBlank": "その映画の(   )",
+    "jpAnswer": "筋"
+  },
+  {
+    "wordNo": 1933,
+    "word": "plot",
+    "meaning": "陰謀",
+    "sentence": "He was involved in the (   ).",
+    "jp": "彼はその陰謀に荷担していた。",
+    "jpBlank": "彼はその(   )に荷担していた。",
+    "jpAnswer": "陰謀"
+  },
+  {
+    "wordNo": 1934,
+    "word": "draft",
+    "meaning": "原稿",
+    "sentence": "write a (   ) of my speech",
+    "jp": "スピーチの原稿を書く",
+    "jpBlank": "スピーチの(   )を書く",
+    "jpAnswer": "原稿"
+  },
+  {
+    "wordNo": 1934,
+    "word": "drafted",
+    "meaning": "徴兵される",
+    "sentence": "be (   ) into the army",
+    "jp": "陸軍に徴兵される",
+    "jpBlank": "陸軍に(   )",
+    "jpAnswer": "徴兵される"
+  },
+  {
+    "wordNo": 1934,
+    "word": "draft",
+    "meaning": "生ビール",
+    "sentence": "drink (   ) beer",
+    "jp": "生ビールを飲む",
+    "jpBlank": "(   )を飲む",
+    "jpAnswer": "生ビール"
+  },
+  {
+    "wordNo": 1935,
+    "word": "manuscript",
+    "meaning": "原稿",
+    "sentence": "a finished (   )",
+    "jp": "完成原稿",
+    "jpBlank": "完成(   )",
+    "jpAnswer": "原稿"
+  },
+  {
+    "wordNo": 1936,
+    "word": "paradox",
+    "meaning": "逆説",
+    "sentence": "\"Make haste slowly\" is a kind of (   ).",
+    "jp": "「急がば回れ」は一種の逆説だ。",
+    "jpBlank": "「急がば回れ」は一種の(   )だ。",
+    "jpAnswer": "逆説"
+  },
+  {
+    "wordNo": 1937,
+    "word": "slang",
+    "meaning": "俗語",
+    "sentence": "\"Cool\" is (   ) for \"nice.\"",
+    "jp": "「cool」は「nice」の俗語だ。",
+    "jpBlank": "「cool」は「nice」の(   )だ。",
+    "jpAnswer": "俗語"
+  },
+  {
+    "wordNo": 1938,
+    "word": "riddle",
+    "meaning": "なぞなぞ",
+    "sentence": "Can you solve this (   )?",
+    "jp": "このなぞなぞがわかるかな。",
+    "jpBlank": "この(   )がわかるかな。",
+    "jpAnswer": "なぞなぞ"
+  },
+  {
+    "wordNo": 1939,
+    "word": "exhibited",
+    "meaning": "展示されている",
+    "sentence": "posters (   ) in the hall",
+    "jp": "ホールに展示されているポスター",
+    "jpBlank": "ホールに(   )ポスター",
+    "jpAnswer": "展示されている"
+  },
+  {
+    "wordNo": 1939,
+    "word": "exhibit",
+    "meaning": "見せる",
+    "sentence": "(   ) a great talent for music",
+    "jp": "音楽の素晴らしい才能を見せる",
+    "jpBlank": "音楽の素晴らしい才能を(   )",
+    "jpAnswer": "見せる"
+  },
+  {
+    "wordNo": 1939,
+    "word": "exhibits",
+    "meaning": "展示品",
+    "sentence": "dinosaur (   )",
+    "jp": "恐竜の展示品",
+    "jpBlank": "恐竜の(   )",
+    "jpAnswer": "展示品"
+  },
+  {
+    "wordNo": 1940,
+    "word": "portray",
+    "meaning": "描く",
+    "sentence": "(   ) the character as a selfish person",
+    "jp": "利己的な人間としてその人物を描く",
+    "jpBlank": "利己的な人間としてその人物を(   )",
+    "jpAnswer": "描く"
+  },
+  {
+    "wordNo": 1941,
+    "word": "depicting",
+    "meaning": "描いた",
+    "sentence": "a painting (   ) a hunting scene",
+    "jp": "狩猟の場面を描いた絵画",
+    "jpBlank": "狩猟の場面を(   )絵画",
+    "jpAnswer": "描いた"
+  },
+  {
+    "wordNo": 1942,
+    "word": "landmark",
+    "meaning": "名所",
+    "sentence": "The Sagrada Familia is a (   ) in Barcelona.",
+    "jp": "サグラダ・ファミリアはバルセロナの名所だ。",
+    "jpBlank": "サグラダ・ファミリアはバルセロナの(   )だ。",
+    "jpAnswer": "名所"
+  },
+  {
+    "wordNo": 1942,
+    "word": "landmark",
+    "meaning": "画期的な出来事",
+    "sentence": "a (   ) in the history of medicine",
+    "jp": "医学の歴史における画期的な出来事",
+    "jpBlank": "医学の歴史における(   )",
+    "jpAnswer": "画期的な出来事"
+  },
+  {
+    "wordNo": 1943,
+    "word": "teasing",
+    "meaning": "からかう",
+    "sentence": "Stop (   ) him!",
+    "jp": "彼をからかうのをやめて。",
+    "jpBlank": "彼を(   )のをやめて。",
+    "jpAnswer": "からかう"
+  },
+  {
+    "wordNo": 1944,
+    "word": "delighted",
+    "meaning": "喜んだ",
+    "sentence": "I was (   ) to hear the news.",
+    "jp": "私はその知らせを聞いて喜んだ。",
+    "jpBlank": "私はその知らせを聞いて(   )。",
+    "jpAnswer": "喜んだ"
+  },
+  {
+    "wordNo": 1944,
+    "word": "delight",
+    "meaning": "喜んだ",
+    "sentence": "to his (   )",
+    "jp": "彼が喜んだことに",
+    "jpBlank": "彼が(   )ことに",
+    "jpAnswer": "喜んだ"
+  },
+  {
+    "wordNo": 1945,
+    "word": "astonished",
+    "meaning": "仰天した",
+    "sentence": "We were (   ) at the unexpected news.",
+    "jp": "私たちはその予期せぬ知らせに仰天した。",
+    "jpBlank": "私たちはその予期せぬ知らせに(   )。",
+    "jpAnswer": "仰天した"
+  },
+  {
+    "wordNo": 1946,
+    "word": "dread",
+    "meaning": "恐れる",
+    "sentence": "(   ) going to the dentist",
+    "jp": "歯医者に行くことを恐れる",
+    "jpBlank": "歯医者に行くことを(   )",
+    "jpAnswer": "恐れる"
+  },
+  {
+    "wordNo": 1946,
+    "word": "dread",
+    "meaning": "恐怖",
+    "sentence": "a deep sense of (   )",
+    "jp": "深い恐怖心",
+    "jpBlank": "深い(   )心",
+    "jpAnswer": "恐怖"
+  },
+  {
+    "wordNo": 1947,
+    "word": "attribute",
+    "meaning": "おかげだと考える",
+    "sentence": "(   ) his longevity to a glass of wine every day",
+    "jp": "彼の長生きは毎日1杯のワインのおかげだと考える",
+    "jpBlank": "彼の長生きは毎日1杯のワインの(   )",
+    "jpAnswer": "おかげだと考える"
+  },
+  {
+    "wordNo": 1947,
+    "word": "attributes",
+    "meaning": "特性",
+    "sentence": "have the (   ) of a great leader",
+    "jp": "偉大な指導者の特性を備えている",
+    "jpBlank": "偉大な指導者の(   )を備えている",
+    "jpAnswer": "特性"
+  },
+  {
+    "wordNo": 1948,
+    "word": "console",
+    "meaning": "慰める",
+    "sentence": "(   ) a grieving friend",
+    "jp": "嘆き悲しんでいる友だちを慰める",
+    "jpBlank": "嘆き悲しんでいる友だちを(   )",
+    "jpAnswer": "慰める"
+  },
+  {
+    "wordNo": 1949,
+    "word": "aroused",
+    "meaning": "かき立てた",
+    "sentence": "The title (   ) our interest.",
+    "jp": "そのタイトルが私たちの興味をかき立てた。",
+    "jpBlank": "そのタイトルが私たちの興味を(   )。",
+    "jpAnswer": "かき立てた"
+  },
+  {
+    "wordNo": 1950,
+    "word": "distracted",
+    "meaning": "気をそらされた",
+    "sentence": "I was (   ) by someone calling my name.",
+    "jp": "誰かが私の名前を呼ぶ声に気をそらされた。",
+    "jpBlank": "誰かが私の名前を呼ぶ声に(   )。",
+    "jpAnswer": "気をそらされた"
+  },
+  {
+    "wordNo": 1950,
+    "word": "distract",
+    "meaning": "紛らす",
+    "sentence": "(   ) me from my worries",
+    "jp": "私の悩みを紛らす",
+    "jpBlank": "私の悩みを(   )",
+    "jpAnswer": "紛らす"
+  },
+  {
+    "wordNo": 1951,
+    "word": "startled",
+    "meaning": "驚いた",
+    "sentence": "I was (   ) by his voice.",
+    "jp": "私は彼の声で驚いた。",
+    "jpBlank": "私は彼の声で(   )。",
+    "jpAnswer": "驚いた"
+  },
+  {
+    "wordNo": 1952,
+    "word": "thrilled",
+    "meaning": "ぞくぞくさせた",
+    "sentence": "Her performance (   ) me.",
+    "jp": "彼女の演奏は私をぞくぞくさせた。",
+    "jpBlank": "彼女の演奏は私を(   )。",
+    "jpAnswer": "ぞくぞくさせた"
+  },
+  {
+    "wordNo": 1952,
+    "word": "thrill",
+    "meaning": "わくわくした",
+    "sentence": "His birthday surprise gave him a (   ).",
+    "jp": "誕生日のサプライズに彼はわくわくした。",
+    "jpBlank": "誕生日のサプライズに彼は(   )。",
+    "jpAnswer": "わくわくした"
+  },
+  {
+    "wordNo": 1953,
+    "word": "humiliated",
+    "meaning": "恥をかかせた",
+    "sentence": "He (   ) me in front of my friends.",
+    "jp": "彼は友人の前で私に恥をかかせた。",
+    "jpBlank": "彼は友人の前で私に(   )。",
+    "jpAnswer": "恥をかかせた"
+  },
+  {
+    "wordNo": 1954,
+    "word": "adores",
+    "meaning": "溺愛している",
+    "sentence": "Matt (   ) his grandchildren.",
+    "jp": "マットは孫を溺愛している。",
+    "jpBlank": "マットは孫を(   )。",
+    "jpAnswer": "溺愛している"
+  },
+  {
+    "wordNo": 1955,
+    "word": "utter",
+    "meaning": "発する",
+    "sentence": "(   ) a cry of shock",
+    "jp": "びっくりして叫び声を発する",
+    "jpBlank": "びっくりして叫び声を(   )",
+    "jpAnswer": "発する"
+  },
+  {
+    "wordNo": 1955,
+    "word": "utter",
+    "meaning": "まったくの",
+    "sentence": "in an (   ) panic",
+    "jp": "まったくのパニック状態で",
+    "jpBlank": "(   )パニック状態で",
+    "jpAnswer": "まったくの"
+  },
+  {
+    "wordNo": 1956,
+    "word": "exclaimed",
+    "meaning": "叫んだ",
+    "sentence": "\"Oh my God!\" she (   ).",
+    "jp": "「なんてことなの！」と彼女は叫んだ。",
+    "jpBlank": "「なんてことなの！」と彼女は(   )。",
+    "jpAnswer": "叫んだ"
+  },
+  {
+    "wordNo": 1957,
+    "word": "shed",
+    "meaning": "流す",
+    "sentence": "(   ) tears",
+    "jp": "涙を流す",
+    "jpBlank": "涙を(   )",
+    "jpAnswer": "流す"
+  },
+  {
+    "wordNo": 1957,
+    "word": "shed",
+    "meaning": "解明する",
+    "sentence": "(   ) light on the problem",
+    "jp": "問題を解明する",
+    "jpBlank": "問題を(   )",
+    "jpAnswer": "解明する"
+  },
+  {
+    "wordNo": 1957,
+    "word": "shed",
+    "meaning": "払拭する",
+    "sentence": "(   ) a bad image",
+    "jp": "悪い印象を払拭する",
+    "jpBlank": "悪い印象を(   )",
+    "jpAnswer": "払拭する"
+  },
+  {
+    "wordNo": 1957,
+    "word": "sheds",
+    "meaning": "脱皮する",
+    "sentence": "A snake regularly (   ) its skin.",
+    "jp": "ヘビは定期的に脱皮する。",
+    "jpBlank": "ヘビは定期的に(   )。",
+    "jpAnswer": "脱皮する"
+  },
+  {
+    "wordNo": 1958,
+    "word": "resent",
+    "meaning": "憤慨する",
+    "sentence": "(   ) my boss's rude behavior",
+    "jp": "上司の無礼なふるまいに憤慨する",
+    "jpBlank": "上司の無礼なふるまいに(   )",
+    "jpAnswer": "憤慨する"
+  },
+  {
+    "wordNo": 1959,
+    "word": "plead",
+    "meaning": "懇願する",
+    "sentence": "(   ) with him to stay",
+    "jp": "彼に留まるように懇願する",
+    "jpBlank": "彼に留まるように(   )",
+    "jpAnswer": "懇願する"
+  },
+  {
+    "wordNo": 1959,
+    "word": "plead",
+    "meaning": "主張します",
+    "sentence": "I (   ) not guilty.",
+    "jp": "無罪を主張します。",
+    "jpBlank": "無罪を(   )。",
+    "jpAnswer": "主張します"
+  },
+  {
+    "wordNo": 1960,
+    "word": "yearn",
+    "meaning": "切望する",
+    "sentence": "(   ) for freedom",
+    "jp": "自由を切望する",
+    "jpBlank": "自由を(   )",
+    "jpAnswer": "切望する"
+  },
+  {
+    "wordNo": 1960,
+    "word": "yearn",
+    "meaning": "切望する",
+    "sentence": "(   ) to be a pilot",
+    "jp": "パイロットになることを切望する",
+    "jpBlank": "パイロットになることを(   )",
+    "jpAnswer": "切望する"
+  },
+  {
+    "wordNo": 1961,
+    "word": "long",
+    "meaning": "切望する",
+    "sentence": "(   ) for peace",
+    "jp": "平和を切望する",
+    "jpBlank": "平和を(   )",
+    "jpAnswer": "切望する"
+  },
+  {
+    "wordNo": 1962,
+    "word": "immersed",
+    "meaning": "没頭させられる",
+    "sentence": "be (   ) in English",
+    "jp": "英語に没頭させられる",
+    "jpBlank": "英語に(   )",
+    "jpAnswer": "没頭させられる"
+  },
+  {
+    "wordNo": 1963,
+    "word": "bewildered",
+    "meaning": "当惑した",
+    "sentence": "I was (   ) by endless paperwork.",
+    "jp": "終わりのない事務処理に当惑した。",
+    "jpBlank": "終わりのない事務処理に(   )。",
+    "jpAnswer": "当惑した"
+  },
+  {
+    "wordNo": 1964,
+    "word": "despise",
+    "meaning": "軽蔑する",
+    "sentence": "(   ) the neighbors because they are always gossiping",
+    "jp": "うわさ話ばかりしているため、近所の人たちを軽蔑する",
+    "jpBlank": "うわさ話ばかりしているため、近所の人たちを(   )",
+    "jpAnswer": "軽蔑する"
+  },
+  {
+    "wordNo": 1965,
+    "word": "willing",
+    "meaning": "嫌がらずに",
+    "sentence": "He was (   ) to help me.",
+    "jp": "彼は嫌がらずに私を助けてくれた。",
+    "jpBlank": "彼は(   )私を助けてくれた。",
+    "jpAnswer": "嫌がらずに"
+  },
+  {
+    "wordNo": 1966,
+    "word": "furious",
+    "meaning": "激怒した",
+    "sentence": "I was (   ) with him for leaving the baby alone in the car.",
+    "jp": "彼が赤ちゃんを車の中に放置したことに対して激怒した。",
+    "jpBlank": "彼が赤ちゃんを車の中に放置したことに対して(   )。",
+    "jpAnswer": "激怒した"
+  },
+  {
+    "wordNo": 1967,
+    "word": "intimate",
+    "meaning": "親密な",
+    "sentence": "an (   ) conversation",
+    "jp": "親密な会話",
+    "jpBlank": "(   )会話",
+    "jpAnswer": "親密な"
+  },
+  {
+    "wordNo": 1967,
+    "word": "intimate",
+    "meaning": "深い",
+    "sentence": "his (   ) knowledge of Japan",
+    "jp": "彼の日本に関する深い知識",
+    "jpBlank": "彼の日本に関する(   )知識",
+    "jpAnswer": "深い"
+  },
+  {
+    "wordNo": 1968,
+    "word": "aesthetic",
+    "meaning": "美的な",
+    "sentence": "from an (   ) point of view",
+    "jp": "美的な観点から",
+    "jpBlank": "(   )観点から",
+    "jpAnswer": "美的な"
+  },
+  {
+    "wordNo": 1968,
+    "word": "aesthetic",
+    "meaning": "美的な",
+    "sentence": "develop an (   ) sense",
+    "jp": "美的な感覚を磨く",
+    "jpBlank": "(   )感覚を磨く",
+    "jpAnswer": "美的な"
+  },
+  {
+    "wordNo": 1969,
+    "word": "conscience",
+    "meaning": "良心",
+    "sentence": "follow my (   )",
+    "jp": "良心に従う",
+    "jpBlank": "(   )に従う",
+    "jpAnswer": "良心"
+  },
+  {
+    "wordNo": 1970,
+    "word": "mercy",
+    "meaning": "慈悲",
+    "sentence": "beg for (   )",
+    "jp": "慈悲を乞う",
+    "jpBlank": "(   )を乞う",
+    "jpAnswer": "慈悲"
+  },
+  {
+    "wordNo": 1970,
+    "word": "mercy",
+    "meaning": "幸い",
+    "sentence": "It was a (   ) that we had seat belts.",
+    "jp": "シートベルトをしていたのは幸いだった。",
+    "jpBlank": "シートベルトをしていたのは(   )だった。",
+    "jpAnswer": "幸い"
+  },
+  {
+    "wordNo": 1971,
+    "word": "compassion",
+    "meaning": "同情する",
+    "sentence": "have (   ) for the victims of the crime",
+    "jp": "その犯罪の犠牲者たちに同情する",
+    "jpBlank": "その犯罪の犠牲者たちに(   )",
+    "jpAnswer": "同情する"
+  },
+  {
+    "wordNo": 1972,
+    "word": "impulse",
+    "meaning": "衝動的に",
+    "sentence": "buy a ring on (   )",
+    "jp": "指輪を衝動的に買う",
+    "jpBlank": "指輪を(   )買う",
+    "jpAnswer": "衝動的に"
+  },
+  {
+    "wordNo": 1973,
+    "word": "aspirations",
+    "meaning": "望み",
+    "sentence": "(   ) for peace",
+    "jp": "平和への望み",
+    "jpBlank": "平和への(   )",
+    "jpAnswer": "望み"
+  },
+  {
+    "wordNo": 1974,
+    "word": "grief",
+    "meaning": "悲しみ",
+    "sentence": "Greg is in deep (   ) over her death.",
+    "jp": "グレッグは彼女の死に対して深い悲しみに暮れている。",
+    "jpBlank": "グレッグは彼女の死に対して深い(   )に暮れている。",
+    "jpAnswer": "悲しみ"
+  },
+  {
+    "wordNo": 1975,
+    "word": "contempt",
+    "meaning": "軽蔑している",
+    "sentence": "feel (   ) for people obsessed with designer clothes",
+    "jp": "ブランドの服に夢中になっている人々を軽蔑している",
+    "jpBlank": "ブランドの服に夢中になっている人々を(   )",
+    "jpAnswer": "軽蔑している"
+  },
+  {
+    "wordNo": 1976,
+    "word": "insult",
+    "meaning": "侮辱",
+    "sentence": "take her attitude as an (   )",
+    "jp": "彼女の態度を侮辱と受け取る",
+    "jpBlank": "彼女の態度を(   )と受け取る",
+    "jpAnswer": "侮辱"
+  },
+  {
+    "wordNo": 1976,
+    "word": "insulted",
+    "meaning": "侮辱された",
+    "sentence": "I felt (   ) when nobody agreed with me.",
+    "jp": "誰も賛同してくれなかったので侮辱されたと感じた。",
+    "jpBlank": "誰も賛同してくれなかったので(   )と感じた。",
+    "jpAnswer": "侮辱された"
+  },
+  {
+    "wordNo": 1977,
+    "word": "nuisance",
+    "meaning": "迷惑なもの",
+    "sentence": "a real (   )",
+    "jp": "本当に迷惑なもの",
+    "jpBlank": "本当に(   )",
+    "jpAnswer": "迷惑なもの"
+  },
+  {
+    "wordNo": 1978,
+    "word": "surge",
+    "meaning": "高まり",
+    "sentence": "feel a (   ) of anger",
+    "jp": "怒りの高まりを感じる",
+    "jpBlank": "怒りの(   )を感じる",
+    "jpAnswer": "高まり"
+  },
+  {
+    "wordNo": 1978,
+    "word": "surge",
+    "meaning": "急増",
+    "sentence": "a (   ) in blood sugar",
+    "jp": "血糖値の急増",
+    "jpBlank": "血糖値の(   )",
+    "jpAnswer": "急増"
+  },
+  {
+    "wordNo": 1979,
+    "word": "incentive",
+    "meaning": "励み",
+    "sentence": "an (   ) to work hard",
+    "jp": "一生懸命働く励み",
+    "jpBlank": "一生懸命働く(   )",
+    "jpAnswer": "励み"
+  },
+  {
+    "wordNo": 1980,
+    "word": "outcome",
+    "meaning": "結果",
+    "sentence": "predict the (   ) of this election",
+    "jp": "この選挙の結果を予想する",
+    "jpBlank": "この選挙の(   )を予想する",
+    "jpAnswer": "結果"
+  },
+  {
+    "wordNo": 1981,
+    "word": "factor",
+    "meaning": "要因",
+    "sentence": "a key (   ) in his success",
+    "jp": "彼の成功のかぎとなる要因",
+    "jpBlank": "彼の成功のかぎとなる(   )",
+    "jpAnswer": "要因"
+  },
+  {
+    "wordNo": 1982,
+    "word": "liable",
+    "meaning": "しやすい",
+    "sentence": "Meg is (   ) to make mistakes.",
+    "jp": "メグはミスをしやすい。",
+    "jpBlank": "メグはミスを(   )。",
+    "jpAnswer": "しやすい"
+  },
+  {
+    "wordNo": 1982,
+    "word": "liable",
+    "meaning": "しやすい",
+    "sentence": "be (   ) to injury",
+    "jp": "けがをしやすい",
+    "jpBlank": "けがを(   )",
+    "jpAnswer": "しやすい"
+  },
+  {
+    "wordNo": 1982,
+    "word": "liable",
+    "meaning": "責任を負う",
+    "sentence": "be (   ) for the accident",
+    "jp": "その事故の責任を負う",
+    "jpBlank": "その事故の(   )",
+    "jpAnswer": "責任を負う"
+  },
+  {
+    "wordNo": 1983,
+    "word": "thorough",
+    "meaning": "徹底的な",
+    "sentence": "do a (   ) cleaning of our house",
+    "jp": "我が家の徹底的な掃除をする",
+    "jpBlank": "我が家の(   )掃除をする",
+    "jpAnswer": "徹底的な"
+  },
+  {
+    "wordNo": 1984,
+    "word": "adequate",
+    "meaning": "十分だ",
+    "sentence": "His salary is (   ) to support his family.",
+    "jp": "彼の給料は家族を養うには十分だ。",
+    "jpBlank": "彼の給料は家族を養うには(   )。",
+    "jpAnswer": "十分だ"
+  },
+  {
+    "wordNo": 1985,
+    "word": "overall",
+    "meaning": "全体的な",
+    "sentence": "an (   ) estimate",
+    "jp": "全体的な見積もり",
+    "jpBlank": "(   )見積もり",
+    "jpAnswer": "全体的な"
+  },
+  {
+    "wordNo": 1985,
+    "word": "Overall",
+    "meaning": "全体的に見て",
+    "sentence": "(   ), prices are still high.",
+    "jp": "全体的に見て、物価はまだ高い。",
+    "jpBlank": "(   )、物価はまだ高い。",
+    "jpAnswer": "全体的に見て"
+  },
+  {
+    "wordNo": 1986,
+    "word": "ultimate",
+    "meaning": "最終的な",
+    "sentence": "our (   ) goal",
+    "jp": "私たちの最終的な目標",
+    "jpBlank": "私たちの(   )目標",
+    "jpAnswer": "最終的な"
+  },
+  {
+    "wordNo": 1987,
+    "word": "genuine",
+    "meaning": "心からの",
+    "sentence": "a (   ) respect for Edison",
+    "jp": "エジソンに対する心からの敬意",
+    "jpBlank": "エジソンに対する(   )敬意",
+    "jpAnswer": "心からの"
+  },
+  {
+    "wordNo": 1987,
+    "word": "genuine",
+    "meaning": "本物の",
+    "sentence": "a (   ) Picasso",
+    "jp": "本物のピカソの作品",
+    "jpBlank": "(   )ピカソの作品",
+    "jpAnswer": "本物の"
+  },
+  {
+    "wordNo": 1988,
+    "word": "slight",
+    "meaning": "わずかな",
+    "sentence": "have a (   ) fever",
+    "jp": "微熱というわずかな熱がある",
+    "jpBlank": "微熱という(   )熱がある",
+    "jpAnswer": "わずかな"
+  },
+  {
+    "wordNo": 1989,
+    "word": "radical",
+    "meaning": "抜本的な",
+    "sentence": "the need for (   ) reform",
+    "jp": "抜本的な改革の必要性",
+    "jpBlank": "(   )改革の必要性",
+    "jpAnswer": "抜本的な"
+  },
+  {
+    "wordNo": 1989,
+    "word": "radical",
+    "meaning": "過激な",
+    "sentence": "a (   ) magazine",
+    "jp": "過激な雑誌",
+    "jpBlank": "(   )雑誌",
+    "jpAnswer": "過激な"
+  },
+  {
+    "wordNo": 1990,
+    "word": "trivial",
+    "meaning": "ささいな",
+    "sentence": "Don't worry about such a (   ) matter.",
+    "jp": "そんなささいなことで悩むな。",
+    "jpBlank": "そんな(   )ことで悩むな。",
+    "jpAnswer": "ささいな"
+  },
+  {
+    "wordNo": 1991,
+    "word": "potent",
+    "meaning": "強力な",
+    "sentence": "a (   ) weapon for attracting customers",
+    "jp": "客を引き寄せる強力な武器",
+    "jpBlank": "客を引き寄せる(   )武器",
+    "jpAnswer": "強力な"
+  },
+  {
+    "wordNo": 1992,
+    "word": "likewise",
+    "meaning": "同様に",
+    "sentence": "I loved her, and she loved me (   ).",
+    "jp": "私は彼女を愛していたし、同様に彼女も私を愛していた。",
+    "jpBlank": "私は彼女を愛していたし、(   )彼女も私を愛していた。",
+    "jpAnswer": "同様に"
+  },
+  {
+    "wordNo": 1993,
+    "word": "virtually",
+    "meaning": "事実上",
+    "sentence": "That is (   ) impossible.",
+    "jp": "それは事実上不可能だ。",
+    "jpBlank": "それは(   )不可能だ。",
+    "jpAnswer": "事実上"
+  },
+  {
+    "wordNo": 1994,
+    "word": "abruptly",
+    "meaning": "不意に",
+    "sentence": "The car in front stopped (   ).",
+    "jp": "前の車が不意に止まった。",
+    "jpBlank": "前の車が(   )止まった。",
+    "jpAnswer": "不意に"
+  },
+  {
+    "wordNo": 1995,
+    "word": "deliberately",
+    "meaning": "故意に",
+    "sentence": "leave the letter on the desk (   )",
+    "jp": "手紙を故意に机の上に置く",
+    "jpBlank": "手紙を(   )机の上に置く",
+    "jpAnswer": "故意に"
+  },
+  {
+    "wordNo": 1995,
+    "word": "deliberately",
+    "meaning": "慎重に",
+    "sentence": "speak slowly and (   )",
+    "jp": "ゆっくりと慎重に話す",
+    "jpBlank": "ゆっくりと(   )話す",
+    "jpAnswer": "慎重に"
+  },
+  {
+    "wordNo": 1996,
+    "word": "exclusively",
+    "meaning": "専用",
+    "sentence": "This room is (   ) for our staff.",
+    "jp": "この部屋は従業員専用です。",
+    "jpBlank": "この部屋は従業員(   )です。",
+    "jpAnswer": "専用"
+  },
+  {
+    "wordNo": 1997,
+    "word": "hence",
+    "meaning": "それゆえ",
+    "sentence": "The roads were icy; (   ) driving was not safe.",
+    "jp": "道路が凍っていた。それゆえ、車の運転は危険だった。",
+    "jpBlank": "道路が凍っていた。(   )、車の運転は危険だった。",
+    "jpAnswer": "それゆえ"
+  },
+  {
+    "wordNo": 1998,
+    "word": "namely",
+    "meaning": "すなわち",
+    "sentence": "two basic problems, (   ), time and money",
+    "jp": "2つの基本的な問題、すなわち時間とお金",
+    "jpBlank": "2つの基本的な問題、(   )時間とお金",
+    "jpAnswer": "すなわち"
+  },
+  {
+    "wordNo": 1999,
+    "word": "allegedly",
+    "meaning": "伝えられている",
+    "sentence": "They were (   ) involved in the murder.",
+    "jp": "彼らはその殺人事件に関与したと伝えられている。",
+    "jpBlank": "彼らはその殺人事件に関与したと(   )。",
+    "jpAnswer": "伝えられている"
+  },
+  {
+    "wordNo": 2000,
+    "word": "whereas",
+    "meaning": "一方",
+    "sentence": "Tom is quiet, (   ) his brother is rather talkative.",
+    "jp": "トムは無口だが、一方、彼の弟はかなりおしゃべりだ。",
+    "jpBlank": "トムは無口だが、(   )、彼の弟はかなりおしゃべりだ。",
+    "jpAnswer": "一方"
+  }
+]
