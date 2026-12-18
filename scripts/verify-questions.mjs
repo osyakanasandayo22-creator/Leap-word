@@ -75,9 +75,19 @@ for(const q of all){
  const picture=exampleAssets[selection.image]||images[selection.image];
  assert(picture?.url && picture.page && picture.license,`Missing example image ${q.wordNo}`);
 }
-for(const n of [572,615]){
+for(const n of [572,615,1214]){
  const selections=all.filter(q=>q.wordNo===n).map(q=>exampleImages[q.wordNo+'|'+q.sentence].image);
- assert.equal(new Set(selections).size,2,`Distinct pictures for senses of ${n}`);
+ assert.equal(new Set(selections).size,selections.length,`Distinct pictures for senses of ${n}`);
+}
+const identifyImages=all.filter(q=>q.wordNo===1214).map(q=>exampleImages[q.wordNo+'|'+q.sentence]);
+assert.equal(identifyImages.find(s=>s.caption.includes('指紋')).image,'35d66d723e0a4e3a');
+assert.equal(exampleImages['1214|(   ) with that character'].image,'movie-empathy');
+assert.match(exampleImages['1214|(   ) with that character'].caption,/感情移入/);
+for(const q of all){
+ const selection=exampleImages[q.wordNo+'|'+q.sentence];
+ if(selection.image==='35d66d723e0a4e3a'){
+  assert.match(q.jp,/指紋|鑑識|身元/,`Fingerprint image used for unrelated example ${q.wordNo}`);
+ }
 }
 for (const n of new Set(all.map(q=>q.wordNo))) {
  const detail=details[n];

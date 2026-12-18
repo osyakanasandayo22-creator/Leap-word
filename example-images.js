@@ -95,6 +95,94 @@ const exampleImageAssets = {
     "licenseUrl": "https://www.flickr.com/commons/usage/",
     "page": "https://commons.wikimedia.org/wiki/File:Tennis_player_in_action_on_a_tennis_court_(6897282440).jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Tennis_player_in_action_on_a_tennis_court_(6897282440).jpg/330px-Tennis_player_in_action_on_a_tennis_court_(6897282440).jpg"
+  },
+  "movie-audience": {
+    "title": "People Watching a Movie at the Cinema",
+    "artist": "Pavel Danilyuk / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/people-watching-a-movie-at-the-cinema-7234236/",
+    "url": "https://images.pexels.com/photos/7234236/pexels-photo-7234236.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "movie-empathy": {
+    "title": "Two Women Crying over Movie",
+    "artist": "Ron Lach / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/two-women-crying-over-movie-9999344/",
+    "url": "https://images.pexels.com/photos/9999344/pexels-photo-9999344.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "comforting-friend": {
+    "title": "Woman Comforting Friend",
+    "artist": "Polina Zimmerman / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/woman-comforting-friend-3958463/",
+    "url": "https://images.pexels.com/photos/3958463/pexels-photo-3958463.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "choosing-pillows": {
+    "title": "Man and Woman in Furniture Shop Choosing Pillows",
+    "artist": "Antoni Shkraba / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/man-and-woman-in-furniture-shop-choosing-pillows-5486158/",
+    "url": "https://images.pexels.com/photos/5486158/pexels-photo-5486158.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "young-adults": {
+    "title": "Group of People",
+    "artist": "Athena Sandrini / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/group-of-people-2962245/",
+    "url": "https://images.pexels.com/photos/2962245/pexels-photo-2962245.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "building-blocks": {
+    "title": "Child Playing with Toy Blocks on Floor",
+    "artist": "Kaboompics / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/child-playing-with-toy-blocks-on-floor-7269709/",
+    "url": "https://images.pexels.com/photos/7269709/pexels-photo-7269709.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "acoustic-guitar": {
+    "title": "Photo of Person Playing Acoustic Guitar",
+    "artist": "Brent Keane / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/photo-of-person-playing-acoustic-guitar-1751731/",
+    "url": "https://images.pexels.com/photos/1751731/pexels-photo-1751731.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "sand": {
+    "title": "Close Up of Sand on Beach",
+    "artist": "Mathilde Langevin / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/close-up-of-sand-on-beach-13878094/",
+    "url": "https://images.pexels.com/photos/13878094/pexels-photo-13878094.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "resting-eyes": {
+    "title": "A Woman Sleeping Soundly",
+    "artist": "KATRIN BOLOVTSOVA / Pexels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/a-woman-sleeping-soundly-7445209/",
+    "url": "https://images.pexels.com/photos/7445209/pexels-photo-7445209.jpeg?auto=compress&dpr=1&h=750&w=1260"
+  },
+  "oil-well": {
+    "title": "Oil pumpjack in the Permian Basin.jpg",
+    "artist": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/330px-Oil_pumpjack_in_the_Permian_Basin.jpg"
+  },
+  "snake-skin": {
+    "title": "Skin shed by snake.jpg",
+    "artist": "Kiran Vati K",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Skin_shed_by_snake.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Skin_shed_by_snake.jpg/330px-Skin_shed_by_snake.jpg"
   }
 };
 const exampleImages = {
@@ -123,12 +211,12 @@ const exampleImages = {
     "caption": "本が並ぶ図書館の書棚"
   },
   "4|leave a (   ) for the waiter": {
-    "image": "5c49c1f495e3c9ff",
-    "caption": "手帳に予定を書き込む人"
+    "image": "9a5d2a217f3934b9",
+    "caption": "サービスへのお礼に渡すお金"
   },
   "4|the (   ) of my toes": {
-    "image": "5c49c1f495e3c9ff",
-    "caption": "手帳に予定を書き込む人"
+    "image": "1e890db0b2fba54b",
+    "caption": "足の先にある足指"
   },
   "5|(   ) the problem with a specialist": {
     "image": "91290391efdc42db",
@@ -155,8 +243,8 @@ const exampleImages = {
     "caption": "会議で演説する人"
   },
   "8|Does anyone (   ) this umbrella?": {
-    "image": "f1a3563d8808f55b",
-    "caption": "会議で演説する人"
+    "image": "91290391efdc42db",
+    "caption": "相手に自分の事情を伝える二人"
   },
   "8|make a (   ) against the insurance company": {
     "image": "f1a3563d8808f55b",
@@ -167,8 +255,8 @@ const exampleImages = {
     "caption": "一緒に歌を聴く若者たち"
   },
   "9|(   ) of a headache": {
-    "image": "4de648f96e3cee7b",
-    "caption": "悲しみに沈む女性"
+    "image": "2a41fec5887e519a",
+    "caption": "体の不調を相談する患者"
   },
   "10|(   ) him some coffee": {
     "image": "1167d76bad854a56",
@@ -207,8 +295,8 @@ const exampleImages = {
     "caption": "公の場で謝罪する人々"
   },
   "15|(   ) me, but do you happen to know where the station is?": {
-    "image": "1c667f428dd57ff7",
-    "caption": "公の場で謝罪する人々"
+    "image": "70b802b8a19e72a8",
+    "caption": "駅の場所を尋ねる場面を連想"
   },
   "15|He was (   ) from the exam.": {
     "image": "60808957fea59c71",
@@ -219,8 +307,8 @@ const exampleImages = {
     "caption": "年中行事を祝う人々"
   },
   "16|(   ) Mass": {
-    "image": "5564b22af9221362",
-    "caption": "年中行事を祝う人々"
+    "image": "d2d882ced62de581",
+    "caption": "宗教の儀式が行われる神殿"
   },
   "17|(   ) her on her exam results": {
     "image": "5564b22af9221362",
@@ -259,8 +347,8 @@ const exampleImages = {
     "caption": "会話を楽しむ三人"
   },
   "24|(   ) your opinions clearly.": {
-    "image": "49127b7330f9bc02",
-    "caption": "さまざまな人の肖像画"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "24|on the 9:00 a.m. (   ) (train)": {
     "image": "a5899d9eb41895e1",
@@ -343,16 +431,16 @@ const exampleImages = {
     "caption": "土から芽を出す植物"
   },
   "34|(   ) software": {
-    "image": "e05d34d65a10eb1c",
-    "caption": "土から芽を出す植物"
+    "image": "48e7aea509b163ac",
+    "caption": "パソコンで文書を編集する画面"
   },
   "34|(   ) your ideas": {
     "image": "b2b5686e6943e50e",
     "caption": "考え込む姿の彫刻"
   },
   "34|(   ) pneumonia": {
-    "image": "e05d34d65a10eb1c",
-    "caption": "土から芽を出す植物"
+    "image": "2a41fec5887e519a",
+    "caption": "聴診器で患者を診察する医師"
   },
   "35|improve my tennis (   )": {
     "image": "9b4604db96928a45",
@@ -363,8 +451,8 @@ const exampleImages = {
     "caption": "目標までの過程を示す図"
   },
   "37|show my musical (   )": {
-    "image": "9035674e6aa0639d",
-    "caption": "一緒に歌を聴く若者たち"
+    "image": "2c95147b1ef607de",
+    "caption": "優秀な成績を表すトロフィー"
   },
   "38|make an (   ) to be on time": {
     "image": "8c3bfe8521f9ee7c",
@@ -395,8 +483,8 @@ const exampleImages = {
     "caption": "目標を立てる過程の図"
   },
   "41|I (   ) to catch the last train.": {
-    "image": "93607d173b23b74f",
-    "caption": "牧場にいる馬"
+    "image": "70b802b8a19e72a8",
+    "caption": "多くの乗客が行き交う駅"
   },
   "41|(   ) my time effectively": {
     "image": "9dfc7940c12d4733",
@@ -411,8 +499,8 @@ const exampleImages = {
     "caption": "授業を受ける生徒たち"
   },
   "43|(   ) rice and vegetables": {
-    "image": "629695cad51040fc",
-    "caption": "野菜や果物などの食品"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "43|(   ) a ticket from my pocket": {
     "image": "c3cfe96bb2a2f164",
@@ -423,8 +511,8 @@ const exampleImages = {
     "caption": "トラクターで畑を耕す農家"
   },
   "44|(   ) a website": {
-    "image": "d856775489c9bce1",
-    "caption": "ダ・ヴィンチが描いたモナ・リザ"
+    "image": "48e7aea509b163ac",
+    "caption": "パソコンで文書を編集する画面"
   },
   "44|(   ) new problems": {
     "image": "d856775489c9bce1",
@@ -455,12 +543,12 @@ const exampleImages = {
     "caption": "港に積まれた大量のコンテナ"
   },
   "47|(   ) some money every month.": {
-    "image": "64ba244e92db5f9d",
-    "caption": "港に積まれた大量のコンテナ"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "47|You (   ) my life.": {
-    "image": "64ba244e92db5f9d",
-    "caption": "港に積まれた大量のコンテナ"
+    "image": "cafc2ecdcd9d90f4",
+    "caption": "救助活動を行う救助隊"
   },
   "47|answer all of the questions (   ) one": {
     "image": "39033e20b1e5775a",
@@ -483,8 +571,8 @@ const exampleImages = {
     "caption": "病院の建物"
   },
   "50|My body is in good (   ).": {
-    "image": "d96a9c072cf14c21",
-    "caption": "和平協定に署名する人々"
+    "image": "2a41fec5887e519a",
+    "caption": "聴診器で患者を診察する医師"
   },
   "50|work under bad (   )": {
     "image": "d96a9c072cf14c21",
@@ -588,11 +676,11 @@ const exampleImages = {
   },
   "61|This wine has a strong acid (   ).": {
     "image": "5a5246625e720344",
-    "caption": "舌の味蕾の図"
+    "caption": "舌の味蕾で味を感じる"
   },
   "61|have good (   ) in clothes": {
-    "image": "5a5246625e720344",
-    "caption": "舌の味蕾を示した図"
+    "image": "198d84a0288656cd",
+    "caption": "服の好みやセンスを表すファッション"
   },
   "62|It is against the (   ).": {
     "image": "80dc84991f580791",
@@ -659,12 +747,12 @@ const exampleImages = {
     "caption": "街を行き交う大勢の人"
   },
   "71|his (   ) language": {
-    "image": "5a8baa4ebe190d23",
-    "caption": "子羊を育てる羊"
+    "image": "e1e8c5db1e4755bd",
+    "caption": "英語の辞書"
   },
   "71|a (   ) of Japan": {
     "image": "5a8baa4ebe190d23",
-    "caption": "子羊を育てる羊"
+    "caption": "親羊と子羊"
   },
   "72|find a job (   )": {
     "image": "f26ce5e58b7a7179",
@@ -708,15 +796,15 @@ const exampleImages = {
   },
   "76|a national (   )": {
     "image": "f87c1058a3eb1c73",
-    "caption": "金色の古代の宝物"
+    "caption": "大切に保管された古代の宝物"
   },
   "76|My secretary is a real (   ).": {
     "image": "f87c1058a3eb1c73",
     "caption": "金色の古代の宝物"
   },
   "76|(   ) this moment with her": {
-    "image": "f87c1058a3eb1c73",
-    "caption": "金色の古代の宝物"
+    "image": "0a445658e9e7dbae",
+    "caption": "大切な人と抱き合う二人"
   },
   "77|follow the latest (   )": {
     "image": "198d84a0288656cd",
@@ -727,8 +815,8 @@ const exampleImages = {
     "caption": "色とりどりの折り鶴"
   },
   "77|(   ) stone tools": {
-    "image": "198d84a0288656cd",
-    "caption": "ファッションショーのモデル"
+    "image": "8a3bc7f2c3bbb402",
+    "caption": "鍛冶の作業を描いた絵"
   },
   "78|the general (   )": {
     "image": "19146ee9a28c1cd3",
@@ -771,8 +859,8 @@ const exampleImages = {
     "caption": "現金の硬貨と紙幣"
   },
   "83|a (   ) offence": {
-    "image": "0f2a91583f724ea2",
-    "caption": "パリの大通りを描いた絵"
+    "image": "80dc84991f580791",
+    "caption": "罪に対する刑罰を決める裁判"
   },
   "84|his (   ) of mind": {
     "image": "e5328e9a29df7c3e",
@@ -819,8 +907,8 @@ const exampleImages = {
     "caption": "二つの数を足して合計する図"
   },
   "87|(   ) up the main points": {
-    "image": "0d88d76902fd2697",
-    "caption": "二つの数を足して合計する図"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "重要な内容を書き留める手元"
   },
   "88|our (   ) for this trip": {
     "image": "5eded82234e2cd83",
@@ -835,8 +923,8 @@ const exampleImages = {
     "caption": "現金の硬貨と紙幣"
   },
   "89|legal (   )": {
-    "image": "09f92df8c56e7fb1",
-    "caption": "商品が並ぶ街の市場"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "90|Taxi (   ) are low in Singapore.": {
     "image": "9a5d2a217f3934b9",
@@ -844,7 +932,7 @@ const exampleImages = {
   },
   "91|May we have the (   )?": {
     "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "caption": "硬貨と紙幣"
   },
   "91|the phone (   )": {
     "image": "new-phone",
@@ -871,8 +959,8 @@ const exampleImages = {
     "caption": "商品が並ぶ街の市場"
   },
   "92|(   ) email addresses with him": {
-    "image": "a185dff1d276cb1a",
-    "caption": "商品が並ぶスーパーマーケット"
+    "image": "48e7aea509b163ac",
+    "caption": "パソコンで文書を編集する画面"
   },
   "93|achieve (   ) and power": {
     "image": "80dc84991f580791",
@@ -907,8 +995,8 @@ const exampleImages = {
     "caption": "自動車の製造工場"
   },
   "96|I always enjoy his (   ).": {
-    "image": "c4349db43717a414",
-    "caption": "餌を分け合う二羽の鳥"
+    "image": "9a54b9be37bb4894",
+    "caption": "仲良く過ごす友人たち"
   },
   "96|People judge you by the (   ) you keep.": {
     "image": "9a54b9be37bb4894",
@@ -927,8 +1015,8 @@ const exampleImages = {
     "caption": "ユーロの硬貨と紙幣"
   },
   "98|(   ) a reputation as a hard worker": {
-    "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "image": "dd28b012855c789d",
+    "caption": "評価を得た人に向けられる拍手"
   },
   "99|My back (   ) a lot.": {
     "image": "2a41fec5887e519a",
@@ -955,8 +1043,8 @@ const exampleImages = {
     "caption": "竜巻で壊れた家々"
   },
   "101|claim (   )": {
-    "image": "d92e8be461de563e",
-    "caption": "病院の建物"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "102|(   ) all weapons": {
     "image": "9ac0796ac390aaa6",
@@ -1008,7 +1096,7 @@ const exampleImages = {
   },
   "110|the (   ) at that department store": {
     "image": "09f92df8c56e7fb1",
-    "caption": "商品が並ぶ街の市場"
+    "caption": "屋外市場に並ぶ商品"
   },
   "110|a bank (   )": {
     "image": "882a7a6a9e12e28b",
@@ -1043,16 +1131,16 @@ const exampleImages = {
     "caption": "通りを歩く人々"
   },
   "115|(   ) for the beach": {
-    "image": "9a90ce04b369d4c9",
-    "caption": "平均を中心に分布する統計曲線"
+    "image": "31f21895fc651f9f",
+    "caption": "目的地へ向かって進む小舟"
   },
   "115|an investigative team (   ) by Mr. Nakahara": {
     "image": "10b9d4b7c2c1d55b",
     "caption": "虫眼鏡で対象を調べる"
   },
   "116|Someone was (   ) me.": {
-    "image": "9dfc7940c12d4733",
-    "caption": "時間が経つと砂が落ちる砂時計"
+    "image": "4e6073abfe20f8ba",
+    "caption": "街を歩く人々"
   },
   "116|(   ) his advice": {
     "image": "86a5d27b9b33bd21",
@@ -1067,8 +1155,8 @@ const exampleImages = {
     "caption": "青空を飛ぶ飛行機"
   },
   "118|Light (   ) faster than sound.": {
-    "image": "f26ce5e58b7a7179",
-    "caption": "青空を飛ぶ旅客機"
+    "image": "b8290550f5c4a248",
+    "caption": "空間を伝わって進む光"
   },
   "119|(   ) the post office": {
     "image": "900ad695ed2d79c6",
@@ -1083,8 +1171,8 @@ const exampleImages = {
     "caption": "授業を受ける生徒たち"
   },
   "119|(   ) me the salt, please.": {
-    "image": "a1e990e7bcf973ed",
-    "caption": "上から見た高速道路の分岐"
+    "image": "bc3faa8b5484eb78",
+    "caption": "食べ物を相手に分け渡す"
   },
   "119|as time (   )": {
     "image": "9dfc7940c12d4733",
@@ -1111,8 +1199,8 @@ const exampleImages = {
     "caption": "山々が広がるブルーマウンテンズ"
   },
   "121|her (   ) talent": {
-    "image": "d1e6e2daa78839ed",
-    "caption": "山々が広がるブルーマウンテンズ"
+    "image": "2c95147b1ef607de",
+    "caption": "才能を生かして獲得した賞"
   },
   "122|He is (   ) to become a star player.": {
     "image": "267b2483b2728f96",
@@ -1167,20 +1255,20 @@ const exampleImages = {
     "caption": "さまざまなパズル"
   },
   "129|(   ) all the players on": {
-    "image": "267b2483b2728f96",
-    "caption": "自転車選手がゴール地点を通過する瞬間"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "129|His arrival (   ) me up.": {
     "image": "70b802b8a19e72a8",
     "caption": "パリの大きな駅の構内"
   },
   "129|give a (   )": {
-    "image": "224517d27f7a1a88",
-    "caption": "レースで走る人たち"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "129|\"(   )!\" shouted Adam.": {
-    "image": "224517d27f7a1a88",
-    "caption": "レースで走る人たち"
+    "image": "829d0a778cee110e",
+    "caption": "飲み物を入れたグラス"
   },
   "130|(   ) people to bike to work": {
     "image": "7dfca253f8c33912",
@@ -1211,8 +1299,8 @@ const exampleImages = {
     "caption": "文書を編集するソフトの画面"
   },
   "132|(   ) the flu": {
-    "image": "48e7aea509b163ac",
-    "caption": "文書を編集するソフトの画面"
+    "image": "1a45a948d8995a21",
+    "caption": "汚れを洗い落とす手洗い"
   },
   "133|(   ) that he is a great scientist": {
     "image": "73c80e603568f35f",
@@ -1236,7 +1324,7 @@ const exampleImages = {
   },
   "136|(   ) the last train": {
     "image": "70b802b8a19e72a8",
-    "caption": "パリの鉄道駅の構内"
+    "caption": "多くの乗客が行き交う駅"
   },
   "136|(   ) school for two days": {
     "image": "a59d468a66ecc863",
@@ -1283,16 +1371,16 @@ const exampleImages = {
     "caption": "和平協定に署名する人々"
   },
   "139|Can I have the (   ), please?": {
-    "image": "4df2eed7e2682887",
-    "caption": "さまざまなパズル"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "139|have a medical (   ) (up)": {
     "image": "2a41fec5887e519a",
     "caption": "患者を診察する医師"
   },
   "139|hold their activities in (   )": {
-    "image": "4df2eed7e2682887",
-    "caption": "さまざまなパズル"
+    "image": "7bf536644e29f16a",
+    "caption": "停止を示す道路標識"
   },
   "140|(   ) the comic under the pillow": {
     "image": "8d67cc8932580c25",
@@ -1311,16 +1399,16 @@ const exampleImages = {
     "caption": "数を引いて差を求める図"
   },
   "141|a cart (   ) by two horses": {
-    "image": "d856775489c9bce1",
-    "caption": "ダ・ヴィンチが描いたモナ・リザ"
+    "image": "2c0ae22c09fc5f37",
+    "caption": "物を引っ張るためのロープ"
   },
   "142|(   ) the Me Too movement": {
     "image": "12db26012a07b62d",
     "caption": "集団で体を動かす人たち"
   },
   "142|(   ) pipes together": {
-    "image": "39a017b6c4df08ba",
-    "caption": "サッカーをする選手たち"
+    "image": "7e5f320662f09569",
+    "caption": "つながった金属の鎖"
   },
   "142|(   ) us for lunch.": {
     "image": "efc1b9fe59f67445",
@@ -1344,7 +1432,7 @@ const exampleImages = {
   },
   "143|a (   ) of 100 meters": {
     "image": "e54e930bebc2109b",
-    "caption": "石を投げる人"
+    "caption": "物を遠くへ投げる動作"
   },
   "144|(   ) five machines at once": {
     "image": "9b4604db96928a45",
@@ -1359,12 +1447,12 @@ const exampleImages = {
     "caption": "自動車の製造工場"
   },
   "145|(   ) a bicycle": {
-    "image": "7dfca253f8c33912",
-    "caption": "アムステルダムの自転車利用者"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "145|(   ) damage to his neck": {
-    "image": "2fc1b4cc2c55fa30",
-    "caption": "釘を打つための金づち"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "145|a smartphone under (   )": {
     "image": "new-phone",
@@ -1415,8 +1503,8 @@ const exampleImages = {
     "caption": "ボトルからコップに水を注ぐ人"
   },
   "149|It (   ) all night.": {
-    "image": "693992b9e164f5ac",
-    "caption": "ボトルからコップに水を注ぐ人"
+    "image": "3b261ef3ccc41e41",
+    "caption": "大きな雲が広がる空"
   },
   "150|(   ) coffee all over my laptop": {
     "image": "48e7aea509b163ac",
@@ -1447,8 +1535,8 @@ const exampleImages = {
     "caption": "事故で損傷した自動車"
   },
   "153|She was (   ) with a silver spoon in her mouth.": {
-    "image": "12db26012a07b62d",
-    "caption": "集団で体を動かす人たち"
+    "image": "5a8baa4ebe190d23",
+    "caption": "親羊と子羊"
   },
   "154|(   ) the surface of Mars": {
     "image": "cbae71b050d2dff1",
@@ -1459,8 +1547,8 @@ const exampleImages = {
     "caption": "目標までの過程を示す図"
   },
   "155|What (   ) to her?": {
-    "image": "ed79137598db0fc4",
-    "caption": "六面のサイコロ"
+    "image": "b02773b2bc131fe4",
+    "caption": "何かが起きて驚く人"
   },
   "155|I (   ) to meet him.": {
     "image": "ed79137598db0fc4",
@@ -1523,8 +1611,8 @@ const exampleImages = {
     "caption": "現金の硬貨と紙幣"
   },
   "163|This soup (   ) various herbs.": {
-    "image": "3927249657d60e16",
-    "caption": "積み重ねられた収納容器"
+    "image": "31f2e250c5ffb82c",
+    "caption": "台所で調理をする女性"
   },
   "163|I cannot (   ) my anger.": {
     "image": "f8c35fc35ba1ddc4",
@@ -1555,8 +1643,8 @@ const exampleImages = {
     "caption": "食べ物を分け合う二人"
   },
   "165|a (   ) of the profits": {
-    "image": "bc3faa8b5484eb78",
-    "caption": "食べ物を分け合う二人"
+    "image": "9a5d2a217f3934b9",
+    "caption": "利益として分けられるお金"
   },
   "166|(   ) teddy bears": {
     "image": "3927249657d60e16",
@@ -1615,16 +1703,16 @@ const exampleImages = {
     "caption": "温度計で気温を測る"
   },
   "173|She is in the eighth (   ).": {
-    "image": "91e16ba8abaae31a",
-    "caption": "警察学校の卒業式"
+    "image": "60808957fea59c71",
+    "caption": "生徒が教室で授業を受ける"
   },
   "173|low-(   ) products": {
     "image": "91e16ba8abaae31a",
     "caption": "警察学校の卒業式"
   },
   "173|a high (   ) in math": {
-    "image": "d4d09fdb17efebb6",
-    "caption": "幾何学を教える先生"
+    "image": "2c95147b1ef607de",
+    "caption": "優秀な成績を表すトロフィー"
   },
   "174|a college (   )": {
     "image": "f83d069fb4ff3c30",
@@ -1755,8 +1843,8 @@ const exampleImages = {
     "caption": "手帳に予定を書き込む人"
   },
   "190|(   ) other people's opinions": {
-    "image": "9a54b9be37bb4894",
-    "caption": "仲の良い人々"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "191|(   ) all the possibilities": {
     "image": "b2b5686e6943e50e",
@@ -1847,12 +1935,12 @@ const exampleImages = {
     "caption": "実験を行う研究者たち"
   },
   "201|prevent marine (   )": {
-    "image": "aea861d962c3ca27",
-    "caption": "宇宙から見た太平洋"
+    "image": "7bf536644e29f16a",
+    "caption": "停止を示す道路標識"
   },
   "202|Snow is a rare (   ) in this area.": {
-    "image": "7e256983d7ae3a01",
-    "caption": "人の目の接写"
+    "image": "a676683b38aee0ff",
+    "caption": "雪のある冬の風景"
   },
   "202|recover my (   )": {
     "image": "7e256983d7ae3a01",
@@ -1867,8 +1955,8 @@ const exampleImages = {
     "caption": "対象を違う方向から見た図"
   },
   "203|Skiing is (   ) as the national sport of Norway.": {
-    "image": "7e256983d7ae3a01",
-    "caption": "人の目の接写"
+    "image": "12db26012a07b62d",
+    "caption": "スポーツや運動をする人々"
   },
   "204|the beautiful (   ) of Scotland": {
     "image": "d1e6e2daa78839ed",
@@ -1883,8 +1971,8 @@ const exampleImages = {
     "caption": "山々が広がるブルーマウンテンズ"
   },
   "205|the true (   ) of the problem": {
-    "image": "d1e6e2daa78839ed",
-    "caption": "山々が広がるブルーマウンテンズ"
+    "image": "73c80e603568f35f",
+    "caption": "物事の性質を観察する研究者"
   },
   "206|sunflower (   )": {
     "image": "e05d34d65a10eb1c",
@@ -1960,7 +2048,7 @@ const exampleImages = {
   },
   "214|The streets are (   ).": {
     "image": "2b9bd402e8a27f61",
-    "caption": "洪水で道路が浸水した街"
+    "caption": "洪水で道路が水浸しになった街"
   },
   "215|The pond (   ) over.": {
     "image": "d990c51fb1c06ac5",
@@ -2040,7 +2128,7 @@ const exampleImages = {
   },
   "227|Bob (   ) went there.": {
     "image": "e9f1c48ff1b4c5cd",
-    "caption": "一人で過ごす人物の絵"
+    "caption": "一人だけでいる人物の絵"
   },
   "228|have a positive (   ) toward life": {
     "image": "4e6073abfe20f8ba",
@@ -2079,8 +2167,8 @@ const exampleImages = {
     "caption": "ダ・ヴィンチが描いたモナ・リザ"
   },
   "232|check the (   ) of the report": {
-    "image": "491c779377c12433",
-    "caption": "作業内容を確認するチェックリスト"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "手帳に記入する手元"
   },
   "232|see the (   ) of the building": {
     "image": "7e256983d7ae3a01",
@@ -2287,12 +2375,12 @@ const exampleImages = {
     "caption": "様々な姿勢を実演する人物"
   },
   "259|a (   ) flight to Paris": {
-    "image": "a1e990e7bcf973ed",
-    "caption": "上から見た高速道路の分岐"
+    "image": "f26ce5e58b7a7179",
+    "caption": "青空を飛ぶ旅客機"
   },
   "259|(   ) the play": {
-    "image": "a1e990e7bcf973ed",
-    "caption": "上から見た高速道路の分岐"
+    "image": "movie-audience",
+    "caption": "演出された作品を鑑賞する観客"
   },
   "259|(   ) their attention to this problem": {
     "image": "19c83ccb20846132",
@@ -2323,8 +2411,8 @@ const exampleImages = {
     "caption": "結婚式で抱き合う人々"
   },
   "264|a (   ) age group": {
-    "image": "35d66d723e0a4e3a",
-    "caption": "人の指紋"
+    "image": "young-adults",
+    "caption": "ある年齢層の若者たち"
   },
   "264|(   ) instructions": {
     "image": "10b9d4b7c2c1d55b",
@@ -2447,8 +2535,8 @@ const exampleImages = {
     "caption": "現金の硬貨と紙幣"
   },
   "276|(   ) him as a good poet": {
-    "image": "d4d09fdb17efebb6",
-    "caption": "幾何学を教える先生"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "277|memorize a list of (   )": {
     "image": "491c779377c12433",
@@ -2483,8 +2571,8 @@ const exampleImages = {
     "caption": "二つの数を足して合計する図"
   },
   "279|pay a little (   )": {
-    "image": "0d88d76902fd2697",
-    "caption": "二つの数を足して合計する図"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "280|I'm not (   ) yet.": {
     "image": "491c779377c12433",
@@ -2536,7 +2624,7 @@ const exampleImages = {
   },
   "284|That tie (   ) you.": {
     "image": "c99bc2a0346ea266",
-    "caption": "並べられた衣服"
+    "caption": "衣服を整理して並べたもの"
   },
   "284|file a (   ) against her": {
     "image": "80dc84991f580791",
@@ -2544,7 +2632,7 @@ const exampleImages = {
   },
   "284|a three-piece (   )": {
     "image": "c99bc2a0346ea266",
-    "caption": "並べられた衣服"
+    "caption": "さまざまな服が並んだ写真"
   },
   "285|In some (   ), honesty does not pay.": {
     "image": "4df2eed7e2682887",
@@ -2608,7 +2696,7 @@ const exampleImages = {
   },
   "290|change jobs many (   )": {
     "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "caption": "時間や回数を思い浮かべる時計"
   },
   "290|This one is three (   ) as large as that one.": {
     "image": "4b312fc6ebd9ec3c",
@@ -2620,7 +2708,7 @@ const exampleImages = {
   },
   "290|the next (   ) you come here": {
     "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "caption": "次の時刻を示す時計"
   },
   "291|wait for a long (   )": {
     "image": "9dfc7940c12d4733",
@@ -2628,15 +2716,15 @@ const exampleImages = {
   },
   "291|from (   ) to time": {
     "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "caption": "時々起きることを連想する時計"
   },
   "291|all the (   )": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "9dfc7940c12d4733",
+    "caption": "時間の経過を表す砂時計"
   },
   "291|in (   )": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "9dfc7940c12d4733",
+    "caption": "時間が経過する砂時計"
   },
   "291|on (   )": {
     "image": "c2554a2cfa4abb05",
@@ -2647,16 +2735,16 @@ const exampleImages = {
     "caption": "針のある時計"
   },
   "291|take one's (   )": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "a59d468a66ecc863",
+    "caption": "ベンチでゆっくり休む人"
   },
   "291|one at a (   )": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "0c2e0c1e2ce389ef",
+    "caption": "一度に一つずつ選べるドーナツ"
   },
   "291|twice as (   )": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "4b312fc6ebd9ec3c",
+    "caption": "同じ数を二つ分に増やす掛け算の図"
   },
   "292|The station is ten (   ) walk from here.": {
     "image": "c2554a2cfa4abb05",
@@ -2699,12 +2787,12 @@ const exampleImages = {
     "caption": "世代をつなげた家系図"
   },
   "294|the (   ) of wealth": {
-    "image": "20ce10ddbd0f81c8",
-    "caption": "世代をつなげた家系図"
+    "image": "9a5d2a217f3934b9",
+    "caption": "事業などで生み出される富"
   },
   "294|hydropower (   )": {
-    "image": "20ce10ddbd0f81c8",
-    "caption": "世代をつなげた家系図"
+    "image": "beffbdc4b6ea57a8",
+    "caption": "発電にも利用されるタービン"
   },
   "295|celebrate our school's 100th (   )": {
     "image": "5564b22af9221362",
@@ -2743,8 +2831,8 @@ const exampleImages = {
     "caption": "飾られた大会のトロフィー"
   },
   "299|I went up Tokyo Tower for the (   ) time in my life.": {
-    "image": "2c95147b1ef607de",
-    "caption": "飾られた大会のトロフィー"
+    "image": "5a8baa4ebe190d23",
+    "caption": "親羊と子羊"
   },
   "299|When I (   ) met her, she was a student.": {
     "image": "60808957fea59c71",
@@ -2792,7 +2880,7 @@ const exampleImages = {
   },
   "304|without (   )": {
     "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "caption": "時刻を確認するための時計"
   },
   "305|(   ) two books from the library": {
     "image": "9a5d2a217f3934b9",
@@ -2815,8 +2903,8 @@ const exampleImages = {
     "caption": "教室で授業を受ける生徒たち"
   },
   "307|pay a high (   )": {
-    "image": "06b82e02b83a7438",
-    "caption": "建物の外観"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "308|(   ) students with an opportunity to study in the U.K.": {
     "image": "60808957fea59c71",
@@ -2871,8 +2959,8 @@ const exampleImages = {
     "caption": "ユーロの硬貨と紙幣"
   },
   "313|(   ) that we face a real challenge": {
-    "image": "5c49c1f495e3c9ff",
-    "caption": "手帳に予定を書き込む人"
+    "image": "3d65bf3258323619",
+    "caption": "会議で問題点を指摘する場面"
   },
   "313|Please (   ) that the homework is due on Friday.": {
     "image": "19c83ccb20846132",
@@ -2923,8 +3011,8 @@ const exampleImages = {
     "caption": "疑問を表すクエスチョンマーク"
   },
   "317|a six-(   ) guitar": {
-    "image": "2c0ae22c09fc5f37",
-    "caption": "何本もの丈夫なロープ"
+    "image": "acoustic-guitar",
+    "caption": "ギターの弦を指で弾く"
   },
   "318|enjoy my (   ) time": {
     "image": "bcd0b7daa5d1f715",
@@ -2940,7 +3028,7 @@ const exampleImages = {
   },
   "319|I am on a (   ) now.": {
     "image": "629695cad51040fc",
-    "caption": "野菜や果物などの食品"
+    "caption": "さまざまな食品を組み合わせた食事"
   },
   "319|a (   ) member": {
     "image": "e5328e9a29df7c3e",
@@ -2968,11 +3056,11 @@ const exampleImages = {
   },
   "324|(   ) five dollars for the book": {
     "image": "9a5d2a217f3934b9",
-    "caption": "現金の硬貨と紙幣"
+    "caption": "硬貨と紙幣"
   },
   "324|(   ) for the room": {
-    "image": "209909d51136a287",
-    "caption": "旅館の部屋"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "324|Honesty does not (   ).": {
     "image": "7e256983d7ae3a01",
@@ -2983,12 +3071,12 @@ const exampleImages = {
     "caption": "休憩時間を過ごす工場の女性たち"
   },
   "325|I (   ) contact lenses.": {
-    "image": "c99bc2a0346ea266",
-    "caption": "並べられた衣服"
+    "image": "7e256983d7ae3a01",
+    "caption": "コンタクトレンズを装着する目"
   },
   "325|I am (   ) contact lenses.": {
-    "image": "c99bc2a0346ea266",
-    "caption": "並べられた衣服"
+    "image": "7e256983d7ae3a01",
+    "caption": "コンタクトレンズを装着する目"
   },
   "325|My shirt is badly (   ).": {
     "image": "c99bc2a0346ea266",
@@ -3135,8 +3223,8 @@ const exampleImages = {
     "caption": "色とりどりの色鉛筆"
   },
   "339|a woman of (   )": {
-    "image": "92780ca1b1386720",
-    "caption": "色とりどりの色鉛筆"
+    "image": "60808957fea59c71",
+    "caption": "生徒が教室で授業を受ける"
   },
   "339|(   ) pearls": {
     "image": "92780ca1b1386720",
@@ -3151,8 +3239,8 @@ const exampleImages = {
     "caption": "機械を操作する作業員"
   },
   "340|a liberal (   ) course": {
-    "image": "d856775489c9bce1",
-    "caption": "ダ・ヴィンチが描いたモナ・リザ"
+    "image": "60808957fea59c71",
+    "caption": "幅広い教養を学ぶ授業"
   },
   "341|Japanese animated (   )": {
     "image": "d10e6b481ff85430",
@@ -3355,8 +3443,8 @@ const exampleImages = {
     "caption": "強い不安を描いたムンクの「叫び」"
   },
   "365|Ben is (   ) to see you.": {
-    "image": "530e806b8a102504",
-    "caption": "強い不安を描いたムンクの「叫び」"
+    "image": "9a54b9be37bb4894",
+    "caption": "会いたいと思う親しい友人"
   },
   "366|I'm not (   ) with the exam result.": {
     "image": "60808957fea59c71",
@@ -3483,8 +3571,8 @@ const exampleImages = {
     "caption": "フルートを演奏する人の影"
   },
   "379|This book deeply (   ) my way of thinking.": {
-    "image": "b2b5686e6943e50e",
-    "caption": "考え込む姿の彫刻"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "380|We (   ) spending the night at the airport.": {
     "image": "f26ce5e58b7a7179",
@@ -3499,8 +3587,8 @@ const exampleImages = {
     "caption": "目標を立てる過程の図"
   },
   "381|(   ) trouble": {
-    "image": "17f6b974771ddd58",
-    "caption": "因果関係を説く絵巻"
+    "image": "new-frustrated",
+    "caption": "問題が生じて頭を抱える人"
   },
   "381|the root (   ) of the war": {
     "image": "17f6b974771ddd58",
@@ -3655,8 +3743,8 @@ const exampleImages = {
     "caption": "二つの数を足して合計する図"
   },
   "399|It's too late to go out; (   ), it's snowing.": {
-    "image": "0d88d76902fd2697",
-    "caption": "二つの数を足して合計する図"
+    "image": "a676683b38aee0ff",
+    "caption": "出かける際にさらに雪が降る場面を連想"
   },
   "400|Everybody was asleep (   ) (for) him.": {
     "image": "07e7b902f413f3bb",
@@ -3727,8 +3815,8 @@ const exampleImages = {
     "caption": "小学校の教室"
   },
   "408|the Nozomi Superexpress (   ) for Tokyo": {
-    "image": "5a6f83370da15f1c",
-    "caption": "小学校の教室"
+    "image": "a5899d9eb41895e1",
+    "caption": "目的地へ向かって走る列車"
   },
   "409|I'll (   ) (that) he's coming.": {
     "image": "b2b5686e6943e50e",
@@ -3755,8 +3843,8 @@ const exampleImages = {
     "caption": "結婚式で抱き合う人々"
   },
   "412|(   ) the man for his diligence": {
-    "image": "2c95147b1ef607de",
-    "caption": "飾られた大会のトロフィー"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "412|His novel won high (   ).": {
     "image": "dd28b012855c789d",
@@ -3832,7 +3920,7 @@ const exampleImages = {
   },
   "423|(   ) in her ear": {
     "image": "91290391efdc42db",
-    "caption": "身ぶりを交えて会話する二人"
+    "caption": "相手の近くで話す二人"
   },
   "423|talk in a (   )": {
     "image": "91290391efdc42db",
@@ -3900,7 +3988,7 @@ const exampleImages = {
   },
   "431|a (   ) symbol": {
     "image": "73c80e603568f35f",
-    "caption": "研究室で実験する科学者たち"
+    "caption": "化学の実験を行う研究者たち"
   },
   "432|burn fossil (   )": {
     "image": "new-dinosaur",
@@ -3911,8 +3999,8 @@ const exampleImages = {
     "caption": "強い不安を描いたムンクの「叫び」"
   },
   "433|a (   ) power plant": {
-    "image": "25f95d7b4e9667b8",
-    "caption": "ダンベルを握って筋力を鍛える人"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "434|(   ) show that younger people prefer football to baseball.": {
     "image": "9a90ce04b369d4c9",
@@ -4027,8 +4115,8 @@ const exampleImages = {
     "caption": "目標を立てる過程の図"
   },
   "448|(   ) my eyes": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "resting-eyes",
+    "caption": "目を閉じて休む女性"
   },
   "449|have heart bypass (   )": {
     "image": "11a9476f4f9a6b58",
@@ -4059,8 +4147,8 @@ const exampleImages = {
     "caption": "がんの組織に関する図"
   },
   "453|My star sign is (   ).": {
-    "image": "0df57209dddc76a5",
-    "caption": "がんの組織に関する図"
+    "image": "349c89d63ac832ed",
+    "caption": "夜空に見える星"
   },
   "454|fire engines and (   )": {
     "image": "d92e8be461de563e",
@@ -4092,7 +4180,7 @@ const exampleImages = {
   },
   "458|I have a bad (   ).": {
     "image": "d05a1511051cc084",
-    "caption": "せき込む人"
+    "caption": "咳をする人"
   },
   "459|My nose has started to (   ).": {
     "image": "0c80960a5c9870b4",
@@ -4115,12 +4203,12 @@ const exampleImages = {
     "caption": "一日の終わりに疲れ切った通勤者"
   },
   "461|I have (   ) my savings.": {
-    "image": "859494db4cb5e7cc",
-    "caption": "一日の終わりに疲れ切った通勤者"
+    "image": "9a5d2a217f3934b9",
+    "caption": "貯金として蓄える現金"
   },
   "461|automobile (   ) fumes": {
-    "image": "859494db4cb5e7cc",
-    "caption": "一日の終わりに疲れ切った通勤者"
+    "image": "94a9149e1599cdc8",
+    "caption": "排気ガスを出す自動車が行き交う道路"
   },
   "462|(   ) you of your disease": {
     "image": "2a41fec5887e519a",
@@ -4180,7 +4268,7 @@ const exampleImages = {
   },
   "468|wipe the (   ) off my forehead": {
     "image": "df0439e7fdb8e7f3",
-    "caption": "スポーツイベントのランナー"
+    "caption": "運動で汗をかくランナー"
   },
   "468|(   ) a lot": {
     "image": "df0439e7fdb8e7f3",
@@ -4207,8 +4295,8 @@ const exampleImages = {
     "caption": "権利を求めて抗議する人々"
   },
   "472|the Civil (   )": {
-    "image": "d60663f6de391046",
-    "caption": "上陸作戦後の海岸"
+    "image": "93f814d48b80284c",
+    "caption": "並んだ各国の国旗"
   },
   "472|She is (   ) but not friendly.": {
     "image": "d636eb5e3518b501",
@@ -4223,8 +4311,8 @@ const exampleImages = {
     "caption": "川沿いの小さな村"
   },
   "475|a domestic (   )": {
-    "image": "f26ce5e58b7a7179",
-    "caption": "青空を飛ぶ旅客機"
+    "image": "93f814d48b80284c",
+    "caption": "並んだ各国の国旗"
   },
   "475|domestic (   ) [DV]": {
     "image": "8e440d559af749b1",
@@ -4335,8 +4423,8 @@ const exampleImages = {
     "caption": "正しいことを表すチェックマーク"
   },
   "489|a (   ) size": {
-    "image": "d636eb5e3518b501",
-    "caption": "正しいことを表すチェックマーク"
+    "image": "6f270e3903cfc743",
+    "caption": "寸法や形を比較する図"
   },
   "490|bring (   ) to our country": {
     "image": "9a5d2a217f3934b9",
@@ -4431,8 +4519,8 @@ const exampleImages = {
     "caption": "マラソン大会を支えるボランティア"
   },
   "501|(   ) to do the dishes": {
-    "image": "7157c6a06514347d",
-    "caption": "マラソン大会を支えるボランティア"
+    "image": "1a45a948d8995a21",
+    "caption": "水を使って洗う作業"
   },
   "502|(   ) well with other students": {
     "image": "8d0b99a40dad7a21",
@@ -4487,8 +4575,8 @@ const exampleImages = {
     "caption": "さまざまな政府の形態"
   },
   "509|It is my (   ) not to say bad things about others.": {
-    "image": "e5328e9a29df7c3e",
-    "caption": "さまざまな政府の形態"
+    "image": "b2b5686e6943e50e",
+    "caption": "自分の考えや行動方針を考える人の像"
   },
   "509|renew an insurance (   )": {
     "image": "new-agree",
@@ -4508,7 +4596,7 @@ const exampleImages = {
   },
   "511|(   ) is the mother of success.": {
     "image": "8c3bfe8521f9ee7c",
-    "caption": "目標を立てる過程の図"
+    "caption": "目標に向かう過程の図"
   },
   "512|my monthly (   )": {
     "image": "9a5d2a217f3934b9",
@@ -4539,12 +4627,12 @@ const exampleImages = {
     "caption": "イングランド銀行の建物"
   },
   "517|pay a (   ) on a house": {
-    "image": "882a7a6a9e12e28b",
-    "caption": "イングランド銀行の建物"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "517|a rich (   ) of oil": {
-    "image": "882a7a6a9e12e28b",
-    "caption": "イングランド銀行の建物"
+    "image": "oil-well",
+    "caption": "地下に埋蔵された石油をくみ上げる装置"
   },
   "517|(   ) ¥10,000 in a bank": {
     "image": "882a7a6a9e12e28b",
@@ -4603,8 +4691,8 @@ const exampleImages = {
     "caption": "ニューヨーク証券取引所"
   },
   "523|He is (   ) with absolute authority.": {
-    "image": "8e335789fe5ae2c7",
-    "caption": "ニューヨーク証券取引所"
+    "image": "new-agree",
+    "caption": "握手を通じて成立する取り決め"
   },
   "524|(   ) beef from the U.S.": {
     "image": "64ba244e92db5f9d",
@@ -4651,8 +4739,8 @@ const exampleImages = {
     "caption": "きれいに包まれた贈り物"
   },
   "529|World Cup (   ) game": {
-    "image": "1167d76bad854a56",
-    "caption": "きれいに包まれた贈り物"
+    "image": "c833aa400310c2c2",
+    "caption": "計量カップ"
   },
   "530|(   ) that important job to him": {
     "image": "59a05b11094acf61",
@@ -4663,8 +4751,8 @@ const exampleImages = {
     "caption": "工場で機械を操作する作業員"
   },
   "531|my name, address, and (   )": {
-    "image": "9b4604db96928a45",
-    "caption": "工場で機械を操作する作業員"
+    "image": "63807f70dd94a885",
+    "caption": "宛名を書いた封筒"
   },
   "531|be under (   )": {
     "image": "9b4604db96928a45",
@@ -4819,8 +4907,8 @@ const exampleImages = {
     "caption": "ピースを組み合わせるジグソーパズル"
   },
   "550|remain perfectly (   )": {
-    "image": "481a9d39f5314b78",
-    "caption": "ピースを組み合わせるジグソーパズル"
+    "image": "9a5d2a217f3934b9",
+    "caption": "硬貨と紙幣"
   },
   "551|(   ) a file to an email": {
     "image": "48e7aea509b163ac",
@@ -4835,24 +4923,24 @@ const exampleImages = {
     "caption": "文書を編集するソフトの画面"
   },
   "552|Exercise is closely (   ) with your health.": {
-    "image": "12db26012a07b62d",
-    "caption": "集団で体を動かす人たち"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "552|(   ) to the internet": {
-    "image": "9ae309c633318466",
-    "caption": "無線通信ネットワークの記号"
-  },
-  "553|These two events are closely (   ).": {
     "image": "7e5f320662f09569",
     "caption": "つながった金属の鎖"
+  },
+  "553|These two events are closely (   ).": {
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "553|(   ) my adventures": {
     "image": "91290391efdc42db",
     "caption": "身ぶりを交えて会話する二人"
   },
   "553|cannot (   ) to his way of thinking": {
-    "image": "b2b5686e6943e50e",
-    "caption": "考え込む姿の彫刻"
+    "image": "91290391efdc42db",
+    "caption": "話し相手の考えを理解しようとする二人"
   },
   "554|A (   ) broke into the building.": {
     "image": "06b82e02b83a7438",
@@ -4863,12 +4951,12 @@ const exampleImages = {
     "caption": "紙などを貼るための接着剤"
   },
   "555|(   ) my head out of the window": {
-    "image": "a94148fcbc566c26",
-    "caption": "紙などを貼るための接着剤"
+    "image": "b8290550f5c4a248",
+    "caption": "光が差し込む窓"
   },
   "555|(   ) to my principles": {
-    "image": "a94148fcbc566c26",
-    "caption": "紙などを貼るための接着剤"
+    "image": "b39c9d59c4877ccd",
+    "caption": "自分たちの主張を掲げる人々"
   },
   "556|combat (   )": {
     "image": "80dc84991f580791",
@@ -4892,15 +4980,15 @@ const exampleImages = {
   },
   "560|In Japan, the current (   ) drinking age is 20.": {
     "image": "80dc84991f580791",
-    "caption": "裁判官が使う木づち"
+    "caption": "法律に基づく判断を表す木づち"
   },
   "560|seek (   ) advice": {
     "image": "80dc84991f580791",
     "caption": "裁判官が使う木づち"
   },
   "561|(   ) brand names with high quality": {
-    "image": "7e5f320662f09569",
-    "caption": "つながった金属の鎖"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "561|Don't (   ) with shady people.": {
     "image": "7e5f320662f09569",
@@ -5003,16 +5091,16 @@ const exampleImages = {
     "caption": "家族の記念写真"
   },
   "574|(   ) merits": {
-    "image": "f83d069fb4ff3c30",
-    "caption": "家族の記念写真"
+    "image": "6f270e3903cfc743",
+    "caption": "見る方向で異なる形を表した図"
   },
   "575|the flight's (   )": {
     "image": "70b802b8a19e72a8",
     "caption": "パリの大きな駅の構内"
   },
   "575|a (   ) from the norm": {
-    "image": "f26ce5e58b7a7179",
-    "caption": "青空を飛ぶ旅客機"
+    "image": "9bcfd08e54a61ec9",
+    "caption": "決まった道から別の道へ進む図"
   },
   "576|get to my (   )": {
     "image": "8c3bfe8521f9ee7c",
@@ -5147,8 +5235,8 @@ const exampleImages = {
     "caption": "開いた手のひら"
   },
   "592|the (   ) of a mug": {
-    "image": "38981ea2efe30a4c",
-    "caption": "開いた手のひら"
+    "image": "c833aa400310c2c2",
+    "caption": "計量カップ"
   },
   "593|(   ) children fairly": {
     "image": "91290391efdc42db",
@@ -5287,16 +5375,16 @@ const exampleImages = {
     "caption": "何本もの丈夫なロープ"
   },
   "611|(   ) my shoelaces": {
-    "image": "2c0ae22c09fc5f37",
-    "caption": "何本もの丈夫なロープ"
+    "image": "7e5f320662f09569",
+    "caption": "つながった金属の鎖"
   },
   "611|fix my (   )": {
-    "image": "2c0ae22c09fc5f37",
-    "caption": "何本もの丈夫なロープ"
+    "image": "198d84a0288656cd",
+    "caption": "服装や身だしなみを整える場面"
   },
   "611|parent-child (   )": {
-    "image": "2c0ae22c09fc5f37",
-    "caption": "何本もの丈夫なロープ"
+    "image": "0a445658e9e7dbae",
+    "caption": "抱き合う人々のきずな"
   },
   "612|(   ) my seat belt": {
     "image": "2c0ae22c09fc5f37",
@@ -5311,8 +5399,8 @@ const exampleImages = {
     "caption": "フィルム式カメラ"
   },
   "613|(   ) the bike": {
-    "image": "7dfca253f8c33912",
-    "caption": "アムステルダムの自転車利用者"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "613|(   ) lunch": {
     "image": "019599b51580f8e1",
@@ -5372,11 +5460,11 @@ const exampleImages = {
   },
   "620|The players (   ) each other tightly.": {
     "image": "0a445658e9e7dbae",
-    "caption": "結婚式で抱き合う二人"
+    "caption": "結婚式で抱き合う人たち"
   },
   "620|give her a (   )": {
     "image": "0a445658e9e7dbae",
-    "caption": "結婚式で抱き合う二人"
+    "caption": "結婚式で抱き合う人たち"
   },
   "621|(   ) at a computer screen": {
     "image": "48e7aea509b163ac",
@@ -5539,8 +5627,8 @@ const exampleImages = {
     "caption": "全力で走るランナー"
   },
   "639|(   ) injury": {
-    "image": "bae541ea6bd1b0d9",
-    "caption": "山火事の消火活動"
+    "image": "19c83ccb20846132",
+    "caption": "けがや事故を避けるための危険標識"
   },
   "639|look for an (   ) route": {
     "image": "224517d27f7a1a88",
@@ -5559,12 +5647,12 @@ const exampleImages = {
     "caption": "色紙で折られた折り鶴"
   },
   "641|(   ) my clothes": {
-    "image": "a17cbbb077b726cb",
-    "caption": "色紙で折られた折り鶴"
+    "image": "c99bc2a0346ea266",
+    "caption": "整理して並べられた衣類"
   },
   "641|with my arms (   )": {
-    "image": "a17cbbb077b726cb",
-    "caption": "色紙で折られた折り鶴"
+    "image": "4d11ff821e545681",
+    "caption": "さまざまな姿勢をとる人々"
   },
   "641|This chair (   ) flat.": {
     "image": "b7c1885104bb4072",
@@ -5791,16 +5879,16 @@ const exampleImages = {
     "caption": "並べられたさまざまな衣類"
   },
   "668|for the [this / (   )] twenty days": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "c6d0adb8564726d5",
+    "caption": "過去の日付を確認するカレンダー"
   },
   "668|the (   ) person to be late": {
     "image": "c2554a2cfa4abb05",
     "caption": "針のある時計"
   },
   "668|(   ), she passed the exam.": {
-    "image": "60808957fea59c71",
-    "caption": "授業を受ける生徒たち"
+    "image": "c6d0adb8564726d5",
+    "caption": "過去の日付を確認するカレンダー"
   },
   "669|If your fever (   ), you should see a doctor.": {
     "image": "2a41fec5887e519a",
@@ -5843,12 +5931,12 @@ const exampleImages = {
     "caption": "アメリカ独立宣言を描いた絵"
   },
   "673|(   ) a software company": {
-    "image": "db9b178b540ee1f4",
-    "caption": "紙幣を手渡す握手"
+    "image": "48e7aea509b163ac",
+    "caption": "パソコンで文書を編集する画面"
   },
   "674|(   ) the house for my earrings": {
-    "image": "cafc2ecdcd9d90f4",
-    "caption": "救助活動を行う救助隊"
+    "image": "10b9d4b7c2c1d55b",
+    "caption": "小さな物を捜すときに使う虫眼鏡"
   },
   "674|in (   ) of the missing key": {
     "image": "cafc2ecdcd9d90f4",
@@ -5867,8 +5955,8 @@ const exampleImages = {
     "caption": "並んだ優勝トロフィー"
   },
   "677|follow the on-screen (   )": {
-    "image": "5f428216419f9d0e",
-    "caption": "液晶ディスプレイの図"
+    "image": "1df5ad8e171e5378",
+    "caption": "道路の案内標識"
   },
   "678|People's lifestyles are often (   ) by their incomes.": {
     "image": "9bcfd08e54a61ec9",
@@ -5899,16 +5987,16 @@ const exampleImages = {
     "caption": "昔の世界地図"
   },
   "682|give an (   ) for fixing the roof": {
-    "image": "39033e20b1e5775a",
-    "caption": "疑問を表すクエスチョンマーク"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "683|(   ) my thoughts before speaking": {
     "image": "d10e6b481ff85430",
     "caption": "マイクで話す人"
   },
   "683|(   ) an event": {
-    "image": "d10e6b481ff85430",
-    "caption": "聴衆の前でマイクを使って話す人"
+    "image": "3d65bf3258323619",
+    "caption": "会議で予定や意見を取りまとめる人々"
   },
   "684|Do you (   ) me?": {
     "image": "2c95147b1ef607de",
@@ -5959,8 +6047,8 @@ const exampleImages = {
     "caption": "危険を知らせる交通標識"
   },
   "689|(   ) of a change of address": {
-    "image": "19c83ccb20846132",
-    "caption": "危険を知らせる交通標識"
+    "image": "63807f70dd94a885",
+    "caption": "宛名を書いた封筒"
   },
   "690|I am (   ) that my time on earth is limited.": {
     "image": "9dfc7940c12d4733",
@@ -5987,12 +6075,12 @@ const exampleImages = {
     "caption": "危険を知らせる交通標識"
   },
   "693|Zack was born in the U.S. but he (   ) Japan as his home.": {
-    "image": "575a2a17e4495c36",
-    "caption": "春に満開になった桜"
+    "image": "5a8baa4ebe190d23",
+    "caption": "親羊と子羊"
   },
   "693|be highly (   ) as a singer": {
-    "image": "575a2a17e4495c36",
-    "caption": "春に満開になった桜"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "693|in this (   )": {
     "image": "575a2a17e4495c36",
@@ -6011,8 +6099,8 @@ const exampleImages = {
     "caption": "脳の部位を色分けした図"
   },
   "694|(   ) a foul": {
-    "image": "9b4604db96928a45",
-    "caption": "工場で機械を操作する作業員"
+    "image": "39a017b6c4df08ba",
+    "caption": "サッカーの試合"
   },
   "695|I have never once (   ) him.": {
     "image": "4df2eed7e2682887",
@@ -6171,8 +6259,8 @@ const exampleImages = {
     "caption": "トラクターで畑を耕す農家"
   },
   "715|A new problem (   ) up.": {
-    "image": "b0f50ade1af40f15",
-    "caption": "トラクターで畑を耕す農家"
+    "image": "new-frustrated",
+    "caption": "突然の問題に頭を抱える人"
   },
   "716|cultivate the (   )": {
     "image": "e05d34d65a10eb1c",
@@ -6211,8 +6299,8 @@ const exampleImages = {
     "caption": "大きな雲が広がる上空"
   },
   "721|the present economic (   )": {
-    "image": "3b261ef3ccc41e41",
-    "caption": "上空から見える大きな積乱雲"
+    "image": "8e335789fe5ae2c7",
+    "caption": "経済状況に関わる証券取引所"
   },
   "722|ice crystals in the (   )": {
     "image": "054c6089a52ffe9c",
@@ -6267,8 +6355,8 @@ const exampleImages = {
     "caption": "ダ・ヴィンチが描いたモナ・リザ"
   },
   "802|an (   ) of this paper": {
-    "image": "d856775489c9bce1",
-    "caption": "ダ・ヴィンチが描いたモナ・リザ"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "重要な内容を書き留める手元"
   },
   "803|(   ) climbing boots": {
     "image": "a3edee0ad88913ed",
@@ -6463,12 +6551,12 @@ const exampleImages = {
     "caption": "マイクで話す人"
   },
   "827|a (   ) situation": {
-    "image": "35d66d723e0a4e3a",
-    "caption": "人の指紋"
+    "image": "91290391efdc42db",
+    "caption": "人と人が向き合って会話する場面"
   },
   "827|I am (   ) about pillows.": {
-    "image": "35d66d723e0a4e3a",
-    "caption": "人の指紋"
+    "image": "choosing-pillows",
+    "caption": "好みの枕を慎重に選ぶ二人"
   },
   "827|Nothing in (   ).": {
     "image": "5c49c1f495e3c9ff",
@@ -6523,8 +6611,8 @@ const exampleImages = {
     "caption": "裁判の木づち"
   },
   "834|Educational standards are (   ).": {
-    "image": "5a6f83370da15f1c",
-    "caption": "小学校の教室"
+    "image": "8d16574112d2d976",
+    "caption": "しおれた花"
   },
   "834|(   ) an invitation to dinner": {
     "image": "019599b51580f8e1",
@@ -6536,19 +6624,19 @@ const exampleImages = {
   },
   "835|Let's (   ) the bill.": {
     "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "caption": "硬貨と紙幣"
   },
   "835|The issue (   ) the church.": {
-    "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "image": "3d65bf3258323619",
+    "caption": "意見が分かれる会議の場面"
   },
   "835|(   ) into three groups": {
     "image": "9a5d2a217f3934b9",
     "caption": "ユーロの硬貨と紙幣"
   },
   "835|a (   ) in the party": {
-    "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "image": "e5328e9a29df7c3e",
+    "caption": "政治的な組織が分かれることを連想"
   },
   "836|the (   ) of a cylinder": {
     "image": "c833aa400310c2c2",
@@ -6628,11 +6716,11 @@ const exampleImages = {
   },
   "843|Could you (   ) me a few minutes?": {
     "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "caption": "時間を確認するための時計"
   },
   "843|(   ) no expense": {
-    "image": "c2554a2cfa4abb05",
-    "caption": "針のある時計"
+    "image": "9a5d2a217f3934b9",
+    "caption": "出費として支払う現金"
   },
   "844|(   ) for someone to drive her home": {
     "image": "491c779377c12433",
@@ -6647,8 +6735,8 @@ const exampleImages = {
     "caption": "教室で授業を受ける生徒たち"
   },
   "845|(   ) the menu to customers' needs": {
-    "image": "60808957fea59c71",
-    "caption": "教室で授業を受ける生徒たち"
+    "image": "019599b51580f8e1",
+    "caption": "客に合わせて用意する食事"
   },
   "846|This sweater (   ) (= goes with) your skirt.": {
     "image": "c99bc2a0346ea266",
@@ -6695,8 +6783,8 @@ const exampleImages = {
     "caption": "六面のサイコロ"
   },
   "851|the (   ) energy crisis": {
-    "image": "9ac0796ac390aaa6",
-    "caption": "竜巻で壊れた家屋"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "851|according to a (   ) rumor": {
     "image": "8d0b99a40dad7a21",
@@ -6959,8 +7047,8 @@ const exampleImages = {
     "caption": "浅い水面に広がる波"
   },
   "883|a large (   ) of roast beef": {
-    "image": "629695cad51040fc",
-    "caption": "野菜や果物などの食品"
+    "image": "019599b51580f8e1",
+    "caption": "皿に盛られた食事"
   },
   "883|eat two (   ) of spaghetti": {
     "image": "629695cad51040fc",
@@ -7119,8 +7207,8 @@ const exampleImages = {
     "caption": "六面のサイコロ"
   },
   "900|It was his (   ) to save his nation.": {
-    "image": "ed79137598db0fc4",
-    "caption": "六面のサイコロ"
+    "image": "cafc2ecdcd9d90f4",
+    "caption": "救助活動を行う救助隊"
   },
   "901|ice cream with a green tea (   )": {
     "image": "5a5246625e720344",
@@ -7191,8 +7279,8 @@ const exampleImages = {
     "caption": "強い不安を描いたムンクの「叫び」"
   },
   "909|at the (   ) of the tourist season": {
-    "image": "e408aa6038083d57",
-    "caption": "人物の身長を比較する図"
+    "image": "19146ee9a28c1cd3",
+    "caption": "多くの人が集まる街"
   },
   "910|a (   ) [far] island": {
     "image": "19163afb73328705",
@@ -7200,7 +7288,7 @@ const exampleImages = {
   },
   "911|New Mexico is (   ) 2,240 meters above sea level.": {
     "image": "cab31a38bd394dc9",
-    "caption": "昔の世界地図"
+    "caption": "土地の位置を確認する世界地図"
   },
   "911|(   ) the restaurant on the map": {
     "image": "019599b51580f8e1",
@@ -7363,8 +7451,8 @@ const exampleImages = {
     "caption": "聴衆の前でマイクを使って話す人"
   },
   "935|The interview with him was (   ) live.": {
-    "image": "6912faf52c6cbff9",
-    "caption": "放送用の設備"
+    "image": "0a505e1fe48ed331",
+    "caption": "報道の取材をする人たち"
   },
   "935|watch a live (   ) of a baseball game": {
     "image": "6912faf52c6cbff9",
@@ -7387,8 +7475,8 @@ const exampleImages = {
     "caption": "虫眼鏡で対象を調べる"
   },
   "939|(   ) specialist advice": {
-    "image": "a185dff1d276cb1a",
-    "caption": "商品が並ぶスーパーマーケット"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "939|(   ) to achieve a goal": {
     "image": "8c3bfe8521f9ee7c",
@@ -7571,12 +7659,12 @@ const exampleImages = {
     "caption": "感情によって変わる顔の表情"
   },
   "969|have deep (   ) for the victims": {
-    "image": "6225d4516f55bfaf",
-    "caption": "悲しそうな表情の女性"
+    "image": "comforting-friend",
+    "caption": "相手の肩に手を置いて気持ちに寄り添う人"
   },
   "969|be in (   ) with his opinion": {
-    "image": "b2b5686e6943e50e",
-    "caption": "考え込む姿の彫刻"
+    "image": "91290391efdc42db",
+    "caption": "相手の意見を聞いて理解を示す二人"
   },
   "970|It is a (   ) that you didn't see that movie.": {
     "image": "0b5b194c816e076d",
@@ -7844,7 +7932,7 @@ const exampleImages = {
   },
   "1012|a (   ) of hope": {
     "image": "b8290550f5c4a248",
-    "caption": "窓から差し込む光"
+    "caption": "窓から差し込む細い光"
   },
   "1013|(   ) experiments": {
     "image": "73c80e603568f35f",
@@ -7911,8 +7999,8 @@ const exampleImages = {
     "caption": "部屋の片付け前と片付け後"
   },
   "1022|Jupiter's sixth (   )": {
-    "image": "03b7dd167cda80d5",
-    "caption": "明るく輝く太陽"
+    "image": "7bd54281dec83202",
+    "caption": "宇宙空間で作業する宇宙飛行士"
   },
   "1022|a communications (   )": {
     "image": "7bd54281dec83202",
@@ -7935,16 +8023,16 @@ const exampleImages = {
     "caption": "集団で体を動かす人たち"
   },
   "1024|the (   ) of a new product": {
-    "image": "cc149371d5dd074a",
-    "caption": "打ち上げられるロケット"
+    "image": "a185dff1d276cb1a",
+    "caption": "店頭で販売される商品"
   },
   "1025|make an (   ) to break his record": {
-    "image": "48e7aea509b163ac",
-    "caption": "文書を編集するソフトの画面"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "1025|(   ) to escape": {
-    "image": "224517d27f7a1a88",
-    "caption": "全力で走るランナー"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "1026|have a remarkable (   ) to learn language": {
     "image": "8c3bfe8521f9ee7c",
@@ -8055,8 +8143,8 @@ const exampleImages = {
     "caption": "患者を診察する医師"
   },
   "1045|a large wooden (   )": {
-    "image": "2a41fec5887e519a",
-    "caption": "聴診器で患者を診察する医師"
+    "image": "3927249657d60e16",
+    "caption": "積み重なった箱型の収納容器"
   },
   "1046|early detection of (   ) cancer": {
     "image": "0df57209dddc76a5",
@@ -8071,8 +8159,8 @@ const exampleImages = {
     "caption": "人体の臓器の図"
   },
   "1048|play the (   )": {
-    "image": "cbbcc56421a44f7d",
-    "caption": "人体の臓器の図"
+    "image": "8d67cc8932580c25",
+    "caption": "楽器を演奏する人"
   },
   "1049|have good [normal, poor] (   )": {
     "image": "7e256983d7ae3a01",
@@ -8159,8 +8247,8 @@ const exampleImages = {
     "caption": "一人で過ごす人物の絵"
   },
   "1065|a wine-producing (   )": {
-    "image": "0f2a91583f724ea2",
-    "caption": "パリの大通りを描いた絵"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1066|There is no (   ) that she was home at that time.": {
     "image": "10b9d4b7c2c1d55b",
@@ -8243,8 +8331,8 @@ const exampleImages = {
     "caption": "平和を象徴する白い鳩"
   },
   "1079|(   ) the old church": {
-    "image": "e20c114ba8e82d0f",
-    "caption": "平和を象徴する白い鳩"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "1080|Our school was (   ) in 1918.": {
     "image": "c6d0adb8564726d5",
@@ -8371,8 +8459,8 @@ const exampleImages = {
     "caption": "ニューヨーク証券取引所"
   },
   "1097|goods in (   )": {
-    "image": "8e335789fe5ae2c7",
-    "caption": "ニューヨーク証券取引所"
+    "image": "64ba244e92db5f9d",
+    "caption": "保管されている大量のコンテナ"
   },
   "1098|manual (   )": {
     "image": "9b4604db96928a45",
@@ -8515,8 +8603,8 @@ const exampleImages = {
     "caption": "本を読んでいる人"
   },
   "1113|Physical health is closely (   ) to mental health.": {
-    "image": "2a41fec5887e519a",
-    "caption": "患者を診察する医師"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "1114|Your arguments are not (   ) to this discussion.": {
     "image": "f1a3563d8808f55b",
@@ -8640,7 +8728,7 @@ const exampleImages = {
   },
   "1132|(   ) into the barrier": {
     "image": "80b54b8fc0b344a1",
-    "caption": "事故で損傷した自動車"
+    "caption": "衝突事故で損傷した車"
   },
   "1132|The plane (   ) and caught fire.": {
     "image": "f26ce5e58b7a7179",
@@ -8759,8 +8847,8 @@ const exampleImages = {
     "caption": "落下して弾むボールの軌跡"
   },
   "1147|My email was (   ) back.": {
-    "image": "81963e91e56a4a78",
-    "caption": "落下して弾むボールの軌跡"
+    "image": "63807f70dd94a885",
+    "caption": "宛先を書いて送る封筒"
   },
   "1148|(   ) the old house into a restaurant": {
     "image": "019599b51580f8e1",
@@ -8811,8 +8899,8 @@ const exampleImages = {
     "caption": "鍵の付いた南京錠"
   },
   "1157|(   ) an environmental problem": {
-    "image": "f1a3563d8808f55b",
-    "caption": "会議で演説する人"
+    "image": "7157c6a06514347d",
+    "caption": "活動に取り組むボランティア"
   },
   "1157|(   ) the nation": {
     "image": "4b312fc6ebd9ec3c",
@@ -8823,8 +8911,8 @@ const exampleImages = {
     "caption": "会議で演説する人"
   },
   "1157|the sender's (   )": {
-    "image": "f1a3563d8808f55b",
-    "caption": "会議で演説する人"
+    "image": "63807f70dd94a885",
+    "caption": "封筒に書かれた宛先住所"
   },
   "1158|a new (   ) to teaching languages": {
     "image": "5a6f83370da15f1c",
@@ -8851,8 +8939,8 @@ const exampleImages = {
     "caption": "大きな財布"
   },
   "1160|(   ) (down) in Brazil": {
-    "image": "4df2eed7e2682887",
-    "caption": "さまざまなパズル"
+    "image": "fe67e92cda9e7ed4",
+    "caption": "生活の拠点となる家"
   },
   "1160|(   ) on a name for our new dog": {
     "image": "9bcfd08e54a61ec9",
@@ -8900,7 +8988,7 @@ const exampleImages = {
   },
   "1166|by [in] (   ) and bounds": {
     "image": "81963e91e56a4a78",
-    "caption": "落下して弾むボールの軌跡"
+    "caption": "大きく跳ねるボールの軌跡"
   },
   "1167|(   ) him by the neck": {
     "image": "3c671b3f07a2cdeb",
@@ -8951,8 +9039,8 @@ const exampleImages = {
     "caption": "小学校の教室"
   },
   "1173|(   ) a tear in my jacket": {
-    "image": "c99bc2a0346ea266",
-    "caption": "並べられたさまざまな衣類"
+    "image": "884e06e04520a5f7",
+    "caption": "工事中の建設現場"
   },
   "1174|(   ) angrily to the news": {
     "image": "33f8eee85b510ec0",
@@ -8971,12 +9059,12 @@ const exampleImages = {
     "caption": "六面のサイコロ"
   },
   "1177|(   ) serious problems": {
-    "image": "ed79137598db0fc4",
-    "caption": "六面のサイコロ"
+    "image": "new-frustrated",
+    "caption": "思いがけない問題にぶつかって頭を抱える人"
   },
   "1177|my first (   ) with her": {
-    "image": "ed79137598db0fc4",
-    "caption": "六面のサイコロ"
+    "image": "new-agree",
+    "caption": "出会った相手と握手する二人"
   },
   "1178|(   ) a missing person": {
     "image": "cafc2ecdcd9d90f4",
@@ -8999,8 +9087,8 @@ const exampleImages = {
     "caption": "積み重ねられた収納容器"
   },
   "1180|Could you put your personal (   ) here?": {
-    "image": "3927249657d60e16",
-    "caption": "積み重ねられた収納容器"
+    "image": "720a65245fb214d9",
+    "caption": "文書に押す印章"
   },
   "1181|Many words have been (   ) into English from Latin.": {
     "image": "e1e8c5db1e4755bd",
@@ -9035,16 +9123,16 @@ const exampleImages = {
     "caption": "明かりのついた電球"
   },
   "1186|Every child (   ) a range of abilities.": {
-    "image": "9a5d2a217f3934b9",
-    "caption": "ユーロの硬貨と紙幣"
+    "image": "2c95147b1ef607de",
+    "caption": "優秀な成績を表すトロフィー"
   },
   "1187|(   ) her beauty": {
     "image": "3c671b3f07a2cdeb",
     "caption": "手で握る動作"
   },
   "1188|(   ) a window seat": {
-    "image": "a3d9432a8cd87cc9",
-    "caption": "鍵の付いた南京錠"
+    "image": "b7c1885104bb4072",
+    "caption": "座るために確保する席"
   },
   "1188|feel (   ) about the future": {
     "image": "a3d9432a8cd87cc9",
@@ -9187,8 +9275,8 @@ const exampleImages = {
     "caption": "意見を出し合う会議"
   },
   "1208|make a (   )": {
-    "image": "3d65bf3258323619",
-    "caption": "意見を出し合う会議"
+    "image": "08e1ff2e67bc37db",
+    "caption": "シェイクスピアの遺言書"
   },
   "1209|consider other (   )": {
     "image": "9bcfd08e54a61ec9",
@@ -9199,8 +9287,8 @@ const exampleImages = {
     "caption": "座って思案する人物の像"
   },
   "1211|(   ) the memories of that day": {
-    "image": "11a9476f4f9a6b58",
-    "caption": "人の心臓の形"
+    "image": "0a445658e9e7dbae",
+    "caption": "結婚式で抱き合う人たち"
   },
   "1212|(   ) to see the movie": {
     "image": "7e256983d7ae3a01",
@@ -9220,15 +9308,15 @@ const exampleImages = {
   },
   "1214|(   ) the fingerprints": {
     "image": "35d66d723e0a4e3a",
-    "caption": "人の指紋"
+    "caption": "指紋から人物を特定する"
   },
   "1214|Never (   ) happiness with money.": {
-    "image": "new-gift",
-    "caption": "子どもに玩具を渡す人"
+    "image": "9a5d2a217f3934b9",
+    "caption": "お金と幸福を同じものとして考える"
   },
   "1214|(   ) with that character": {
-    "image": "35d66d723e0a4e3a",
-    "caption": "人の指紋"
+    "image": "movie-empathy",
+    "caption": "映画の登場人物に感情移入して涙を流す二人"
   },
   "1215|Parking is not (   ) here.": {
     "image": "d636eb5e3518b501",
@@ -9251,8 +9339,8 @@ const exampleImages = {
     "caption": "部屋の片付け前と片付け後"
   },
   "1218|(   ) the employees' performances": {
-    "image": "dd40f273d189ab9b",
-    "caption": "働く人たち"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "1219|(   ) the land": {
     "image": "b0f50ade1af40f15",
@@ -9423,8 +9511,8 @@ const exampleImages = {
     "caption": "路上で暮らす男性"
   },
   "1245|Shiba-inu is my favorite (   ).": {
-    "image": "e614b982710bb714",
-    "caption": "動物育種研究所の家畜"
+    "image": "2e821db09131a4fd",
+    "caption": "犬の品種を思い浮かべるための犬の写真"
   },
   "1246|The virus can (   ) rapidly.": {
     "image": "e614b982710bb714",
@@ -9451,8 +9539,8 @@ const exampleImages = {
     "caption": "感情によって変わる顔の表情"
   },
   "1249|a (   ) student": {
-    "image": "60808957fea59c71",
-    "caption": "教室で授業を受ける生徒たち"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "1250|the country's (   ) exports": {
     "image": "64ba244e92db5f9d",
@@ -9643,8 +9731,8 @@ const exampleImages = {
     "caption": "人体の臓器の図"
   },
   "1279|the (   ) problems of Japan": {
-    "image": "cbbcc56421a44f7d",
-    "caption": "人体の臓器の図"
+    "image": "93f814d48b80284c",
+    "caption": "それぞれの国を表す国旗"
   },
   "1280|a (   ) society": {
     "image": "19146ee9a28c1cd3",
@@ -9683,8 +9771,8 @@ const exampleImages = {
     "caption": "身ぶりを交えて会話する二人"
   },
   "1285|in (   )": {
-    "image": "9dfc7940c12d4733",
-    "caption": "時間が経つと砂が落ちる砂時計"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "手帳に記入する手元"
   },
   "1286|Her arms were (   ).": {
     "image": "379c96243f97e4a1",
@@ -9895,8 +9983,8 @@ const exampleImages = {
     "caption": "積むためのレンガ"
   },
   "1320|use my (   ) to make a castle": {
-    "image": "76f69794f4414246",
-    "caption": "積むためのレンガ"
+    "image": "building-blocks",
+    "caption": "積み木を組み合わせて遊ぶ子ども"
   },
   "1321|a 10-foot bamboo (   )": {
     "image": "884e06e04520a5f7",
@@ -10015,8 +10103,8 @@ const exampleImages = {
     "caption": "地球儀"
   },
   "1340|use a telescope to observe the (   )": {
-    "image": "10b9d4b7c2c1d55b",
-    "caption": "虫眼鏡で対象を拡大する"
+    "image": "3b261ef3ccc41e41",
+    "caption": "大きな雲が広がる空"
   },
   "1341|attend a (   )": {
     "image": "d2d882ced62de581",
@@ -10191,8 +10279,8 @@ const exampleImages = {
     "caption": "身ぶりを交えて話す二人"
   },
   "1368|This medicine will (   ) your headache.": {
-    "image": "629695cad51040fc",
-    "caption": "野菜や果物などの食品"
+    "image": "2a41fec5887e519a",
+    "caption": "聴診器で患者を診察する医師"
   },
   "1369|The sunny weather (   ) me to go out.": {
     "image": "a49f52a605b9e51d",
@@ -10267,12 +10355,12 @@ const exampleImages = {
     "caption": "因果関係を描いた絵巻"
   },
   "1378|It is of little (   ) to me.": {
-    "image": "17f6b974771ddd58",
-    "caption": "因果関係を説く絵巻"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "重要な目標や課題を整理する図"
   },
   "1379|The production (   ) is fully automated.": {
-    "image": "31f2e250c5ffb82c",
-    "caption": "台所で料理を作る女性"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1379|(   ) the data": {
     "image": "31f2e250c5ffb82c",
@@ -10483,12 +10571,12 @@ const exampleImages = {
     "caption": "考え込む姿の彫刻"
   },
   "1409|his own (   ) of the episode": {
-    "image": "5a6f83370da15f1c",
-    "caption": "小学校の教室"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "1409|the latest (   ) of the software": {
-    "image": "5a6f83370da15f1c",
-    "caption": "小学校の教室"
+    "image": "48e7aea509b163ac",
+    "caption": "パソコンで文書を編集する画面"
   },
   "1410|an (   ) of disarmament": {
     "image": "b39c9d59c4877ccd",
@@ -10607,12 +10695,12 @@ const exampleImages = {
     "caption": "ユーロの硬貨と紙幣"
   },
   "1428|(   ) a document": {
-    "image": "58a617bb4c302b24",
-    "caption": "部屋の片付け前と片付け後"
+    "image": "08e1ff2e67bc37db",
+    "caption": "シェイクスピアの遺言書"
   },
   "1428|a (   ) of the document": {
-    "image": "58a617bb4c302b24",
-    "caption": "部屋の片付け前と片付け後"
+    "image": "08e1ff2e67bc37db",
+    "caption": "シェイクスピアの遺言書"
   },
   "1428|a (   ) key": {
     "image": "58a617bb4c302b24",
@@ -10755,8 +10843,8 @@ const exampleImages = {
     "caption": "薬の容器と錠剤"
   },
   "1452|do things in the (   ) manner": {
-    "image": "8839318ff4d82f1f",
-    "caption": "薬の容器と錠剤"
+    "image": "1df5ad8e171e5378",
+    "caption": "道路の案内標識"
   },
   "1453|something easy to (   )": {
     "image": "629695cad51040fc",
@@ -10767,8 +10855,8 @@ const exampleImages = {
     "caption": "無線通信ネットワークの記号"
   },
   "1453|read the (   ) of the report": {
-    "image": "e77d5e33f99dc929",
-    "caption": "本を読んでいる人"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "手帳に記入する手元"
   },
   "1454|(   ) hostages": {
     "image": "859494db4cb5e7cc",
@@ -11043,8 +11131,8 @@ const exampleImages = {
     "caption": "平均を中心に分布する統計曲線"
   },
   "1496|the 18-30 (   )": {
-    "image": "22ce61edfc9f6096",
-    "caption": "世界各国の移住率を表す地図"
+    "image": "young-adults",
+    "caption": "一緒に立つ若者のグループ"
   },
   "1497|(   ) ten million yen to my old school": {
     "image": "fe2afb3c251c596e",
@@ -11091,8 +11179,8 @@ const exampleImages = {
     "caption": "裁判官が使う木づち"
   },
   "1505|(   ) his views on us": {
-    "image": "80dc84991f580791",
-    "caption": "裁判官が使う木づち"
+    "image": "3d65bf3258323619",
+    "caption": "会議で相手に考えを押しつける場面を連想"
   },
   "1506|the Nazi (   ) in Germany": {
     "image": "e5328e9a29df7c3e",
@@ -11115,8 +11203,8 @@ const exampleImages = {
     "caption": "さまざまな政府の形態"
   },
   "1509|the victim of his father's (   )": {
-    "image": "e5328e9a29df7c3e",
-    "caption": "さまざまな政府の形態"
+    "image": "7e5f320662f09569",
+    "caption": "自由を奪うことを連想する鎖"
   },
   "1510|impose (   ) on that country": {
     "image": "0d88d76902fd2697",
@@ -11203,8 +11291,8 @@ const exampleImages = {
     "caption": "自動車の製造工場"
   },
   "1526|Australian steel (   )": {
-    "image": "30c6ffa78671a609",
-    "caption": "森にいるトラ"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1526|an (   ) of 100 kilowatts": {
     "image": "59a05b11094acf61",
@@ -11395,8 +11483,8 @@ const exampleImages = {
     "caption": "手帳に書き込む手元"
   },
   "1555|(   ) with her by email": {
-    "image": "938db967c91f4f86",
-    "caption": "協力して車を押す人々"
+    "image": "63807f70dd94a885",
+    "caption": "宛名を書いた封筒"
   },
   "1556|a (   ) choice": {
     "image": "9bcfd08e54a61ec9",
@@ -11531,8 +11619,8 @@ const exampleImages = {
     "caption": "フェンシングで対戦する選手"
   },
   "1575|We (   ) the problems.": {
-    "image": "ab6a933a97dc20c6",
-    "caption": "フェンシングで対戦する選手"
+    "image": "7dfca253f8c33912",
+    "caption": "自転車で移動する人"
   },
   "1576|A bomb (   ) in the warehouse.": {
     "image": "a57dfb010f93c2e5",
@@ -11571,8 +11659,8 @@ const exampleImages = {
     "caption": "街を行き交う大勢の人"
   },
   "1582|(   ) medicine": {
-    "image": "19146ee9a28c1cd3",
-    "caption": "街を行き交う大勢の人"
+    "image": "8839318ff4d82f1f",
+    "caption": "治療に使われる薬"
   },
   "1583|It is easy to relax among your (   ).": {
     "image": "36887ec9152ccb56",
@@ -11647,8 +11735,8 @@ const exampleImages = {
     "caption": "並べられた衣服"
   },
   "1595|the (   ) birthrate": {
-    "image": "059da2ba67c3c206",
-    "caption": "数を引いて差を求める図"
+    "image": "8d16574112d2d976",
+    "caption": "しおれた花"
   },
   "1595|(   ) the deficit": {
     "image": "059da2ba67c3c206",
@@ -11687,8 +11775,8 @@ const exampleImages = {
     "caption": "かごに入ったパン"
   },
   "1601|(   ) in a cup": {
-    "image": "a1e990e7bcf973ed",
-    "caption": "上から見た高速道路の分岐"
+    "image": "c833aa400310c2c2",
+    "caption": "計量カップ"
   },
   "1602|seasonal (   )": {
     "image": "92780ca1b1386720",
@@ -11775,8 +11863,8 @@ const exampleImages = {
     "caption": "パリの大きな駅の構内"
   },
   "1616|(   ) air pollution": {
-    "image": "054c6089a52ffe9c",
-    "caption": "地球の大気の層"
+    "image": "80dc84991f580791",
+    "caption": "裁判官が用いる木づち"
   },
   "1616|a hormone that (   ) metabolism": {
     "image": "b39c9d59c4877ccd",
@@ -11831,8 +11919,8 @@ const exampleImages = {
     "caption": "せき込む人"
   },
   "1624|have an (   ) to eat some fish": {
-    "image": "d05a1511051cc084",
-    "caption": "せき込む人"
+    "image": "629695cad51040fc",
+    "caption": "食べたい気持ちを引き起こす食品"
   },
   "1625|feel (   ) to resign because of the scandal": {
     "image": "25f95d7b4e9667b8",
@@ -11867,8 +11955,8 @@ const exampleImages = {
     "caption": "フルートを演奏する人の影"
   },
   "1629|His performance was (   ) by his sister's.": {
-    "image": "8d67cc8932580c25",
-    "caption": "フルートを演奏する人の影"
+    "image": "2c95147b1ef607de",
+    "caption": "優秀な成績を表すトロフィー"
   },
   "1630|(   ) the problem": {
     "image": "8e335789fe5ae2c7",
@@ -11967,8 +12055,8 @@ const exampleImages = {
     "caption": "イングランド銀行の建物"
   },
   "1644|(   ) data for a report": {
-    "image": "48e7aea509b163ac",
-    "caption": "文書を編集するソフトの画面"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "手帳に記入する手元"
   },
   "1645|(   ) through the photographs": {
     "image": "737bf3c466d15e6a",
@@ -12103,8 +12191,8 @@ const exampleImages = {
     "caption": "商品が並ぶ街の市場"
   },
   "1661|The bullet (   ) his leg.": {
-    "image": "09f92df8c56e7fb1",
-    "caption": "商品が並ぶ街の市場"
+    "image": "ab6a933a97dc20c6",
+    "caption": "細長い剣で相手を突く動きを連想"
   },
   "1661|(   ) deep into the ground": {
     "image": "e05d34d65a10eb1c",
@@ -12115,8 +12203,8 @@ const exampleImages = {
     "caption": "開いた木製の門"
   },
   "1663|Solar energy can be (   ) for various purposes.": {
-    "image": "03b7dd167cda80d5",
-    "caption": "明るく輝く太陽"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1664|become deeply (   ) in the organization": {
     "image": "938db967c91f4f86",
@@ -12331,8 +12419,8 @@ const exampleImages = {
     "caption": "患者のそばで様子を見守る医師の絵"
   },
   "1693|the old (   ) of hard work": {
-    "image": "9b4604db96928a45",
-    "caption": "工場で機械を操作する作業員"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "1694|a book on (   )": {
     "image": "b2b5686e6943e50e",
@@ -12351,8 +12439,8 @@ const exampleImages = {
     "caption": "遺跡の発掘作業"
   },
   "1697|work on my graduation (   )": {
-    "image": "91e16ba8abaae31a",
-    "caption": "警察学校の卒業式"
+    "image": "5c49c1f495e3c9ff",
+    "caption": "手帳に記入する手元"
   },
   "1697|today's main (   )": {
     "image": "d4d09fdb17efebb6",
@@ -12363,8 +12451,8 @@ const exampleImages = {
     "caption": "学生寮の部屋"
   },
   "1699|(   ) the meaning of life": {
-    "image": "3c671b3f07a2cdeb",
-    "caption": "手で対象を握る動作"
+    "image": "b2b5686e6943e50e",
+    "caption": "意味を理解しようと考え込む人物の像"
   },
   "1699|(   ) his arm firmly": {
     "image": "3c671b3f07a2cdeb",
@@ -12407,8 +12495,8 @@ const exampleImages = {
     "caption": "危険を知らせる交通標識"
   },
   "1707|(   ) the method's efficiency": {
-    "image": "491c779377c12433",
-    "caption": "作業内容を確認するチェックリスト"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "1708|Jim finally (   ) that my proposal might be better.": {
     "image": "39033e20b1e5775a",
@@ -12435,8 +12523,8 @@ const exampleImages = {
     "caption": "平和を象徴する白い鳩"
   },
   "1711|(   ) myself to reality": {
-    "image": "e20c114ba8e82d0f",
-    "caption": "平和を象徴する白い鳩"
+    "image": "new-frustrated",
+    "caption": "困った現実を前に頭を抱える人"
   },
   "1712|(   ) good manners in children": {
     "image": "d4d09fdb17efebb6",
@@ -12563,8 +12651,8 @@ const exampleImages = {
     "caption": "街に置かれたごみ箱"
   },
   "1731|have a lot of money at my (   )": {
-    "image": "73d047a6297677c0",
-    "caption": "街に置かれたごみ箱"
+    "image": "9a5d2a217f3934b9",
+    "caption": "自由に使える現金"
   },
   "1732|the sweet (   ) of perfume": {
     "image": "a49f52a605b9e51d",
@@ -12579,8 +12667,8 @@ const exampleImages = {
     "caption": "かごに入ったパン"
   },
   "1733|a (   ) of sand": {
-    "image": "6682836aaec9a2eb",
-    "caption": "かごに入ったパン"
+    "image": "sand",
+    "caption": "小さな砂粒が集まった砂浜"
   },
   "1734|(   ) is the chief crop in this area.": {
     "image": "6682836aaec9a2eb",
@@ -12647,8 +12735,8 @@ const exampleImages = {
     "caption": "食品が入った冷蔵庫"
   },
   "1747|(   ) energy": {
-    "image": "bae541ea6bd1b0d9",
-    "caption": "山火事の消火活動"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1748|(   ) soil": {
     "image": "b0f50ade1af40f15",
@@ -12919,8 +13007,8 @@ const exampleImages = {
     "caption": "ピースを組み合わせるジグソーパズル"
   },
   "1794|the (   ) recording of his three interviews": {
-    "image": "481a9d39f5314b78",
-    "caption": "ピースを組み合わせるジグソーパズル"
+    "image": "0a505e1fe48ed331",
+    "caption": "報道の取材をする人たち"
   },
   "1795|have a (   ) impact on humans": {
     "image": "bcb4838e006f23b9",
@@ -13103,8 +13191,8 @@ const exampleImages = {
     "caption": "不快な感情を表す顔の表情"
   },
   "1823|A red card was given for the (   ).": {
-    "image": "dd5d9158244bfed5",
-    "caption": "不快な感情を表す顔の表情"
+    "image": "39a017b6c4df08ba",
+    "caption": "反則が判定されるサッカーの試合"
   },
   "1824|a (   ) jacket": {
     "image": "c99bc2a0346ea266",
@@ -13135,8 +13223,8 @@ const exampleImages = {
     "caption": "部屋の片付け前と片付け後"
   },
   "1830|an (   ) ability to make people laugh": {
-    "image": "e05d34d65a10eb1c",
-    "caption": "土から芽を出す植物"
+    "image": "5a8baa4ebe190d23",
+    "caption": "親羊と子羊"
   },
   "1831|(   ) plants": {
     "image": "07584a842631675d",
@@ -13323,8 +13411,8 @@ const exampleImages = {
     "caption": "授業を受ける生徒たち"
   },
   "1859|Fat tends to (   ) around the hips.": {
-    "image": "60808957fea59c71",
-    "caption": "教室で授業を受ける生徒たち"
+    "image": "3927249657d60e16",
+    "caption": "物が積み重なって増えていく様子"
   },
   "1860|(   ) the speed limit": {
     "image": "267b2483b2728f96",
@@ -13339,8 +13427,8 @@ const exampleImages = {
     "caption": "目標を立てる過程の図"
   },
   "1863|the (   ) national product": {
-    "image": "59a05b11094acf61",
-    "caption": "自動車の製造工場"
+    "image": "9b4604db96928a45",
+    "caption": "工場で機械を操作する人"
   },
   "1863|His behavior was really (   ).": {
     "image": "59a05b11094acf61",
@@ -13388,11 +13476,11 @@ const exampleImages = {
   },
   "1870|The day began to (   ).": {
     "image": "003bae529e66fcc2",
-    "caption": "砂漠の地平線に広がる夜明け"
+    "caption": "砂漠の地平線が明るくなる夜明け"
   },
   "1870|The truth (   ) on me.": {
-    "image": "003bae529e66fcc2",
-    "caption": "砂漠の地平線に広がる夜明け"
+    "image": "c15c5376a21afd2f",
+    "caption": "電球がつくように理解が生まれる"
   },
   "1871|over a (   ) of five years": {
     "image": "9dfc7940c12d4733",
@@ -13408,7 +13496,7 @@ const exampleImages = {
   },
   "1872|(   ) boys": {
     "image": "9035674e6aa0639d",
-    "caption": "一緒に歌を聴く若者たち"
+    "caption": "一緒に音楽を聴く若者たち"
   },
   "1873|for (   )": {
     "image": "c6d0adb8564726d5",
@@ -13475,8 +13563,8 @@ const exampleImages = {
     "caption": "手帳に予定を書き込む人"
   },
   "1886|(   ) the flight recorder": {
-    "image": "cafc2ecdcd9d90f4",
-    "caption": "救助活動を行う救助隊"
+    "image": "f26ce5e58b7a7179",
+    "caption": "青空を飛ぶ旅客機"
   },
   "1886|(   ) a file": {
     "image": "48e7aea509b163ac",
@@ -13491,8 +13579,8 @@ const exampleImages = {
     "caption": "世界各国の移住率を表す地図"
   },
   "1888|the (   ) between mother and child": {
-    "image": "f83d069fb4ff3c30",
-    "caption": "家族の記念写真"
+    "image": "0a445658e9e7dbae",
+    "caption": "結婚式で抱き合う人たち"
   },
   "1888|buy government (   )": {
     "image": "a185dff1d276cb1a",
@@ -13531,8 +13619,8 @@ const exampleImages = {
     "caption": "鍵の付いた南京錠"
   },
   "1895|a (   ) for the World Cup": {
-    "image": "019599b51580f8e1",
-    "caption": "テーブルに用意された食事"
+    "image": "c833aa400310c2c2",
+    "caption": "計量カップ"
   },
   "1896|Turn left at the (   ).": {
     "image": "59fcb85587041ce6",
@@ -13603,8 +13691,8 @@ const exampleImages = {
     "caption": "宇宙に送られた地球の音の記録盤"
   },
   "1907|an (   ) guitar": {
-    "image": "8bce1d9ac1f04e76",
-    "caption": "宇宙に送られた地球の音の記録盤"
+    "image": "acoustic-guitar",
+    "caption": "アコースティックギターを演奏する手"
   },
   "1908|learn the (   ) for this stew": {
     "image": "31f2e250c5ffb82c",
@@ -13671,8 +13759,8 @@ const exampleImages = {
     "caption": "夜に照らされた古代の神殿"
   },
   "1918|(   ) at a shrine": {
-    "image": "d2d882ced62de581",
-    "caption": "夜に照らされた古代の神殿"
+    "image": "379c96243f97e4a1",
+    "caption": "お参りに訪れる京都の寺院の門"
   },
   "1919|follow Jewish (   )": {
     "image": "b46f2abd04aa62b1",
@@ -13739,8 +13827,8 @@ const exampleImages = {
     "caption": "グーテンベルク聖書の印刷されたページ"
   },
   "1932|a first-person (   )": {
-    "image": "e97665d4efbc2ff8",
-    "caption": "グーテンベルク聖書の印刷されたページ"
+    "image": "e9f1c48ff1b4c5cd",
+    "caption": "一人で過ごす人物の絵"
   },
   "1933|the (   ) of the movie": {
     "image": "0b5b194c816e076d",
@@ -13755,8 +13843,8 @@ const exampleImages = {
     "caption": "会議で演説する人"
   },
   "1934|be (   ) into the army": {
-    "image": "48e7aea509b163ac",
-    "caption": "文書を編集するソフトの画面"
+    "image": "98cc6c8ecb0b3571",
+    "caption": "軍に所属する兵士の制服"
   },
   "1934|drink (   ) beer": {
     "image": "693992b9e164f5ac",
@@ -13839,8 +13927,8 @@ const exampleImages = {
     "caption": "テレマコスを指導するメンターの絵"
   },
   "1948|(   ) a grieving friend": {
-    "image": "9a54b9be37bb4894",
-    "caption": "仲の良い人々"
+    "image": "comforting-friend",
+    "caption": "相手の肩に手を置いて気持ちに寄り添う人"
   },
   "1949|The title (   ) our interest.": {
     "image": "c2554a2cfa4abb05",
@@ -13863,8 +13951,8 @@ const exampleImages = {
     "caption": "フルートを演奏する人の影"
   },
   "1952|His birthday surprise gave him a (   ).": {
-    "image": "b02773b2bc131fe4",
-    "caption": "驚いた表情の女性"
+    "image": "5a8baa4ebe190d23",
+    "caption": "親羊と子羊"
   },
   "1953|He (   ) me in front of my friends.": {
     "image": "9a54b9be37bb4894",
@@ -13895,12 +13983,12 @@ const exampleImages = {
     "caption": "さまざまなパズル"
   },
   "1957|(   ) a bad image": {
-    "image": "8d0b99a40dad7a21",
-    "caption": "蛇口からコップに流れる水"
+    "image": "73d047a6297677c0",
+    "caption": "不要なものを捨てるごみ箱"
   },
   "1957|A snake regularly (   ) its skin.": {
-    "image": "8d0b99a40dad7a21",
-    "caption": "蛇口からコップに流れる水"
+    "image": "snake-skin",
+    "caption": "ヘビが脱皮して残した抜け殻"
   },
   "1958|(   ) my boss's rude behavior": {
     "image": "f8c35fc35ba1ddc4",
@@ -13975,8 +14063,8 @@ const exampleImages = {
     "caption": "悲しそうな表情の女性"
   },
   "1971|have (   ) for the victims of the crime": {
-    "image": "80dc84991f580791",
-    "caption": "裁判の木づち"
+    "image": "comforting-friend",
+    "caption": "相手の肩に手を置いて気持ちに寄り添う人"
   },
   "1972|buy a ring on (   )": {
     "image": "a185dff1d276cb1a",
@@ -14175,8 +14263,8 @@ const exampleImages = {
     "caption": "疑問を表すクエスチョンマーク"
   },
   "2009|He (   ) in stocks.": {
-    "image": "39033e20b1e5775a",
-    "caption": "疑問を表すクエスチョンマーク"
+    "image": "8e335789fe5ae2c7",
+    "caption": "株取引が行われる証券取引所"
   },
   "2010|Water (   ) when heated.": {
     "image": "8d0b99a40dad7a21",
@@ -14187,8 +14275,8 @@ const exampleImages = {
     "caption": "感情によって変わる顔の表情"
   },
   "2011|He (   ) everything he had eaten.": {
-    "image": "f3cae52001a96e5d",
-    "caption": "感情によって変わる顔の表情"
+    "image": "2a41fec5887e519a",
+    "caption": "体調不良を診察する医師"
   },
   "2012|She (   ) at his behavior.": {
     "image": "f3cae52001a96e5d",
@@ -14200,11 +14288,11 @@ const exampleImages = {
   },
   "2013|The hen (   ) the eggs.": {
     "image": "b3ea710842e4d07e",
-    "caption": "卵からかえるガンのひな"
+    "caption": "卵からかえる鳥のひな"
   },
   "2013|They (   ) a secret plan.": {
-    "image": "5c49c1f495e3c9ff",
-    "caption": "手帳に予定を書き込む人"
+    "image": "3a539c338dba40dd",
+    "caption": "陰謀に関わった人物たちの絵"
   },
   "2014|The child (   ) to his mother.": {
     "image": "5f626daa95e768bc",
@@ -14511,8 +14599,8 @@ const exampleImages = {
     "caption": "小学校の教室"
   },
   "2076|Do not (   ) others by your own standards.": {
-    "image": "b2b5686e6943e50e",
-    "caption": "考え込む姿の彫刻"
+    "image": "dd28b012855c789d",
+    "caption": "拍手を送る観客"
   },
   "2077|We must (   ) the results.": {
     "image": "73c80e603568f35f",
@@ -14743,8 +14831,8 @@ const exampleImages = {
     "caption": "グーテンベルク聖書の印刷されたページ"
   },
   "2129|The museum records the history of (   ).": {
-    "image": "cab31a38bd394dc9",
-    "caption": "昔の世界地図"
+    "image": "cba121c26e227b65",
+    "caption": "博物館の展示物"
   },
   "2130|They committed (   ) against civilians.": {
     "image": "b39c9d59c4877ccd",
@@ -15075,8 +15163,8 @@ const exampleImages = {
     "caption": "夜にライトアップされた神殿"
   },
   "2201|The museum displays ancient (   ).": {
-    "image": "9d5175840cee73a7",
-    "caption": "古代ギリシャの哲学者アリストテレスの像"
+    "image": "cba121c26e227b65",
+    "caption": "博物館の展示物"
   },
   "2202|Please accept this as a (   ) of gratitude.": {
     "image": "1167d76bad854a56",
@@ -15103,8 +15191,8 @@ const exampleImages = {
     "caption": "目標を立てる過程の図"
   },
   "2207|She showed (   ) for the victims.": {
-    "image": "f3cae52001a96e5d",
-    "caption": "感情によって変わる顔の表情"
+    "image": "comforting-friend",
+    "caption": "相手の気持ちに寄り添い、肩に手を置く"
   },
   "2208|We took every (   ).": {
     "image": "19c83ccb20846132",
@@ -15139,8 +15227,8 @@ const exampleImages = {
     "caption": "感情によって変わる顔の表情"
   },
   "2214|They were on the (   ) of tears.": {
-    "image": "a1e990e7bcf973ed",
-    "caption": "上から見た高速道路の分岐"
+    "image": "9ac1f12e6ca66811",
+    "caption": "涙がこぼれるほど感情が高まった場面"
   },
   "2214|She stood at the (   ) of the road.": {
     "image": "a1e990e7bcf973ed",
@@ -15163,8 +15251,8 @@ const exampleImages = {
     "caption": "人体の臓器の図"
   },
   "2218|He was (   ) about his rights.": {
-    "image": "d10e6b481ff85430",
-    "caption": "聴衆の前でマイクを使って話す人"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "2219|The skin is a (   ) organ.": {
     "image": "1a45a948d8995a21",
@@ -15187,8 +15275,8 @@ const exampleImages = {
     "caption": "中世の騎士の挿絵"
   },
   "2224|The museum displays (   ) treasures.": {
-    "image": "f87c1058a3eb1c73",
-    "caption": "金色の古代の宝物"
+    "image": "cba121c26e227b65",
+    "caption": "博物館の展示物"
   },
   "2225|The two colors are (   ).": {
     "image": "481a9d39f5314b78",
@@ -15307,8 +15395,8 @@ const exampleImages = {
     "caption": "グラスに入ったお茶"
   },
   "2252|He is (   ) about his opinions.": {
-    "image": "25f95d7b4e9667b8",
-    "caption": "ダンベルを握って筋力を鍛える人"
+    "image": "3d65bf3258323619",
+    "caption": "話し合う会議の参加者"
   },
   "2253|She lives a (   ) life.": {
     "image": "e9f1c48ff1b4c5cd",
@@ -15419,8 +15507,8 @@ const exampleImages = {
     "caption": "事故で損傷した自動車"
   },
   "2277|They made a (   ) attempt.": {
-    "image": "2c95147b1ef607de",
-    "caption": "飾られた大会のトロフィー"
+    "image": "8c3bfe8521f9ee7c",
+    "caption": "目標に向かう過程の図"
   },
   "2278|The attack was (   ).": {
     "image": "5d535a92da7d4d55",
@@ -15459,8 +15547,8 @@ const exampleImages = {
     "caption": "野生のライオン"
   },
   "2286|The factory processes (   ) oil.": {
-    "image": "9b4604db96928a45",
-    "caption": "工場で機械を操作する作業員"
+    "image": "8a3bc7f2c3bbb402",
+    "caption": "鍛冶の作業を描いた絵"
   },
   "2287|He made an (   ) demand.": {
     "image": "f87c1058a3eb1c73",
