@@ -123,6 +123,46 @@ body.dark #logoImg {
   margin-bottom: 20px;
 }
 
+.settings-button {
+  width: 100%;
+  max-width: 320px;
+  padding: 11px 18px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+.settings-panel {
+  max-width: 320px;
+  margin: 0 auto 20px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-alt);
+}
+.settings-theme {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 12px;
+  padding-left: 14px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.settings-label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--text-sub);
+  font-size: 13px;
+  text-align: left;
+}
+.settings-panel .anim-mode {
+  margin-bottom: 0;
+}
+
 .unit-list {
   display: flex;
   flex-direction: column;
@@ -792,43 +832,89 @@ body.dark #meaning, body.dark #etymology {
   color: var(--text);
   font-size: 16px;
 }
-#etymologyStory, #etymologyMemory {
+#etymologyStory {
   margin: 8px 0;
   white-space: pre-line;
 }
-#etymologyMemory {
-  border-top: 1px solid var(--border);
-  padding-top: 10px;
-  font-size: 13px;
-}
-#etymologyFigure {
-  margin: 14px 0 10px;
-}
-#etymologyImage {
-  display: block;
-  width: 100%;
-  height: clamp(180px, 50vw, 250px);
-  object-fit: contain;
+#exampleImagePanel {
+  max-width: 440px;
+  margin: 14px auto 0;
   background: var(--surface);
   border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+}
+#exampleImageFigure {
+  margin: 0;
+}
+#exampleImage {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 45vw, 310px);
+  object-fit: contain;
+  background: var(--surface-alt);
   border-radius: var(--radius-sm);
 }
-#etymologyImage.hidden {
+#exampleImage.hidden {
   display: none;
 }
-#etymologyCaption {
-  font-size: 12px;
-  margin: 6px 0;
+#exampleImageCaption {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 12px 0 6px;
+  color: var(--text);
+}
+#exampleImageCredits {
+  font-size: 11px;
   color: var(--text-sub);
 }
-#etymology a {
+#exampleImageCredits summary {
+  cursor: pointer;
+}
+#etymology a, #exampleImageCredits a {
   font-size: 11px;
   color: var(--text-sub);
   text-decoration: underline;
   overflow-wrap: anywhere;
 }
-#etymologyImageLicense {
+#exampleImageLicense {
   margin-left: 8px;
+}
+@media (min-width: 760px) {
+  #quiz.with-example-image {
+    max-width: 1000px;
+    padding-top: 12px;
+  }
+  #quiz.with-example-image .quiz-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+  }
+  #quiz.with-example-image .card, #quiz.with-example-image #exampleImagePanel {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+  #exampleImage {
+    height: clamp(180px, 46vh, 380px);
+  }
+}
+@media (max-width: 759px) {
+  #quiz.with-example-image {
+    padding-top: 12px;
+  }
+  #quiz.with-example-image .card {
+    padding: 18px 16px;
+  }
+  #quiz.with-example-image #etymology {
+    padding: 12px;
+  }
+  #exampleImagePanel {
+    padding: 12px;
+  }
 }
 
 .correct {

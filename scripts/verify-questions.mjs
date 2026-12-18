@@ -19,6 +19,7 @@ const context=vm.createContext({console,performance:{now:()=>1000},setTimeout:()
  Audio:function(){this.play=()=>Promise.resolve();this.pause=()=>{}},SpeechSynthesisUtterance:function(){},getComputedStyle:()=>({getPropertyValue:()=>''})});
 vm.runInContext(fs.readFileSync('etymology.js','utf8'),context);
 vm.runInContext(fs.readFileSync('etymology-details.js','utf8'),context);
+vm.runInContext(fs.readFileSync('example-images.js','utf8'),context);
 vm.runInContext(fs.readFileSync('pronunciations.js','utf8'),context);
 vm.runInContext(source,context);
 const all=vm.runInContext('getAllWords()',context);
@@ -65,6 +66,19 @@ const etymologies=vm.runInContext('etymologies',context);
 for (const n of new Set(all.map(q=>q.wordNo))) assert(etymologies[n]?.trim(), `Missing etymology ${n}`);
 const details=vm.runInContext('etymologyDetails',context);
 const images=vm.runInContext('etymologyImages',context);
+const exampleImages=vm.runInContext('exampleImages',context);
+const exampleAssets=vm.runInContext('exampleImageAssets',context);
+assert.equal(Object.keys(exampleImages).length,all.length);
+for(const q of all){
+ const selection=exampleImages[q.wordNo+'|'+q.sentence];
+ assert(selection?.caption && !selection.caption.includes('意味を思い出すため'),`Missing caption ${q.wordNo}`);
+ const picture=exampleAssets[selection.image]||images[selection.image];
+ assert(picture?.url && picture.page && picture.license,`Missing example image ${q.wordNo}`);
+}
+for(const n of [572,615]){
+ const selections=all.filter(q=>q.wordNo===n).map(q=>exampleImages[q.wordNo+'|'+q.sentence].image);
+ assert.equal(new Set(selections).size,2,`Distinct pictures for senses of ${n}`);
+}
 for (const n of new Set(all.map(q=>q.wordNo))) {
  const detail=details[n];
  assert(detail?.story?.length>20,`Missing explanation ${n}`);
@@ -104,13 +118,7 @@ for (const mode of ['jaToEn','enToJa']) {
   assert.equal(vm.runInContext('currentIndex',context),visible?0:1);
   if (visible) {
    assert.match(el('etymologyStory').textContent,/gré/);
-   assert.match(el('etymologyTitle').textContent,/agree/);
-   assert.match(el('etymologyImage').src,/wikimedia\.org/);
-   assert.match(el('etymologyImageSource').href,/commons\.wikimedia\.org/);
-   assert(!el('etymologyFigure').classList.contains('hidden'));
-   el('etymologyImage').onerror();
-   assert(el('etymologyImage').classList.contains('hidden'));
-   assert.match(el('etymologyCaption').textContent,/出典リンク/);
+   assert(el('exampleImagePanel').classList.contains('hidden'));
    assert.equal(el('nextBtn').disabled,false);
    el('nextBtn').onclick();
    assert(el('etymology').classList.contains('hidden'));
@@ -129,11 +137,42 @@ for (const mode of ['jaToEn','enToJa']) {
   el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
   el('judgeBtn').onclick();
   assert.equal(!el('pronunciation').classList.contains('hidden'),enabled);
-  if (enabled) assert.equal(el('pronunciation').textContent,'読み方：agree（アグリー）');
+  if (enabled) assert.equal(el('pronunciation').textContent,'読み方：アグリー');
   for (const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
   assert.equal(vm.runInContext('currentIndex',context),enabled&&mode==='jaToEn'?0:1);
  }
 }
+for(const mode of ['jaToEn','enToJa']){
+ direction=mode;
+ el('pronunciationToggle').checked=false;
+ el('etymologyToggle').checked=false;
+ el('imageToggle').checked=true;
+ el('imageToggle').listeners.change();
+ assert.equal(saved.get('quizImage'),'1');
+ vm.runInContext('startQuizWithWords(getAllWords().filter(e=>e.wordNo===615))',context);
+ assert(el('exampleImagePanel').classList.contains('hidden'));
+ el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
+ el('judgeBtn').onclick();
+ assert(!el('exampleImagePanel').classList.contains('hidden'));
+ assert(el('quiz').classList.contains('with-example-image'));
+ assert(el('etymology').classList.contains('hidden'));
+ assert.match(el('exampleImageCaption').textContent,/靴/);
+ assert.match(el('exampleImage').src,/^https:\/\/images\.pexels\.com\//);
+ assert.match(el('exampleImageSource').href,/^https:\/\/www\.pexels\.com\//);
+ el('exampleImage').onerror();
+ assert(el('exampleImage').classList.contains('hidden'));
+ assert.match(el('exampleImageCaption').textContent,/出典リンク/);
+ for(const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
+ assert.equal(vm.runInContext('currentIndex',context),0);
+ el('nextBtn').onclick();
+ assert(el('exampleImagePanel').classList.contains('hidden'));
+ assert(!el('quiz').classList.contains('with-example-image'));
+}
+el('settingsPanel').classList.add('hidden');
+el('settingsToggle').listeners.click();
+assert(!el('settingsPanel').classList.contains('hidden'));
+el('settingsToggle').listeners.click();
+assert(el('settingsPanel').classList.contains('hidden'));
 for (const [n,meaning,expected] of [[581,'鉛','レッド'],[581,'生活を送る','リード'],[292,'小さな','マイニュート']]) {
  context.question=all.find(q=>q.wordNo===n&&q.meaning===meaning);
  assert.equal(vm.runInContext('getPronunciation(question)',context),expected);

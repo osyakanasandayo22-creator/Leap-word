@@ -21,12 +21,13 @@
     <!-- 📘 単語アプリ本体 -->
     <div id="app" style="display:none;">
       <div id="home" class="screen">
-  <div class="home-top">
-    <button id="themeToggle" class="icon-toggle" aria-label="テーマ切り替え"></button>
-  </div>
-
   <img id="logoImg" src="images/logo.png" alt="LEAP WORD ロゴ">
 
+  <div class="home-top">
+    <button id="settingsToggle" class="settings-button" aria-expanded="false" aria-controls="settingsPanel">⚙ 設定</button>
+  </div>
+  <section id="settingsPanel" class="settings-panel hidden" aria-label="学習設定">
+  <div class="settings-theme"><span>テーマ</span><button id="themeToggle" class="icon-toggle" aria-label="テーマ切り替え"></button></div>
   <label class="toggle">
     <span>ランダム出題</span>
     <input type="checkbox" id="randomToggle">
@@ -35,6 +36,11 @@
   <label class="toggle">
     <span>語源表示（日→英）</span>
     <input type="checkbox" id="etymologyToggle">
+  </label>
+
+  <label class="toggle">
+    <span>画像表示</span>
+    <input type="checkbox" id="imageToggle">
   </label>
 
   <label class="toggle">
@@ -56,11 +62,13 @@
     </div>
   </div>
 
+  <label class="settings-label" for="animMode">正解・不正解の演出</label>
   <select id="animMode" class="anim-mode" aria-label="アニメ演出モード">
     <option value="simple">シンプル</option>
     <option value="neon">ネオン</option>
     <option value="pop">ポップ</option>
   </select>
+  </section>
 
   <div id="unitList" class="unit-list">
   <button id="random10Btn" class="unit-btn special">
@@ -111,6 +119,7 @@
   <!-- コンボ表示（問題文と重ならない位置） -->
   <div id="comboDisplay" class="combo-display hidden" aria-hidden="true"></div>
 
+  <div class="quiz-layout">
   <div class="card">
     <div class="question-area">
       <p id="sentence"></p>
@@ -132,16 +141,9 @@
         <div id="result"></div>
         <div id="matchRate" class="hidden match-rate"></div>
         <div id="meaning" class="hidden"></div>
-        <section id="etymology" class="hidden" aria-label="語源と覚え方">
-          <h3 id="etymologyTitle"></h3>
+        <section id="etymology" class="hidden" aria-label="語源">
+          <h3>語源</h3>
           <p id="etymologyStory"></p>
-          <figure id="etymologyFigure" class="hidden">
-            <img id="etymologyImage" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            <figcaption id="etymologyCaption"></figcaption>
-            <a id="etymologyImageSource" target="_blank" rel="noopener noreferrer"></a>
-            <a id="etymologyImageLicense" target="_blank" rel="noopener noreferrer"></a>
-          </figure>
-          <p id="etymologyMemory"></p>
           <a id="etymologySource" target="_blank" rel="noopener noreferrer">語源の原典</a>
         </section>
       </div>
@@ -152,6 +154,19 @@
         <button id="nextBtn" class="btn-next hidden">▶</button>
     </div>
       
+  </div>
+
+  <aside id="exampleImagePanel" class="hidden" aria-label="用例の画像">
+    <figure id="exampleImageFigure">
+      <img id="exampleImage" alt="" decoding="async" referrerpolicy="no-referrer">
+      <figcaption id="exampleImageCaption"></figcaption>
+      <details id="exampleImageCredits">
+        <summary>画像出典</summary>
+        <a id="exampleImageSource" target="_blank" rel="noopener noreferrer"></a>
+        <a id="exampleImageLicense" target="_blank" rel="noopener noreferrer"></a>
+      </details>
+    </figure>
+  </aside>
   </div>
 
   <!-- 全画面FX（判定時にだけ表示） -->
@@ -185,6 +200,7 @@
     </div>
   <script src="etymology.js"></script>
   <script src="etymology-details.js"></script>
+  <script src="example-images.js"></script>
   <script src="pronunciations.js"></script>
   <script src="script.js"></script>
   

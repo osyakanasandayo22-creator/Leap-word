@@ -34879,14 +34879,13 @@ const units = {
   const backHomeBtn = document.getElementById("backHome");
   const meaningEl = document.getElementById("meaning");
   const etymologyEl = document.getElementById("etymology");
-  const etymologyTitleEl = document.getElementById("etymologyTitle");
   const etymologyStoryEl = document.getElementById("etymologyStory");
-  const etymologyMemoryEl = document.getElementById("etymologyMemory");
-  const etymologyFigureEl = document.getElementById("etymologyFigure");
-  const etymologyImageEl = document.getElementById("etymologyImage");
-  const etymologyCaptionEl = document.getElementById("etymologyCaption");
-  const etymologyImageSourceEl = document.getElementById("etymologyImageSource");
-  const etymologyImageLicenseEl = document.getElementById("etymologyImageLicense");
+  const exampleImagePanel = document.getElementById("exampleImagePanel");
+  const exampleImageEl = document.getElementById("exampleImage");
+  const exampleImageCaptionEl = document.getElementById("exampleImageCaption");
+  const exampleImageSourceEl = document.getElementById("exampleImageSource");
+  const exampleImageLicenseEl = document.getElementById("exampleImageLicense");
+  const exampleImageCreditsEl = document.getElementById("exampleImageCredits");
   const etymologySourceEl = document.getElementById("etymologySource");
   const pronunciationEl = document.getElementById("pronunciation");
   const rangeStartInput = document.getElementById("rangeStart");
@@ -34996,6 +34995,17 @@ const units = {
   // Unit一覧（番号ボタン）は非表示 — 範囲テスト・ランダム出題のみ使用
 
   // ====== 設定 ======
+  const settingsToggle = document.getElementById("settingsToggle");
+  const settingsPanel = document.getElementById("settingsPanel");
+  settingsToggle.addEventListener("click", () => {
+    const opened = !settingsPanel.classList.toggle("hidden");
+    settingsToggle.setAttribute("aria-expanded", String(opened));
+  });
+  const imageToggle = document.getElementById("imageToggle");
+  imageToggle.checked = localStorage.getItem("quizImage") === "1";
+  imageToggle.addEventListener("change", () => {
+    localStorage.setItem("quizImage", imageToggle.checked ? "1" : "0");
+  });
   const randomToggleEl = document.getElementById("randomToggle");
   const etymologyToggle = document.getElementById("etymologyToggle");
   etymologyToggle.checked = localStorage.getItem("quizEtymology") === "1";
@@ -35201,6 +35211,7 @@ const units = {
 homeBtn.onclick = async () => {
   const shouldGoHome = await showAppConfirm("クイズを中断してホームに戻りますか？", "確認");
   if (shouldGoHome) {
+    hideExampleImage();
     quiz.classList.add("hidden");
     resultScreen.classList.add("hidden");
     home.classList.remove("hidden");
@@ -35282,6 +35293,7 @@ homeBtn.onclick = async () => {
     meaningEl.textContent = "";
     meaningEl.classList.add("hidden");
     hideEtymology();
+    hideExampleImage();
     showPronunciation(q, quizDirection === "enToJa" && pronunciationToggle.checked);
 
     matchRateEl?.classList.add("hidden");
@@ -35338,46 +35350,48 @@ homeBtn.onclick = async () => {
 
   function hideEtymology() {
     etymologyEl.classList.add("hidden");
-    etymologyFigureEl.classList.add("hidden");
-    etymologyImageEl.removeAttribute("src");
-    etymologyImageEl.alt = "";
-    etymologyImageEl.onload = null;
-    etymologyImageEl.onerror = null;
-    etymologyTitleEl.textContent = "";
     etymologyStoryEl.textContent = "";
-    etymologyMemoryEl.textContent = "";
-    etymologyCaptionEl.textContent = "";
-    etymologyImageSourceEl.textContent = "";
-    etymologyImageSourceEl.removeAttribute("href");
-    etymologyImageLicenseEl.textContent = "";
-    etymologyImageLicenseEl.removeAttribute("href");
     etymologySourceEl.removeAttribute("href");
   }
 
   function showEtymologyDetails(q) {
     const detail = etymologyDetails[q.wordNo];
-    etymologyTitleEl.textContent = `語源・覚え方  ${detail?.word || q.word}`;
     etymologyStoryEl.textContent = detail?.story || etymologies[q.wordNo] || "語源未収録";
-    etymologyMemoryEl.textContent = `例文で覚える：${sentenceForDisplay(q)}\n${q.jp}`;
     if (detail?.source) etymologySourceEl.href = detail.source;
-    const picture = detail?.image && etymologyImages[detail.image];
-    if (picture) {
-      etymologyCaptionEl.textContent = detail.caption;
-      etymologyImageSourceEl.textContent = [picture.artist, "画像出典"].filter(Boolean).join(" · ");
-      etymologyImageSourceEl.href = picture.page;
-      etymologyImageLicenseEl.textContent = picture.license;
-      etymologyImageLicenseEl.href = picture.licenseUrl || picture.page;
-      etymologyImageEl.alt = detail.caption;
-      etymologyImageEl.onerror = () => {
-        etymologyImageEl.classList.add("hidden");
-        etymologyCaptionEl.textContent = detail.caption + "（画像は出典リンクから確認できます）";
-      };
-      etymologyImageEl.onload = () => etymologyImageEl.classList.remove("hidden");
-      etymologyImageEl.classList.remove("hidden");
-      etymologyImageEl.src = picture.url;
-      etymologyFigureEl.classList.remove("hidden");
-    }
     etymologyEl.classList.remove("hidden");
+  }
+
+  function hideExampleImage() {
+    quiz.classList.remove("with-example-image");
+    exampleImagePanel.classList.add("hidden");
+    exampleImageEl.onload = null;
+    exampleImageEl.onerror = null;
+    exampleImageEl.removeAttribute("src");
+    exampleImageEl.alt = "";
+    exampleImageCreditsEl.open = false;
+  }
+
+  function showExampleImage(q) {
+    const selection = exampleImages[q.wordNo + "|" + q.sentence];
+    const picture = selection && (exampleImageAssets[selection.image] || etymologyImages[selection.image]);
+    if (!picture) return false;
+    exampleImageCaptionEl.textContent = selection.caption;
+    exampleImageEl.alt = selection.caption;
+    exampleImageSourceEl.textContent = picture.artist || "Wikimedia Commons";
+    exampleImageSourceEl.href = picture.page;
+    exampleImageLicenseEl.textContent = picture.license;
+    exampleImageLicenseEl.href = picture.licenseUrl || picture.page;
+    exampleImageEl.onerror = () => {
+      exampleImageEl.classList.add("hidden");
+      exampleImageCaptionEl.textContent = selection.caption + "（画像は出典リンクから確認できます）";
+      exampleImageCreditsEl.open = true;
+    };
+    exampleImageEl.onload = () => exampleImageEl.classList.remove("hidden");
+    exampleImageEl.classList.remove("hidden");
+    exampleImagePanel.classList.remove("hidden");
+    quiz.classList.add("with-example-image");
+    exampleImageEl.src = picture.url;
+    return true;
   }
 
   function getPronunciation(q) {
@@ -35387,7 +35401,7 @@ homeBtn.onclick = async () => {
 
   function showPronunciation(q, show) {
     const reading = show ? getPronunciation(q) : "";
-    pronunciationEl.textContent = reading ? `読み方：${q.word}（${reading}）` : "";
+    pronunciationEl.textContent = reading ? `読み方：${reading}` : "";
     pronunciationEl.classList.toggle("hidden", !reading);
   }
 
@@ -35972,6 +35986,7 @@ homeBtn.onclick = async () => {
     meaningEl.classList.remove("hidden");
     const showEtymology = quizDirection === "jaToEn" && etymologyToggle.checked;
     const showReading = pronunciationToggle.checked;
+    const showImage = imageToggle.checked && showExampleImage(q);
     showPronunciation(q, showReading);
     if (showEtymology) {
       showEtymologyDetails(q);
@@ -36028,7 +36043,7 @@ homeBtn.onclick = async () => {
 
       setTimeout(() => {
         if (currentUnit[currentIndex] !== q) return;
-        if (showEtymology || (showReading && quizDirection === "jaToEn")) {
+        if (showImage || showEtymology || (showReading && quizDirection === "jaToEn")) {
           speakBtn.disabled = false;
           nextBtn.disabled = false;
           speakBtn.classList.remove("hidden");
@@ -36076,6 +36091,7 @@ homeBtn.onclick = async () => {
 
   // ====== 終了 ======
   function endUnit() {
+    hideExampleImage();
     quiz.classList.add("hidden");
     resultScreen.classList.remove("hidden");
 
