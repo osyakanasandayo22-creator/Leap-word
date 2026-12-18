@@ -6,7 +6,7 @@
 - 1401〜2000番：提供写真の英例文と対訳を基にした924問。活用形、複数形、語義ごとの例文を別問題として収録。
 - 2001〜2300番：写真には見出し・意味・用法の掲載があり、例文・対訳欄がないため、掲載された語義に合わせて作成した352問。原本の例文の転記ではない。
 - 日本語として対象語だけを切り出せない直訳・複合語は、意味が変わらない範囲で訳の語順や表現を調整した。特に render、game-changer、stakes、aesthetic sense、on impulse などは穴と対象語の対応を優先している。
-- 解答は例文中の活用形。`meaning` は当該例文の文脈上の訳であり、見出しの全語義を連結したものではない。
+- 解答は例文中の活用形。1401〜2300番の `meaning` は単語帳の見出し語義を例文ごとに対応させたもの（`headword-meanings.txt`）。日本語の穴埋め解答は `jpAnswer`。
 
 ## 編集元と再生成
 
@@ -40,3 +40,18 @@ node scripts/verify-questions.mjs
 - Service Worker登録先のファイル名を実在する `serviceworker.js` に修正。キャッシュ番号更新、サブディレクトリ配置に対応する相対パス、マニフェストの起動URLを修正。
 
 画像のOCR中間出力は例文の取り違えがあったため納品データには使用せず、削除した。提供写真そのものは変更していない。
+
+## 語源表示
+
+収録見出し語の短い語源メモは `etymology.js` に保存。語源の由来・構成要素は以下の公開資料から抽出し、短縮・翻訳した。
+
+- [English Wiktionary](https://en.wiktionary.org/) / [Kaikki](https://kaikki.org/) / [EtymologyTaggerDataset](https://huggingface.co/datasets/MarcusBennevall/EtymologyTaggerDataset)
+- [EtymoLink](https://github.com/yuan-w-gao/etymolink)
+
+語源が不明な場合は不詳と記載。個別補足は `etymology-overrides.txt`。自動生成したメモには英語の語根や短い英語の語釈が含まれる。
+`build-etymologies.mjs` で再生成する際は、上記データの `etymology_records.jsonl` と `etymologies.json` をそれぞれ `scripts/.wiktionary-source.jsonl`、`scripts/.etymology-source.json` に置く。
+
+## カタカナ読み
+
+収録問題の英語解答（活用形・複数形・熟語を含む）の読みを `pronunciations.js` に保存。
+[CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) の米語発音をカタカナに近似し、同綴異音語などは例文ごとに補正した。再生成する場合は `cmudict.dict` を `scripts/.cmudict.dict` に置き、`node scripts/build-pronunciations.mjs` を実行する。ライセンスは `scripts/cmudict-LICENSE.txt`。

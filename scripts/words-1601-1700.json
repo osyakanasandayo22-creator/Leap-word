@@ -2,7 +2,7 @@
   {
     "wordNo": 1601,
     "word": "cracked",
-    "meaning": "ひび割れていた",
+    "meaning": "割れる，砕ける",
     "sentence": "The wall (   ) in several places.",
     "jp": "壁はいくつかの場所でひび割れていた。",
     "jpBlank": "壁はいくつかの場所で(   )。",
@@ -11,7 +11,7 @@
   {
     "wordNo": 1601,
     "word": "cracked",
-    "meaning": "鳴り響いた",
+    "meaning": "（パシッと）音を出す",
     "sentence": "A shot (   ) across the ridge.",
     "jp": "1発の銃声が尾根に鳴り響いた。",
     "jpBlank": "1発の銃声が尾根に(   )。",
@@ -20,7 +20,7 @@
   {
     "wordNo": 1601,
     "word": "crack",
-    "meaning": "割って",
+    "meaning": "〜を割る，砕く",
     "sentence": "(   ) two eggs into the frying pan",
     "jp": "2つの卵を割ってフライパンに入れる",
     "jpBlank": "2つの卵を(   )フライパンに入れる",
@@ -29,7 +29,7 @@
   {
     "wordNo": 1601,
     "word": "cracks",
-    "meaning": "ひび",
+    "meaning": "割れ目",
     "sentence": "(   ) in a cup",
     "jp": "カップのひび",
     "jpBlank": "カップの(   )",
@@ -38,7 +38,7 @@
   {
     "wordNo": 1602,
     "word": "transitions",
-    "meaning": "移り変わり",
+    "meaning": "移り変わり，推移",
     "sentence": "seasonal (   )",
     "jp": "季節の移り変わり",
     "jpBlank": "季節の(   )",
@@ -47,7 +47,7 @@
   {
     "wordNo": 1603,
     "word": "game-changer",
-    "meaning": "革命的なもの",
+    "meaning": "革命的なこと［人・物］",
     "sentence": "This new marketing approach will be a (   ).",
     "jp": "この新しいマーケティング手法は革命的なものになるだろう。",
     "jpBlank": "この新しいマーケティング手法は(   )になるだろう。",
@@ -56,7 +56,7 @@
   {
     "wordNo": 1604,
     "word": "reinforce",
-    "meaning": "補強する",
+    "meaning": "〜を補強する",
     "sentence": "(   ) the elbows of a jacket with patches",
     "jp": "当て布で上着のひじを補強する",
     "jpBlank": "当て布で上着のひじを(   )",
@@ -65,7 +65,7 @@
   {
     "wordNo": 1605,
     "word": "foster",
-    "meaning": "育てる",
+    "meaning": "（才能など）を育成する",
     "sentence": "(   ) good community relationships",
     "jp": "地域のよい関係を育てる",
     "jpBlank": "地域のよい関係を(   )",
@@ -74,7 +74,7 @@
   {
     "wordNo": 1605,
     "word": "foster",
-    "meaning": "里親になる",
+    "meaning": "〜の里親になる",
     "sentence": "(   ) an orphan",
     "jp": "孤児の里親になる",
     "jpBlank": "孤児の(   )",
@@ -83,7 +83,7 @@
   {
     "wordNo": 1605,
     "word": "foster",
-    "meaning": "里親",
+    "meaning": "里親の",
     "sentence": "a (   ) parent",
     "jp": "里親",
     "jpBlank": "(   )",
@@ -119,7 +119,7 @@
   {
     "wordNo": 1607,
     "word": "collapse",
-    "meaning": "倒壊する",
+    "meaning": "崩壊する，倒れる",
     "sentence": "(   ) under the weight of the snow",
     "jp": "雪の重みで倒壊する",
     "jpBlank": "雪の重みで(   )",
@@ -128,7 +128,7 @@
   {
     "wordNo": 1607,
     "word": "collapse",
-    "meaning": "崩壊",
+    "meaning": "崩壊，倒れること",
     "sentence": "the (   ) of the Berlin Wall",
     "jp": "ベルリンの壁の崩壊",
     "jpBlank": "ベルリンの壁の(   )",
@@ -137,7 +137,7 @@
   {
     "wordNo": 1608,
     "word": "rendered",
-    "meaning": "状態にした",
+    "meaning": "（SVOC）（O）を（C）にする",
     "sentence": "His remark (   ) her speechless.",
     "jp": "彼の発言は彼女を言葉の出ない状態にした。",
     "jpBlank": "彼の発言は彼女を言葉の出ない(   )。",
@@ -146,7 +146,7 @@
   {
     "wordNo": 1608,
     "word": "render",
-    "meaning": "与える",
+    "meaning": "（援助など）を与える",
     "sentence": "(   ) assistance",
     "jp": "援助を与える",
     "jpBlank": "援助を(   )",
@@ -155,7 +155,7 @@
   {
     "wordNo": 1609,
     "word": "impairs",
-    "meaning": "低下させる",
+    "meaning": "（人間の機能など）を低下させる，損なう",
     "sentence": "Alcohol (   ) your ability to think.",
     "jp": "アルコールは思考力を低下させる。",
     "jpBlank": "アルコールは思考力を(   )。",
@@ -164,7 +164,7 @@
   {
     "wordNo": 1610,
     "word": "undermine",
-    "meaning": "揺るがす",
+    "meaning": "〜を弱める，揺るがす",
     "sentence": "(   ) Japan's social welfare system",
     "jp": "日本の社会福祉制度を揺るがす",
     "jpBlank": "日本の社会福祉制度を(   )",
@@ -173,7 +173,7 @@
   {
     "wordNo": 1611,
     "word": "coping",
-    "meaning": "対処する",
+    "meaning": "（with 〜）（〜に）対処する",
     "sentence": "I am having trouble (   ) with the huge amount of work I have to do.",
     "jp": "やらなければならない膨大な量の仕事に対処するのに苦労している。",
     "jpBlank": "やらなければならない膨大な量の仕事に(   )のに苦労している。",
@@ -182,7 +182,7 @@
   {
     "wordNo": 1612,
     "word": "tackle",
-    "meaning": "取り組む",
+    "meaning": "〜に取り組む",
     "sentence": "(   ) the unemployment problem",
     "jp": "失業問題に取り組む",
     "jpBlank": "失業問題に(   )",
@@ -191,7 +191,7 @@
   {
     "wordNo": 1613,
     "word": "demolish",
-    "meaning": "取り壊す",
+    "meaning": "（建物など）を取り壊す",
     "sentence": "(   ) the old apartment building",
     "jp": "その古いアパートを取り壊す",
     "jpBlank": "その古いアパートを(   )",
@@ -200,7 +200,7 @@
   {
     "wordNo": 1614,
     "word": "confined",
-    "meaning": "閉じ込められた",
+    "meaning": "〜を閉じ込める",
     "sentence": "We were (   ) to a small room.",
     "jp": "私たちは小さな部屋に閉じ込められた。",
     "jpBlank": "私たちは小さな部屋に(   )。",
@@ -209,7 +209,7 @@
   {
     "wordNo": 1614,
     "word": "confined",
-    "meaning": "余儀なくされる",
+    "meaning": "（活動など）を制限する",
     "sentence": "be (   ) to a wheelchair after the accident",
     "jp": "事故の後、車いすの生活を余儀なくされる",
     "jpBlank": "事故の後、車いすの生活を(   )",
@@ -218,7 +218,7 @@
   {
     "wordNo": 1615,
     "word": "designated",
-    "meaning": "指定された",
+    "meaning": "（通例，受け身で）〜を指定する",
     "sentence": "a (   ) smoking area",
     "jp": "指定された喫煙場所",
     "jpBlank": "(   )喫煙場所",
@@ -227,7 +227,7 @@
   {
     "wordNo": 1616,
     "word": "regulate",
-    "meaning": "規制する",
+    "meaning": "（主に規則によって）〜を規制する",
     "sentence": "(   ) air pollution",
     "jp": "大気汚染を規制する",
     "jpBlank": "大気汚染を(   )",
@@ -236,7 +236,7 @@
   {
     "wordNo": 1616,
     "word": "regulates",
-    "meaning": "調整する",
+    "meaning": "（機器など）を調整する",
     "sentence": "a hormone that (   ) metabolism",
     "jp": "新陳代謝を調整するホルモン",
     "jpBlank": "新陳代謝を(   )ホルモン",
@@ -245,7 +245,7 @@
   {
     "wordNo": 1617,
     "word": "refrain",
-    "meaning": "控えて",
+    "meaning": "（from 〜）（〜を）控える",
     "sentence": "Please (   ) from smoking.",
     "jp": "たばこは控えてください。",
     "jpBlank": "たばこは(   )ください。",
@@ -254,7 +254,7 @@
   {
     "wordNo": 1618,
     "word": "prohibited",
-    "meaning": "禁止されている",
+    "meaning": "〜を禁じる",
     "sentence": "We are (   ) from holding second jobs.",
     "jp": "私たちは副業を禁止されている。",
     "jpBlank": "私たちは副業を(   )。",
@@ -263,7 +263,7 @@
   {
     "wordNo": 1619,
     "word": "halt",
-    "meaning": "止める",
+    "meaning": "〜を止める",
     "sentence": "(   ) the hunting of whales",
     "jp": "捕鯨を止める",
     "jpBlank": "捕鯨を(   )",
@@ -272,7 +272,7 @@
   {
     "wordNo": 1619,
     "word": "Halt",
-    "meaning": "止まれ",
+    "meaning": "止まる",
     "sentence": "\"(   )!\" said the soldier.",
     "jp": "「止まれ！」と兵士は言った。",
     "jpBlank": "「(   )！」と兵士は言った。",
@@ -281,7 +281,7 @@
   {
     "wordNo": 1619,
     "word": "halt",
-    "meaning": "停止した",
+    "meaning": "停止",
     "sentence": "The train came to a (   ).",
     "jp": "列車が突然停止した。",
     "jpBlank": "列車が突然(   )。",
@@ -299,7 +299,7 @@
   {
     "wordNo": 1621,
     "word": "stimulates",
-    "meaning": "刺激する",
+    "meaning": "〜を刺激する",
     "sentence": "Light (   ) plant growth.",
     "jp": "光は植物の成長を刺激する。",
     "jpBlank": "光は植物の成長を(   )。",
@@ -308,7 +308,7 @@
   {
     "wordNo": 1622,
     "word": "animate",
-    "meaning": "活気づける",
+    "meaning": "〜を活気づける",
     "sentence": "(   ) the discussion",
     "jp": "議論を活気づける",
     "jpBlank": "議論を(   )",
@@ -317,7 +317,7 @@
   {
     "wordNo": 1622,
     "word": "animated",
-    "meaning": "アニメ化された",
+    "meaning": "〜をアニメ化する",
     "sentence": "an (   ) Disney film",
     "jp": "ディズニーのアニメ化された映画",
     "jpBlank": "ディズニーの(   )映画",
@@ -326,7 +326,7 @@
   {
     "wordNo": 1623,
     "word": "spur",
-    "meaning": "促す",
+    "meaning": "〜を駆り立てる，促す",
     "sentence": "(   ) economic growth",
     "jp": "経済成長を促す",
     "jpBlank": "経済成長を(   )",
@@ -335,7 +335,7 @@
   {
     "wordNo": 1623,
     "word": "spur",
-    "meaning": "勢い",
+    "meaning": "拍車，刺激，動機",
     "sentence": "on the (   ) of the moment",
     "jp": "その場の勢いで",
     "jpBlank": "その場の(   )で",
@@ -344,7 +344,7 @@
   {
     "wordNo": 1624,
     "word": "urge",
-    "meaning": "強く勧める",
+    "meaning": "〜をせき立てる，〜に強く勧める",
     "sentence": "(   ) him to rest",
     "jp": "彼に休むよう強く勧める",
     "jpBlank": "彼に休むよう(   )",
@@ -353,7 +353,7 @@
   {
     "wordNo": 1624,
     "word": "urge",
-    "meaning": "衝動",
+    "meaning": "（何かがしたい）衝動",
     "sentence": "have an (   ) to eat some fish",
     "jp": "魚が食べたくて仕方がない衝動を持つ",
     "jpBlank": "魚が食べたくて仕方がない(   )を持つ",
@@ -362,7 +362,7 @@
   {
     "wordNo": 1625,
     "word": "compelled",
-    "meaning": "強いられている",
+    "meaning": "（A to do）（A）に（〜することを）強制する",
     "sentence": "feel (   ) to resign because of the scandal",
     "jp": "スキャンダルのため辞職せざるを得ないと感じる（辞職を強いられていると感じる）",
     "jpBlank": "スキャンダルのため辞職せざるを得ないと感じる（辞職を(   )と感じる）",
@@ -371,7 +371,7 @@
   {
     "wordNo": 1626,
     "word": "blurred",
-    "meaning": "ぼやけた",
+    "meaning": "〜をぼやかす",
     "sentence": "Tears (   ) my vision.",
     "jp": "涙で視界がぼやけた。",
     "jpBlank": "涙で視界が(   )。",
@@ -380,7 +380,7 @@
   {
     "wordNo": 1626,
     "word": "blurred",
-    "meaning": "ぼやけた",
+    "meaning": "ぼやける",
     "sentence": "My vision has (   ).",
     "jp": "視界がぼやけた。",
     "jpBlank": "視界が(   )。",
@@ -389,7 +389,7 @@
   {
     "wordNo": 1627,
     "word": "divert",
-    "meaning": "方向を変える",
+    "meaning": "（川など）の方向を変える",
     "sentence": "(   ) the course of a stream",
     "jp": "川の流れの方向を変える",
     "jpBlank": "川の流れの(   )",
@@ -398,7 +398,7 @@
   {
     "wordNo": 1627,
     "word": "divert",
-    "meaning": "そらす",
+    "meaning": "（注意など）をそらす",
     "sentence": "(   ) his attention",
     "jp": "彼の注意をそらす",
     "jpBlank": "彼の注意を(   )",
@@ -407,7 +407,7 @@
   {
     "wordNo": 1628,
     "word": "reverse",
-    "meaning": "覆す",
+    "meaning": "〜を逆転する，覆す",
     "sentence": "(   ) the decision",
     "jp": "その決定を覆す",
     "jpBlank": "その決定を(   )",
@@ -434,7 +434,7 @@
   {
     "wordNo": 1629,
     "word": "overshadowed",
-    "meaning": "影に隠れてしまった",
+    "meaning": "〜の影を薄くさせる",
     "sentence": "His performance was (   ) by his sister's.",
     "jp": "彼の成績は姉の影に隠れてしまった。",
     "jpBlank": "彼の成績は姉の(   )。",
@@ -443,7 +443,7 @@
   {
     "wordNo": 1630,
     "word": "worsen",
-    "meaning": "悪化させる",
+    "meaning": "〜を悪化させる",
     "sentence": "(   ) the problem",
     "jp": "その問題を悪化させる",
     "jpBlank": "その問題を(   )",
@@ -452,7 +452,7 @@
   {
     "wordNo": 1631,
     "word": "jeopardize",
-    "meaning": "危険にさらす",
+    "meaning": "（生命，経歴，制度など）を危険にさらす",
     "sentence": "(   ) the country's economic future",
     "jp": "その国の経済の将来を危険にさらす",
     "jpBlank": "その国の経済の将来を(   )",
@@ -461,7 +461,7 @@
   {
     "wordNo": 1632,
     "word": "supplement",
-    "meaning": "補う",
+    "meaning": "（栄養，収入など）を補う",
     "sentence": "(   ) my salary by working part-time",
     "jp": "アルバイトをして給料を補う",
     "jpBlank": "アルバイトをして給料を(   )",
@@ -470,7 +470,7 @@
   {
     "wordNo": 1632,
     "word": "supplement",
-    "meaning": "栄養補助食品",
+    "meaning": "補充，栄養補助食品",
     "sentence": "take a vitamin (   )",
     "jp": "ビタミンの栄養補助食品をとる",
     "jpBlank": "ビタミンの(   )をとる",
@@ -488,7 +488,7 @@
   {
     "wordNo": 1633,
     "word": "poses",
-    "meaning": "もたらす",
+    "meaning": "〜をもたらす",
     "sentence": "Pollution (   ) a threat to fish.",
     "jp": "汚染が魚に脅威をもたらす。",
     "jpBlank": "汚染が魚に脅威を(   )。",
@@ -497,7 +497,7 @@
   {
     "wordNo": 1634,
     "word": "induce",
-    "meaning": "誘発する",
+    "meaning": "〜を引き起こす",
     "sentence": "(   ) childbirth",
     "jp": "分娩を誘発する",
     "jpBlank": "分娩を(   )",
@@ -506,7 +506,7 @@
   {
     "wordNo": 1634,
     "word": "induce",
-    "meaning": "説得して",
+    "meaning": "（人 to do）（人）に〜するよう説得する",
     "sentence": "(   ) him to give up smoking",
     "jp": "彼を説得して喫煙を止めさせる",
     "jpBlank": "彼を(   )喫煙を止めさせる",
@@ -515,7 +515,7 @@
   {
     "wordNo": 1635,
     "word": "betray",
-    "meaning": "裏切る",
+    "meaning": "〜を裏切る",
     "sentence": "(   ) her close friend",
     "jp": "彼女の親友を裏切る",
     "jpBlank": "彼女の親友を(   )",
@@ -524,7 +524,7 @@
   {
     "wordNo": 1635,
     "word": "betrayed",
-    "meaning": "さらけ出した",
+    "meaning": "〜を漏らす，（うっかり）さらけ出す",
     "sentence": "Her voice (   ) her nervousness.",
     "jp": "彼女の声は緊張していることをさらけ出した。",
     "jpBlank": "彼女の声は緊張していることを(   )。",
@@ -533,7 +533,7 @@
   {
     "wordNo": 1636,
     "word": "bully",
-    "meaning": "いじめる",
+    "meaning": "〜をいじめる",
     "sentence": "Don't (   ) small children.",
     "jp": "幼い子どもたちをいじめるな。",
     "jpBlank": "幼い子どもたちを(   )な。",
@@ -551,7 +551,7 @@
   {
     "wordNo": 1637,
     "word": "disregard",
-    "meaning": "無視する",
+    "meaning": "〜を無視する",
     "sentence": "(   ) his advice",
     "jp": "彼の忠告を無視する",
     "jpBlank": "彼の忠告を(   )",
@@ -560,7 +560,7 @@
   {
     "wordNo": 1638,
     "word": "squeeze",
-    "meaning": "搾る",
+    "meaning": "（果汁など）を搾る",
     "sentence": "(   ) juice from an orange",
     "jp": "オレンジからジュースを搾る",
     "jpBlank": "オレンジからジュースを(   )",
@@ -569,7 +569,7 @@
   {
     "wordNo": 1638,
     "word": "squeeze",
-    "meaning": "押し込む",
+    "meaning": "（手，指で）〜を強く押す",
     "sentence": "(   ) people into a train",
     "jp": "列車内に人々を押し込む",
     "jpBlank": "列車内に人々を(   )",
@@ -578,7 +578,7 @@
   {
     "wordNo": 1639,
     "word": "rubbed",
-    "meaning": "こすりつけた",
+    "meaning": "〜をこする",
     "sentence": "The dog (   ) his head against my leg.",
     "jp": "イヌが私の脚に頭をこすりつけた。",
     "jpBlank": "イヌが私の脚に頭を(   )。",
@@ -587,7 +587,7 @@
   {
     "wordNo": 1639,
     "word": "rubbed",
-    "meaning": "こすりつけてきた",
+    "meaning": "（against 〜）（〜に）こすりつける",
     "sentence": "The cat (   ) against my leg.",
     "jp": "ネコが私の脚に体をこすりつけてきた。",
     "jpBlank": "ネコが私の脚に体を(   )。",
@@ -596,7 +596,7 @@
   {
     "wordNo": 1640,
     "word": "smash",
-    "meaning": "粉砕する",
+    "meaning": "〜を粉砕する",
     "sentence": "(   ) the showcases",
     "jp": "ショーケースを粉砕する",
     "jpBlank": "ショーケースを(   )",
@@ -605,7 +605,7 @@
   {
     "wordNo": 1641,
     "word": "insert",
-    "meaning": "入れる",
+    "meaning": "〜を差し込む",
     "sentence": "(   ) a ticket into an automatic ticket gate",
     "jp": "自動改札機に切符を入れる",
     "jpBlank": "自動改札機に切符を(   )",
@@ -614,7 +614,7 @@
   {
     "wordNo": 1641,
     "word": "insert",
-    "meaning": "書き込む",
+    "meaning": "（語句など）を書き込む",
     "sentence": "(   ) my comments in the space",
     "jp": "空欄にコメントを書き込む",
     "jpBlank": "空欄にコメントを(   )",
@@ -623,7 +623,7 @@
   {
     "wordNo": 1642,
     "word": "detach",
-    "meaning": "取り外す",
+    "meaning": "（A from B）（A）を（Bから）切り離す",
     "sentence": "(   ) the hood from a jacket",
     "jp": "上着からフードを取り外す",
     "jpBlank": "上着からフードを(   )",
@@ -632,7 +632,7 @@
   {
     "wordNo": 1643,
     "word": "withdraw",
-    "meaning": "回収する",
+    "meaning": "〜を引っ込める",
     "sentence": "(   ) a product from the market",
     "jp": "市場から製品を回収する",
     "jpBlank": "市場から製品を(   )",
@@ -641,7 +641,7 @@
   {
     "wordNo": 1643,
     "word": "withdraw",
-    "meaning": "引き出す",
+    "meaning": "（預金など）を引き出す",
     "sentence": "(   ) $300 from an ATM",
     "jp": "ATMから300ドルを引き出す",
     "jpBlank": "ATMから300ドルを(   )",
@@ -650,7 +650,7 @@
   {
     "wordNo": 1643,
     "word": "withdraw",
-    "meaning": "撤退する",
+    "meaning": "退く",
     "sentence": "(   ) from the war zone",
     "jp": "戦闘地帯から撤退する",
     "jpBlank": "戦闘地帯から(   )",
@@ -659,7 +659,7 @@
   {
     "wordNo": 1644,
     "word": "compile",
-    "meaning": "まとめる",
+    "meaning": "〜をまとめる，（辞書など）を編集する",
     "sentence": "(   ) data for a report",
     "jp": "報告書のためにデータをまとめる",
     "jpBlank": "報告書のためにデータを(   )",
@@ -668,7 +668,7 @@
   {
     "wordNo": 1645,
     "word": "browse",
-    "meaning": "ざっと目を通す",
+    "meaning": "拾い読みする",
     "sentence": "(   ) through the photographs",
     "jp": "写真にざっと目を通す",
     "jpBlank": "写真に(   )",
@@ -677,7 +677,7 @@
   {
     "wordNo": 1645,
     "word": "browse",
-    "meaning": "閲覧する",
+    "meaning": "〜を拾い読みする",
     "sentence": "(   ) the internet",
     "jp": "インターネットを閲覧する",
     "jpBlank": "インターネットを(   )",
@@ -686,7 +686,7 @@
   {
     "wordNo": 1646,
     "word": "manipulate",
-    "meaning": "操作する",
+    "meaning": "〜を操作する",
     "sentence": "(   ) public opinion",
     "jp": "世論を操作する",
     "jpBlank": "世論を(   )",
@@ -695,7 +695,7 @@
   {
     "wordNo": 1647,
     "word": "implement",
-    "meaning": "実行する",
+    "meaning": "（契約，計画など）を実行する",
     "sentence": "(   ) political reform",
     "jp": "政治改革を実行する",
     "jpBlank": "政治改革を(   )",
@@ -704,7 +704,7 @@
   {
     "wordNo": 1647,
     "word": "implements",
-    "meaning": "機具",
+    "meaning": "（単純な）道具",
     "sentence": "farming (   )",
     "jp": "農機具",
     "jpBlank": "農(   )",
@@ -713,7 +713,7 @@
   {
     "wordNo": 1648,
     "word": "execute",
-    "meaning": "実行する",
+    "meaning": "〜を遂行する，実行する",
     "sentence": "(   ) the plan from Monday",
     "jp": "月曜日からその計画を実行する",
     "jpBlank": "月曜日からその計画を(   )",
@@ -722,7 +722,7 @@
   {
     "wordNo": 1648,
     "word": "execute",
-    "meaning": "処刑する",
+    "meaning": "〜を処刑する",
     "sentence": "(   ) the murderer",
     "jp": "その殺人犯を処刑する",
     "jpBlank": "その殺人犯を(   )",
@@ -731,7 +731,7 @@
   {
     "wordNo": 1649,
     "word": "host",
-    "meaning": "主催する",
+    "meaning": "（大会など）を主催する",
     "sentence": "(   ) the Olympic Games",
     "jp": "オリンピックを主催する",
     "jpBlank": "オリンピックを(   )",
@@ -740,7 +740,7 @@
   {
     "wordNo": 1649,
     "word": "host",
-    "meaning": "多くの",
+    "meaning": "（a 〜 of）多くの",
     "sentence": "a (   ) of difficulties",
     "jp": "多くの困難",
     "jpBlank": "(   )困難",
@@ -749,7 +749,7 @@
   {
     "wordNo": 1649,
     "word": "host",
-    "meaning": "主人",
+    "meaning": "（客を接待する）主人，主催者，開催地，（生物）宿主",
     "sentence": "Our (   ) greeted us at the door.",
     "jp": "主人が玄関で私たちに挨拶した。",
     "jpBlank": "(   )が玄関で私たちに挨拶した。",
@@ -758,7 +758,7 @@
   {
     "wordNo": 1650,
     "word": "mount",
-    "meaning": "取り付ける",
+    "meaning": "〜を据え付ける",
     "sentence": "(   ) a new television on the wall",
     "jp": "新しいテレビを壁に取り付ける",
     "jpBlank": "新しいテレビを壁に(   )",
@@ -767,7 +767,7 @@
   {
     "wordNo": 1650,
     "word": "mount",
-    "meaning": "乗る",
+    "meaning": "（馬，自転車）に乗る",
     "sentence": "(   ) a horse",
     "jp": "馬に乗る",
     "jpBlank": "馬に(   )",
@@ -776,7 +776,7 @@
   {
     "wordNo": 1650,
     "word": "mounting",
-    "meaning": "高まっている",
+    "meaning": "増加する",
     "sentence": "Tension is (   ) in the Middle East.",
     "jp": "中東で緊張が高まっている。",
     "jpBlank": "中東で緊張が(   )。",
@@ -785,7 +785,7 @@
   {
     "wordNo": 1651,
     "word": "discharge",
-    "meaning": "吐き出す",
+    "meaning": "〜を排出する",
     "sentence": "(   ) black smoke",
     "jp": "黒い煙を吐き出す",
     "jpBlank": "黒い煙を(   )",
@@ -794,7 +794,7 @@
   {
     "wordNo": 1651,
     "word": "discharged",
-    "meaning": "解放される",
+    "meaning": "（職務，任地などから）〜を解放する",
     "sentence": "be (   ) from the navy",
     "jp": "海軍から解放される",
     "jpBlank": "海軍から(   )",
@@ -803,7 +803,7 @@
   {
     "wordNo": 1652,
     "word": "drain",
-    "meaning": "水を抜く",
+    "meaning": "〜の水を抜く",
     "sentence": "(   ) the bathtub",
     "jp": "風呂の水を抜く",
     "jpBlank": "風呂の(   )",
@@ -812,7 +812,7 @@
   {
     "wordNo": 1652,
     "word": "drain",
-    "meaning": "水分を切る",
+    "meaning": "〜の水分を切る",
     "sentence": "(   ) the cooked spaghetti",
     "jp": "ゆでたスパゲッティの水分を切る",
     "jpBlank": "ゆでたスパゲッティの(   )",
@@ -821,7 +821,7 @@
   {
     "wordNo": 1652,
     "word": "drain",
-    "meaning": "水はけ",
+    "meaning": "（液体が）流出する，乾く",
     "sentence": "This playground does not (   ) well.",
     "jp": "この運動場は水はけがよくない。",
     "jpBlank": "この運動場は(   )がよくない。",
@@ -830,7 +830,7 @@
   {
     "wordNo": 1653,
     "word": "soaked",
-    "meaning": "びしょ濡れになる",
+    "meaning": "〜を浸す",
     "sentence": "get (   ) in the rain",
     "jp": "雨でびしょ濡れになる",
     "jpBlank": "雨で(   )",
@@ -839,7 +839,7 @@
   {
     "wordNo": 1653,
     "word": "soak",
-    "meaning": "吸収する",
+    "meaning": "（up）（日光，考えなど）を吸収する",
     "sentence": "(   ) up new ideas",
     "jp": "新しい考えを吸収する",
     "jpBlank": "新しい考えを(   )",
@@ -848,7 +848,7 @@
   {
     "wordNo": 1654,
     "word": "dip",
-    "meaning": "つける",
+    "meaning": "〜を（ちょっと）つける，浸す",
     "sentence": "(   ) sashimi in soy sauce",
     "jp": "刺身をしょう油につける",
     "jpBlank": "刺身をしょう油に(   )",
@@ -857,7 +857,7 @@
   {
     "wordNo": 1654,
     "word": "dip",
-    "meaning": "少し下げて",
+    "meaning": "〜を少し下げる",
     "sentence": "(   ) my head and speak into the microphone",
     "jp": "頭を少し下げてマイクに向かって話す",
     "jpBlank": "頭を(   )マイクに向かって話す",
@@ -866,7 +866,7 @@
   {
     "wordNo": 1655,
     "word": "suspended",
-    "meaning": "吊るされている",
+    "meaning": "〜を吊るす",
     "sentence": "a lamp (   ) from the ceiling",
     "jp": "天井から吊るされているランプ",
     "jpBlank": "天井から(   )ランプ",
@@ -875,7 +875,7 @@
   {
     "wordNo": 1655,
     "word": "suspend",
-    "meaning": "中断する",
+    "meaning": "〜を中断する",
     "sentence": "(   ) the ferry service",
     "jp": "フェリーの運航を中断する",
     "jpBlank": "フェリーの運航を(   )",
@@ -884,7 +884,7 @@
   {
     "wordNo": 1655,
     "word": "suspended",
-    "meaning": "停学になる",
+    "meaning": "〜を停職［停学］にする",
     "sentence": "be (   ) from school",
     "jp": "停学になる",
     "jpBlank": "(   )",
@@ -893,7 +893,7 @@
   {
     "wordNo": 1656,
     "word": "extract",
-    "meaning": "抽出する",
+    "meaning": "〜を取り出す，抽出する",
     "sentence": "(   ) oil from olives",
     "jp": "オリーブの実から油を抽出する",
     "jpBlank": "オリーブの実から油を(   )",
@@ -902,7 +902,7 @@
   {
     "wordNo": 1656,
     "word": "extracts",
-    "meaning": "抜粋",
+    "meaning": "抽出したもの，抜粋",
     "sentence": "(   ) from the novel",
     "jp": "その小説の抜粋",
     "jpBlank": "その小説の(   )",
@@ -911,7 +911,7 @@
   {
     "wordNo": 1657,
     "word": "slap",
-    "meaning": "平手打ちする",
+    "meaning": "〜を平手打ちする",
     "sentence": "(   ) him in the face",
     "jp": "彼の顔を平手打ちする",
     "jpBlank": "彼の顔を(   )",
@@ -920,7 +920,7 @@
   {
     "wordNo": 1658,
     "word": "embrace",
-    "meaning": "抱擁する",
+    "meaning": "〜を抱擁する",
     "sentence": "(   ) his daughter",
     "jp": "彼の娘を抱擁する",
     "jpBlank": "彼の娘を(   )",
@@ -929,7 +929,7 @@
   {
     "wordNo": 1658,
     "word": "embrace",
-    "meaning": "受け入れる",
+    "meaning": "（思想など）を受け入れる",
     "sentence": "(   ) many different values",
     "jp": "多くのさまざまな価値観を受け入れる",
     "jpBlank": "多くのさまざまな価値観を(   )",
@@ -938,7 +938,7 @@
   {
     "wordNo": 1659,
     "word": "embark",
-    "meaning": "着手する",
+    "meaning": "（on 〜）（〜に）着手する，乗り込む",
     "sentence": "(   ) on a huge project",
     "jp": "巨大なプロジェクトに着手する",
     "jpBlank": "巨大なプロジェクトに(   )",
@@ -947,7 +947,7 @@
   {
     "wordNo": 1660,
     "word": "intervene",
-    "meaning": "介入する",
+    "meaning": "（in 〜）（〜に）介入する",
     "sentence": "(   ) in disputes between husbands and wives",
     "jp": "夫婦間の争いに介入する",
     "jpBlank": "夫婦間の争いに(   )",
@@ -956,7 +956,7 @@
   {
     "wordNo": 1661,
     "word": "penetrate",
-    "meaning": "入り込む",
+    "meaning": "〜に入り込む",
     "sentence": "(   ) new markets",
     "jp": "新たな市場に入り込む",
     "jpBlank": "新たな市場に(   )",
@@ -965,7 +965,7 @@
   {
     "wordNo": 1661,
     "word": "penetrated",
-    "meaning": "貫通した",
+    "meaning": "〜を貫通する",
     "sentence": "The bullet (   ) his leg.",
     "jp": "弾丸が彼の足を貫通した。",
     "jpBlank": "弾丸が彼の足を(   )。",
@@ -974,7 +974,7 @@
   {
     "wordNo": 1661,
     "word": "penetrate",
-    "meaning": "入り込む",
+    "meaning": "貫通する，入る",
     "sentence": "(   ) deep into the ground",
     "jp": "地中深くに入り込む",
     "jpBlank": "地中深くに(   )",
@@ -983,7 +983,7 @@
   {
     "wordNo": 1662,
     "word": "intrude",
-    "meaning": "立ち入る",
+    "meaning": "（on 〜）（〜に）立ち入る",
     "sentence": "Don't (   ) on her privacy.",
     "jp": "彼女のプライバシーに立ち入るな。",
     "jpBlank": "彼女のプライバシーに(   )な。",
@@ -992,7 +992,7 @@
   {
     "wordNo": 1663,
     "word": "utilized",
-    "meaning": "利用できる",
+    "meaning": "〜を利用する",
     "sentence": "Solar energy can be (   ) for various purposes.",
     "jp": "太陽エネルギーはさまざまな目的で利用できる。",
     "jpBlank": "太陽エネルギーはさまざまな目的で(   )。",
@@ -1001,7 +1001,7 @@
   {
     "wordNo": 1664,
     "word": "embedded",
-    "meaning": "埋め込まれる",
+    "meaning": "（in ...）（…に）〜を埋め込む",
     "sentence": "become deeply (   ) in the organization",
     "jp": "その組織の中に深く埋め込まれる",
     "jpBlank": "その組織の中に深く(   )",
@@ -1010,7 +1010,7 @@
   {
     "wordNo": 1665,
     "word": "allocate",
-    "meaning": "割り当てる",
+    "meaning": "〜を割り当てる",
     "sentence": "(   ) him a suite",
     "jp": "彼にスイートルームを割り当てる",
     "jpBlank": "彼にスイートルームを(   )",
@@ -1019,7 +1019,7 @@
   {
     "wordNo": 1666,
     "word": "coordinate",
-    "meaning": "うまく調整する",
+    "meaning": "（活動など）をうまく調整する",
     "sentence": "(   ) volunteers",
     "jp": "ボランティアをうまく調整する",
     "jpBlank": "ボランティアを(   )",
@@ -1028,7 +1028,7 @@
   {
     "wordNo": 1667,
     "word": "blinking",
-    "meaning": "まばたき",
+    "meaning": "まばたきする",
     "sentence": "gaze at a screen without (   )",
     "jp": "まばたき一つせず画面に見入る",
     "jpBlank": "(   )一つせず画面に見入る",
@@ -1037,7 +1037,7 @@
   {
     "wordNo": 1668,
     "word": "spinning",
-    "meaning": "くらくらする",
+    "meaning": "ぐるぐる回る",
     "sentence": "My head is (   ) with a fever.",
     "jp": "熱で頭がくらくらする。",
     "jpBlank": "熱で頭が(   )。",
@@ -1046,7 +1046,7 @@
   {
     "wordNo": 1668,
     "word": "spin",
-    "meaning": "回す",
+    "meaning": "〜を回す",
     "sentence": "(   ) a top",
     "jp": "こまを回す",
     "jpBlank": "こまを(   )",
@@ -1055,7 +1055,7 @@
   {
     "wordNo": 1668,
     "word": "spin",
-    "meaning": "紡いで",
+    "meaning": "〜を紡ぐ",
     "sentence": "(   ) cotton into threads",
     "jp": "綿を紡いで糸にする",
     "jpBlank": "綿を(   )糸にする",
@@ -1064,7 +1064,7 @@
   {
     "wordNo": 1669,
     "word": "rotates",
-    "meaning": "自転する",
+    "meaning": "回転する",
     "sentence": "The earth (   ) on its axis.",
     "jp": "地球は地軸を中心に自転する。",
     "jpBlank": "地球は地軸を中心に(   )。",
@@ -1073,7 +1073,7 @@
   {
     "wordNo": 1669,
     "word": "rotate",
-    "meaning": "輪作する",
+    "meaning": "〜を回転させる",
     "sentence": "(   ) crops",
     "jp": "作物を輪作する",
     "jpBlank": "作物を(   )",
@@ -1082,7 +1082,7 @@
   {
     "wordNo": 1670,
     "word": "scramble",
-    "meaning": "急いで",
+    "meaning": "急いで動く",
     "sentence": "(   ) into a car",
     "jp": "急いで車に乗り込む",
     "jpBlank": "(   )車に乗り込む",
@@ -1091,7 +1091,7 @@
   {
     "wordNo": 1671,
     "word": "vanished",
-    "meaning": "消えた",
+    "meaning": "消える",
     "sentence": "The magician (   ) without trace.",
     "jp": "そのマジシャンは跡形もなく消えた。",
     "jpBlank": "そのマジシャンは跡形もなく(   )。",
@@ -1100,7 +1100,7 @@
   {
     "wordNo": 1672,
     "word": "snapped",
-    "meaning": "折れた",
+    "meaning": "ポキンと折れる",
     "sentence": "The branch (   ) in two.",
     "jp": "その枝が2つに折れた。",
     "jpBlank": "その枝が2つに(   )。",
@@ -1109,7 +1109,7 @@
   {
     "wordNo": 1672,
     "word": "snap",
-    "meaning": "パチンと鳴らす",
+    "meaning": "〜をポキンと折る，パチンと鳴らす",
     "sentence": "(   ) my fingers",
     "jp": "指をパチンと鳴らす",
     "jpBlank": "指を(   )",
@@ -1118,7 +1118,7 @@
   {
     "wordNo": 1673,
     "word": "rattling",
-    "meaning": "ガタガタ音がする",
+    "meaning": "ガタガタ鳴る",
     "sentence": "a (   ) old bus",
     "jp": "ガタガタ音がする古いバス",
     "jpBlank": "(   )古いバス",
@@ -1127,7 +1127,7 @@
   {
     "wordNo": 1673,
     "word": "rattle",
-    "meaning": "鳴らす",
+    "meaning": "〜を鳴らす",
     "sentence": "(   ) some change",
     "jp": "小銭を鳴らす",
     "jpBlank": "小銭を(   )",
@@ -1145,7 +1145,7 @@
   {
     "wordNo": 1674,
     "word": "ceased",
-    "meaning": "しなくなった",
+    "meaning": "（to do［doing］）〜しなくなる",
     "sentence": "East Germany (   ) to exist in 1990.",
     "jp": "東ドイツは1990年に存在しなくなった。",
     "jpBlank": "東ドイツは1990年に存在(   )。",
@@ -1154,7 +1154,7 @@
   {
     "wordNo": 1675,
     "word": "Haste",
-    "meaning": "急ぐと損をする",
+    "meaning": "急ぐこと",
     "sentence": "(   ) makes waste.",
     "jp": "急ぐと損をする。",
     "jpBlank": "(   )。",
@@ -1163,7 +1163,7 @@
   {
     "wordNo": 1676,
     "word": "concealed",
-    "meaning": "隠した",
+    "meaning": "〜を隠す",
     "sentence": "The students (   ) the facts from the teacher.",
     "jp": "生徒たちは先生にその事実を隠した。",
     "jpBlank": "生徒たちは先生にその事実を(   )。",
@@ -1172,7 +1172,7 @@
   {
     "wordNo": 1677,
     "word": "disguise",
-    "meaning": "隠す",
+    "meaning": "〜を（偽装して）隠す",
     "sentence": "(   ) my sorrow with a smile",
     "jp": "笑顔で悲しみを隠す",
     "jpBlank": "笑顔で悲しみを(   )",
@@ -1181,7 +1181,7 @@
   {
     "wordNo": 1677,
     "word": "disguise",
-    "meaning": "変装する",
+    "meaning": "（oneself as 〜）〜に変装する",
     "sentence": "(   ) myself as a pirate",
     "jp": "海賊に変装する",
     "jpBlank": "海賊に(   )",
@@ -1190,7 +1190,7 @@
   {
     "wordNo": 1677,
     "word": "disguise",
-    "meaning": "変装している",
+    "meaning": "変装",
     "sentence": "a princess in (   )",
     "jp": "変装している王女",
     "jpBlank": "(   )王女",
@@ -1199,7 +1199,7 @@
   {
     "wordNo": 1678,
     "word": "deceived",
-    "meaning": "だまされて",
+    "meaning": "〜をだます",
     "sentence": "I was (   ) into believing that Kathy was a woman.",
     "jp": "私はだまされてキャシーは女性だと信じていた。",
     "jpBlank": "私は(   )キャシーは女性だと信じていた。",
@@ -1208,7 +1208,7 @@
   {
     "wordNo": 1679,
     "word": "neglect",
-    "meaning": "怠る",
+    "meaning": "〜を怠る，放置する",
     "sentence": "(   ) my duty",
     "jp": "業務を怠る",
     "jpBlank": "業務を(   )",
@@ -1217,7 +1217,7 @@
   {
     "wordNo": 1679,
     "word": "neglect",
-    "meaning": "世話をしない",
+    "meaning": "（子ども）の世話をしない",
     "sentence": "(   ) a child",
     "jp": "子どもの世話をしない",
     "jpBlank": "子どもの(   )",
@@ -1235,7 +1235,7 @@
   {
     "wordNo": 1680,
     "word": "evacuated",
-    "meaning": "避難した",
+    "meaning": "（しばしば受動態で）〜を避難させる",
     "sentence": "We were (   ) to the roof.",
     "jp": "私たちは屋上に避難した。",
     "jpBlank": "私たちは屋上に(   )。",
@@ -1244,7 +1244,7 @@
   {
     "wordNo": 1681,
     "word": "coincided",
-    "meaning": "重なった",
+    "meaning": "（with 〜）（〜と）同時に起きる",
     "sentence": "That day (   ) with my birthday.",
     "jp": "その日は私の誕生日と重なった。",
     "jpBlank": "その日は私の誕生日と(   )。",
@@ -1253,7 +1253,7 @@
   {
     "wordNo": 1681,
     "word": "coincided",
-    "meaning": "一致していた",
+    "meaning": "（with 〜）（〜と）一致する",
     "sentence": "Her views (   ) with ours.",
     "jp": "彼女と我々の見解は一致していた。",
     "jpBlank": "彼女と我々の見解は(   )。",
@@ -1262,7 +1262,7 @@
   {
     "wordNo": 1682,
     "word": "prevails",
-    "meaning": "普及している",
+    "meaning": "（考え，習慣などが）普及している",
     "sentence": "Buddhism (   ) throughout the country.",
     "jp": "その国では仏教が隅々にまで普及している。",
     "jpBlank": "その国では仏教が隅々にまで(   )。",
@@ -1271,7 +1271,7 @@
   {
     "wordNo": 1682,
     "word": "prevailed",
-    "meaning": "勝った",
+    "meaning": "（最後に人，考えが）優勢となる",
     "sentence": "I considered lying, but common sense (   ).",
     "jp": "うそをつこうと思ったが、良識が勝った。",
     "jpBlank": "うそをつこうと思ったが、良識が(   )。",
@@ -1280,7 +1280,7 @@
   {
     "wordNo": 1683,
     "word": "sustain",
-    "meaning": "支える",
+    "meaning": "（生命など）を維持する，支える",
     "sentence": "(   ) life on Earth",
     "jp": "地球上の生命を支える",
     "jpBlank": "地球上の生命を(   )",
@@ -1289,7 +1289,7 @@
   {
     "wordNo": 1684,
     "word": "lingered",
-    "meaning": "残っていた",
+    "meaning": "（いつまでも）残る",
     "sentence": "A strong smell (   ) in the elevator.",
     "jp": "エレベーターの中に強烈な臭いが残っていた。",
     "jpBlank": "エレベーターの中に強烈な臭いが(   )。",
@@ -1298,7 +1298,7 @@
   {
     "wordNo": 1684,
     "word": "lingered",
-    "meaning": "残っていた",
+    "meaning": "（on）長居する",
     "sentence": "A lot of fans (   ) in the hall.",
     "jp": "多くのファンがホールに残っていた。",
     "jpBlank": "多くのファンがホールに(   )。",
@@ -1307,7 +1307,7 @@
   {
     "wordNo": 1685,
     "word": "revive",
-    "meaning": "持ち直し",
+    "meaning": "生き返る，よみがえる",
     "sentence": "The economy is beginning to (   ) after the slump.",
     "jp": "経済は不況以降持ち直し始めている。",
     "jpBlank": "経済は不況以降(   )始めている。",
@@ -1316,7 +1316,7 @@
   {
     "wordNo": 1685,
     "word": "revive",
-    "meaning": "よみがえらせる",
+    "meaning": "〜を生き返らせる",
     "sentence": "(   ) the film industry",
     "jp": "映画産業をよみがえらせる",
     "jpBlank": "映画産業を(   )",
@@ -1325,7 +1325,7 @@
   {
     "wordNo": 1686,
     "word": "resume",
-    "meaning": "再開する",
+    "meaning": "〜を再開する",
     "sentence": "(   ) work",
     "jp": "仕事を再開する",
     "jpBlank": "仕事を(   )",
@@ -1334,7 +1334,7 @@
   {
     "wordNo": 1686,
     "word": "resumed",
-    "meaning": "再開した",
+    "meaning": "再開する",
     "sentence": "The meeting has (   ).",
     "jp": "会議が再開した。",
     "jpBlank": "会議が(   )。",
@@ -1343,7 +1343,7 @@
   {
     "wordNo": 1686,
     "word": "resume",
-    "meaning": "履歴書",
+    "meaning": "（米）履歴書",
     "sentence": "Could you show me how to write a (   )?",
     "jp": "履歴書の書き方を教えていただけませんか。",
     "jpBlank": "(   )の書き方を教えていただけませんか。",
@@ -1352,7 +1352,7 @@
   {
     "wordNo": 1686,
     "word": "resume",
-    "meaning": "概要",
+    "meaning": "概要，レジュメ",
     "sentence": "a (   ) of the day's events",
     "jp": "その日の出来事の概要",
     "jpBlank": "その日の出来事の(   )",
@@ -1361,7 +1361,7 @@
   {
     "wordNo": 1687,
     "word": "outbreak",
-    "meaning": "発生",
+    "meaning": "発生，勃発",
     "sentence": "an (   ) of smallpox",
     "jp": "天然痘の発生",
     "jpBlank": "天然痘の(   )",
@@ -1370,7 +1370,7 @@
   {
     "wordNo": 1688,
     "word": "inspect",
-    "meaning": "検査する",
+    "meaning": "〜を検査する",
     "sentence": "(   ) the elevators regularly",
     "jp": "定期的にエレベーターを検査する",
     "jpBlank": "定期的にエレベーターを(   )",
@@ -1379,7 +1379,7 @@
   {
     "wordNo": 1689,
     "word": "expedition",
-    "meaning": "遠征",
+    "meaning": "（研究・探求・戦争目的の）探検，遠征",
     "sentence": "an (   ) to the North Pole",
     "jp": "北極点への遠征",
     "jpBlank": "北極点への(   )",
@@ -1388,7 +1388,7 @@
   {
     "wordNo": 1689,
     "word": "expedition",
-    "meaning": "隊",
+    "meaning": "探検隊",
     "sentence": "the Antarctic (   )",
     "jp": "南極観測隊",
     "jpBlank": "南極観測(   )",
@@ -1397,7 +1397,7 @@
   {
     "wordNo": 1690,
     "word": "enroll",
-    "meaning": "入る",
+    "meaning": "（in 〜）（〜に）入学する",
     "sentence": "(   ) in yoga classes",
     "jp": "ヨガのクラスに入る",
     "jpBlank": "ヨガのクラスに(   )",
@@ -1406,7 +1406,7 @@
   {
     "wordNo": 1690,
     "word": "enrolled",
-    "meaning": "在籍している",
+    "meaning": "（be -ed）在籍している",
     "sentence": "2,000 students are (   ) at this college.",
     "jp": "この大学には2000人の学生が在籍している。",
     "jpBlank": "この大学には2000人の学生が(   )。",
@@ -1415,7 +1415,7 @@
   {
     "wordNo": 1691,
     "word": "discipline",
-    "meaning": "しつける",
+    "meaning": "（体罰などで）〜をしつける",
     "sentence": "(   ) children",
     "jp": "子どもをしつける",
     "jpBlank": "子どもを(   )",
@@ -1424,7 +1424,7 @@
   {
     "wordNo": 1691,
     "word": "discipline",
-    "meaning": "規律",
+    "meaning": "躾，規律",
     "sentence": "keep (   )",
     "jp": "規律を守る",
     "jpBlank": "(   )を守る",
@@ -1433,7 +1433,7 @@
   {
     "wordNo": 1691,
     "word": "discipline",
-    "meaning": "規律",
+    "meaning": "躾，規律",
     "sentence": "break (   )",
     "jp": "規律を破る",
     "jpBlank": "(   )を破る",
@@ -1442,7 +1442,7 @@
   {
     "wordNo": 1691,
     "word": "discipline",
-    "meaning": "分野",
+    "meaning": "（学問）分野",
     "sentence": "an academic (   )",
     "jp": "学問分野",
     "jpBlank": "学問(   )",
@@ -1451,7 +1451,7 @@
   {
     "wordNo": 1692,
     "word": "tuition",
-    "meaning": "授業料",
+    "meaning": "（米）授業料",
     "sentence": "pay my (   ) by bank transfer",
     "jp": "授業料を銀行振込で払う",
     "jpBlank": "(   )を銀行振込で払う",
@@ -1460,7 +1460,7 @@
   {
     "wordNo": 1692,
     "word": "tuition",
-    "meaning": "授業",
+    "meaning": "（少人数での）授業",
     "sentence": "give (   ) in Russian",
     "jp": "ロシア語の授業をする",
     "jpBlank": "ロシア語の(   )をする",
@@ -1469,7 +1469,7 @@
   {
     "wordNo": 1693,
     "word": "ethics",
-    "meaning": "倫理",
+    "meaning": "（-s）（社会や職業上の）倫理（観）",
     "sentence": "medical (   )",
     "jp": "医療倫理",
     "jpBlank": "医療(   )",
@@ -1478,7 +1478,7 @@
   {
     "wordNo": 1693,
     "word": "ethic",
-    "meaning": "倫理観",
+    "meaning": "（伝統的に守られた）倫理",
     "sentence": "the old (   ) of hard work",
     "jp": "勤勉という古い倫理観",
     "jpBlank": "勤勉という古い(   )",
@@ -1523,7 +1523,7 @@
   {
     "wordNo": 1697,
     "word": "thesis",
-    "meaning": "論文",
+    "meaning": "論文（複数形 theses）",
     "sentence": "work on my graduation (   )",
     "jp": "卒業論文に取り組む",
     "jpBlank": "卒業(   )に取り組む",
@@ -1532,7 +1532,7 @@
   {
     "wordNo": 1697,
     "word": "thesis",
-    "meaning": "テーマ",
+    "meaning": "（正式な議論などの）テーマ",
     "sentence": "today's main (   )",
     "jp": "今日の主なテーマ",
     "jpBlank": "今日の主な(   )",
@@ -1550,7 +1550,7 @@
   {
     "wordNo": 1699,
     "word": "grasp",
-    "meaning": "理解する",
+    "meaning": "〜を理解する",
     "sentence": "(   ) the meaning of life",
     "jp": "人生の意味を理解する",
     "jpBlank": "人生の意味を(   )",
@@ -1559,7 +1559,7 @@
   {
     "wordNo": 1699,
     "word": "grasp",
-    "meaning": "つかむ",
+    "meaning": "〜をつかむ",
     "sentence": "(   ) his arm firmly",
     "jp": "しっかりと彼の腕をつかむ",
     "jpBlank": "しっかりと彼の腕を(   )",
@@ -1568,7 +1568,7 @@
   {
     "wordNo": 1699,
     "word": "grasp",
-    "meaning": "理解",
+    "meaning": "理解，つかむこと",
     "sentence": "beyond my (   )",
     "jp": "私の理解を超える",
     "jpBlank": "私の(   )を超える",
@@ -1577,7 +1577,7 @@
   {
     "wordNo": 1700,
     "word": "anticipate",
-    "meaning": "予想する",
+    "meaning": "〜を予想する",
     "sentence": "(   ) customers' needs",
     "jp": "顧客の要求を予想する",
     "jpBlank": "顧客の要求を(   )",
@@ -1586,7 +1586,7 @@
   {
     "wordNo": 1700,
     "word": "anticipate",
-    "meaning": "楽しみにして待つ",
+    "meaning": "〜を期待する",
     "sentence": "eagerly (   ) his arrival",
     "jp": "彼の到着を楽しみにして待つ",
     "jpBlank": "彼の到着を(   )",

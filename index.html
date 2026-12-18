@@ -32,6 +32,16 @@
     <input type="checkbox" id="randomToggle">
   </label>
 
+  <label class="toggle">
+    <span>語源表示（日→英）</span>
+    <input type="checkbox" id="etymologyToggle">
+  </label>
+
+  <label class="toggle">
+    <span>カタカナ読み表示</span>
+    <input type="checkbox" id="pronunciationToggle">
+  </label>
+
   <div class="direction-mode">
     <p class="direction-mode-label">出題方向</p>
     <div class="direction-mode-options">
@@ -104,6 +114,7 @@
   <div class="card">
     <div class="question-area">
       <p id="sentence"></p>
+      <p id="pronunciation" class="hidden"></p>
       <p id="jp"></p>
     </div>
 
@@ -121,6 +132,7 @@
         <div id="result"></div>
         <div id="matchRate" class="hidden match-rate"></div>
         <div id="meaning" class="hidden"></div>
+        <div id="etymology" class="hidden"></div>
       </div>
 
     <div class="controls">
@@ -160,6 +172,8 @@
   </div>
 </div>
     </div>
+  <script src="etymology.js"></script>
+  <script src="pronunciations.js"></script>
   <script src="script.js"></script>
   
 <!-- bodyの最後 -->

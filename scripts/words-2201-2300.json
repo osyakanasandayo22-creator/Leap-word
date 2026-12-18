@@ -2,7 +2,7 @@
   {
     "wordNo": 2201,
     "word": "artifacts",
-    "meaning": "人工遺物",
+    "meaning": "（考古学的価値のある）人工遺物，出土品",
     "sentence": "The museum displays ancient (   ).",
     "jp": "その博物館は古代の人工遺物を展示している。",
     "jpBlank": "その博物館は古代の(   )を展示している。",
@@ -11,7 +11,7 @@
   {
     "wordNo": 2202,
     "word": "token",
-    "meaning": "しるし",
+    "meaning": "（as a - of）（〜の）しるし（として）",
     "sentence": "Please accept this as a (   ) of gratitude.",
     "jp": "これを感謝のしるしとして受け取ってください。",
     "jpBlank": "これを感謝の(   )として受け取ってください。",
@@ -20,7 +20,7 @@
   {
     "wordNo": 2202,
     "word": "token",
-    "meaning": "代用硬貨",
+    "meaning": "（バスなどで使われる）代用硬貨，トークン",
     "sentence": "You need a (   ) for the bus.",
     "jp": "バスには代用硬貨が必要だ。",
     "jpBlank": "バスには(   )が必要だ。",
@@ -29,7 +29,7 @@
   {
     "wordNo": 2203,
     "word": "cue",
-    "meaning": "合図",
+    "meaning": "合図，キュー",
     "sentence": "We waited for a (   ) from the director.",
     "jp": "私たちは監督からの合図を待った。",
     "jpBlank": "私たちは監督からの(   )を待った。",
@@ -47,7 +47,7 @@
   {
     "wordNo": 2205,
     "word": "melancholy",
-    "meaning": "憂うつ",
+    "meaning": "憂うつ，ふさぎ込み",
     "sentence": "A feeling of (   ) came over her.",
     "jp": "憂うつな気分が彼女を襲った。",
     "jpBlank": "(   )な気分が彼女を襲った。",
@@ -65,7 +65,7 @@
   {
     "wordNo": 2207,
     "word": "empathy",
-    "meaning": "共感",
+    "meaning": "共感（能力），感情移入",
     "sentence": "She showed (   ) for the victims.",
     "jp": "彼女は犠牲者に共感を示した。",
     "jpBlank": "彼女は犠牲者に(   )を示した。",
@@ -74,7 +74,7 @@
   {
     "wordNo": 2208,
     "word": "precaution",
-    "meaning": "用心",
+    "meaning": "用心，予防策",
     "sentence": "We took every (   ).",
     "jp": "私たちはあらゆる用心をした。",
     "jpBlank": "私たちはあらゆる(   )をした。",
@@ -83,7 +83,7 @@
   {
     "wordNo": 2209,
     "word": "distress",
-    "meaning": "苦しみ",
+    "meaning": "苦しみ，苦難",
     "sentence": "She was in great (   ).",
     "jp": "彼女は大きな苦しみの中にいた。",
     "jpBlank": "彼女は大きな(   )の中にいた。",
@@ -92,7 +92,7 @@
   {
     "wordNo": 2209,
     "word": "distressed",
-    "meaning": "苦しめた",
+    "meaning": "〜を苦しめる",
     "sentence": "The news (   ) him.",
     "jp": "その知らせは彼を苦しめた。",
     "jpBlank": "その知らせは彼を(   )。",
@@ -128,7 +128,7 @@
   {
     "wordNo": 2212,
     "word": "menace",
-    "meaning": "脅威",
+    "meaning": "（to 〜）（〜にとっての）厄介なもの［人］，脅威",
     "sentence": "The violent man was a (   ) to society.",
     "jp": "その暴力的な男は社会への脅威だった。",
     "jpBlank": "その暴力的な男は社会への(   )だった。",
@@ -146,7 +146,7 @@
   {
     "wordNo": 2214,
     "word": "verge",
-    "meaning": "寸前",
+    "meaning": "瀬戸際，寸前",
     "sentence": "They were on the (   ) of tears.",
     "jp": "彼らは泣き出す寸前だった。",
     "jpBlank": "彼らは泣き出す(   )だった。",
@@ -155,7 +155,7 @@
   {
     "wordNo": 2214,
     "word": "verge",
-    "meaning": "縁",
+    "meaning": "道路べり，（場所の）縁",
     "sentence": "She stood at the (   ) of the road.",
     "jp": "彼女は道路の縁に立った。",
     "jpBlank": "彼女は道路の(   )に立った。",
@@ -164,7 +164,7 @@
   {
     "wordNo": 2215,
     "word": "plausible",
-    "meaning": "もっともらしい",
+    "meaning": "（説明，言い訳などが）もっともらしい",
     "sentence": "He gave a (   ) explanation.",
     "jp": "彼はもっともらしい説明をした。",
     "jpBlank": "彼は(   )説明をした。",
@@ -173,7 +173,7 @@
   {
     "wordNo": 2216,
     "word": "holistic",
-    "meaning": "全体論的な",
+    "meaning": "全体（論）的な",
     "sentence": "We need a (   ) approach.",
     "jp": "私たちには全体論的な取り組みが必要だ。",
     "jpBlank": "私たちには(   )取り組みが必要だ。",
@@ -182,7 +182,7 @@
   {
     "wordNo": 2217,
     "word": "contagious",
-    "meaning": "感染性の",
+    "meaning": "感染（性）の",
     "sentence": "The disease is highly (   ).",
     "jp": "その病気は非常に感染性の強いものだ。",
     "jpBlank": "その病気は非常に(   )強いものだ。",
@@ -200,7 +200,7 @@
   {
     "wordNo": 2218,
     "word": "vocal",
-    "meaning": "遠慮なく意見を述べた",
+    "meaning": "（about 〜）（〜について）遠慮なく意見を述べる",
     "sentence": "He was (   ) about his rights.",
     "jp": "彼は自分の権利について遠慮なく意見を述べた。",
     "jpBlank": "彼は自分の権利について(   )。",
@@ -218,7 +218,7 @@
   {
     "wordNo": 2220,
     "word": "numb",
-    "meaning": "麻痺している",
+    "meaning": "（寒さや麻酔などで）麻痺している，感覚を失った",
     "sentence": "My fingers are (   ) with cold.",
     "jp": "私の指は寒さで麻痺している。",
     "jpBlank": "私の指は寒さで(   )。",
@@ -236,7 +236,7 @@
   {
     "wordNo": 2222,
     "word": "bilateral",
-    "meaning": "二国間の",
+    "meaning": "二国間の，双方の",
     "sentence": "The countries held (   ) talks.",
     "jp": "両国は二国間の協議を行った。",
     "jpBlank": "両国は(   )協議を行った。",
@@ -245,7 +245,7 @@
   {
     "wordNo": 2223,
     "word": "feudal",
-    "meaning": "封建制度の",
+    "meaning": "（主に欧州の）封建制の",
     "sentence": "They studied the (   ) system.",
     "jp": "彼らは封建制度の仕組みを学んだ。",
     "jpBlank": "彼らは(   )仕組みを学んだ。",
@@ -263,7 +263,7 @@
   {
     "wordNo": 2225,
     "word": "complementary",
-    "meaning": "相補的だ",
+    "meaning": "相補的な",
     "sentence": "The two colors are (   ).",
     "jp": "その2色は相補的だ。",
     "jpBlank": "その2色は(   )。",
@@ -272,7 +272,7 @@
   {
     "wordNo": 2226,
     "word": "pertinent",
-    "meaning": "関連のある",
+    "meaning": "（直接）関連のある",
     "sentence": "Please provide (   ) information.",
     "jp": "関連のある情報を提供してください。",
     "jpBlank": "(   )情報を提供してください。",
@@ -290,7 +290,7 @@
   {
     "wordNo": 2227,
     "word": "intrinsic",
-    "meaning": "本来備わっている",
+    "meaning": "固有の，本来備わっている",
     "sentence": "We discussed the (   ) value of art.",
     "jp": "私たちは芸術の本来備わっている価値を議論した。",
     "jpBlank": "私たちは芸術の(   )価値を議論した。",
@@ -299,7 +299,7 @@
   {
     "wordNo": 2228,
     "word": "unprecedented",
-    "meaning": "前例のない",
+    "meaning": "前例のない，空前の",
     "sentence": "The country faces an (   ) crisis.",
     "jp": "その国は前例のない危機に直面している。",
     "jpBlank": "その国は(   )危機に直面している。",
@@ -308,7 +308,7 @@
   {
     "wordNo": 2229,
     "word": "tentative",
-    "meaning": "仮の",
+    "meaning": "仮の，試験的な",
     "sentence": "They reached a (   ) agreement.",
     "jp": "彼らは仮の合意に達した。",
     "jpBlank": "彼らは(   )合意に達した。",
@@ -317,7 +317,7 @@
   {
     "wordNo": 2230,
     "word": "drastic",
-    "meaning": "抜本的な",
+    "meaning": "抜本的な，思い切った",
     "sentence": "We must take (   ) measures.",
     "jp": "私たちは抜本的な対策を取らなければならない。",
     "jpBlank": "私たちは(   )対策を取らなければならない。",
@@ -326,7 +326,7 @@
   {
     "wordNo": 2231,
     "word": "ubiquitous",
-    "meaning": "至る所にある",
+    "meaning": "遍在している，至る所にある",
     "sentence": "Smartphones are (   ).",
     "jp": "スマートフォンは至る所にある。",
     "jpBlank": "スマートフォンは(   )。",
@@ -335,7 +335,7 @@
   {
     "wordNo": 2232,
     "word": "pervasive",
-    "meaning": "広く行き渡っている",
+    "meaning": "広く行き渡った",
     "sentence": "There is a (   ) feeling of anxiety.",
     "jp": "不安な気持ちが広く行き渡っている。",
     "jpBlank": "不安な気持ちが(   )。",
@@ -344,7 +344,7 @@
   {
     "wordNo": 2233,
     "word": "exponential",
-    "meaning": "指数関数的な",
+    "meaning": "（増加が）指数関数的な，急激な",
     "sentence": "The population showed (   ) growth.",
     "jp": "人口は指数関数的な増加を示した。",
     "jpBlank": "人口は(   )増加を示した。",
@@ -353,7 +353,7 @@
   {
     "wordNo": 2234,
     "word": "perpetual",
-    "meaning": "絶え間ない",
+    "meaning": "絶え間ない，永続する",
     "sentence": "They lived in (   ) fear.",
     "jp": "彼らは絶え間ない恐怖の中で暮らしていた。",
     "jpBlank": "彼らは(   )恐怖の中で暮らしていた。",
@@ -371,7 +371,7 @@
   {
     "wordNo": 2236,
     "word": "intact",
-    "meaning": "無傷のまま",
+    "meaning": "無傷の",
     "sentence": "The building remained (   ).",
     "jp": "その建物は無傷のままだった。",
     "jpBlank": "その建物は(   )だった。",
@@ -380,7 +380,7 @@
   {
     "wordNo": 2237,
     "word": "maternal",
-    "meaning": "母親らしい",
+    "meaning": "母の，母親らしい",
     "sentence": "The baby needs (   ) care.",
     "jp": "赤ちゃんは母親らしい世話を必要としている。",
     "jpBlank": "赤ちゃんは(   )世話を必要としている。",
@@ -416,7 +416,7 @@
   {
     "wordNo": 2241,
     "word": "dairy",
-    "meaning": "酪農の",
+    "meaning": "酪農（業）の",
     "sentence": "The shop sells (   ) products.",
     "jp": "その店は酪農の製品である乳製品を売っている。",
     "jpBlank": "その店は(   )製品である乳製品を売っている。",
@@ -425,7 +425,7 @@
   {
     "wordNo": 2242,
     "word": "stray",
-    "meaning": "家のない",
+    "meaning": "（動物などが）家のない，道に迷った",
     "sentence": "They rescued a (   ) cat.",
     "jp": "彼らは家のない猫を助けた。",
     "jpBlank": "彼らは(   )猫を助けた。",
@@ -434,7 +434,7 @@
   {
     "wordNo": 2243,
     "word": "dormant",
-    "meaning": "休止状態だ",
+    "meaning": "（火山などが）休止状態の，眠っている",
     "sentence": "The volcano has been (   ) for years.",
     "jp": "その火山は長年休止状態だ。",
     "jpBlank": "その火山は長年(   )。",
@@ -452,7 +452,7 @@
   {
     "wordNo": 2245,
     "word": "edible",
-    "meaning": "食用に適している",
+    "meaning": "食用の",
     "sentence": "Are these mushrooms (   )?",
     "jp": "これらのキノコは食用に適しているのですか。",
     "jpBlank": "これらのキノコは(   )のですか。",
@@ -461,7 +461,7 @@
   {
     "wordNo": 2246,
     "word": "perishable",
-    "meaning": "腐りやすい",
+    "meaning": "（食べ物などが）腐りやすい",
     "sentence": "Keep (   ) food cool.",
     "jp": "腐りやすい食べ物は冷やしておきなさい。",
     "jpBlank": "(   )食べ物は冷やしておきなさい。",
@@ -470,7 +470,7 @@
   {
     "wordNo": 2247,
     "word": "naive",
-    "meaning": "世間知らずだった",
+    "meaning": "世間知らずの，愚直な",
     "sentence": "It was (   ) of me to trust him.",
     "jp": "彼を信じるとは私は世間知らずだった。",
     "jpBlank": "彼を信じるとは私は(   )。",
@@ -506,7 +506,7 @@
   {
     "wordNo": 2251,
     "word": "sober",
-    "meaning": "酒に酔っていなかった",
+    "meaning": "（酒に）酔っていない",
     "sentence": "He stayed (   ) all evening.",
     "jp": "彼は一晩中酒に酔っていなかった。",
     "jpBlank": "彼は一晩中(   )。",
@@ -515,7 +515,7 @@
   {
     "wordNo": 2251,
     "word": "sober",
-    "meaning": "真面目に",
+    "meaning": "（人，習慣などが）真面目な",
     "sentence": "She took a (   ) view of the situation.",
     "jp": "彼女は状況を真面目に捉えた。",
     "jpBlank": "彼女は状況を(   )捉えた。",
@@ -524,7 +524,7 @@
   {
     "wordNo": 2252,
     "word": "obstinate",
-    "meaning": "頑固だ",
+    "meaning": "頑固な，強情な",
     "sentence": "He is (   ) about his opinions.",
     "jp": "彼は自分の意見について頑固だ。",
     "jpBlank": "彼は自分の意見について(   )。",
@@ -533,7 +533,7 @@
   {
     "wordNo": 2253,
     "word": "solitary",
-    "meaning": "孤高の",
+    "meaning": "（人が）孤高の",
     "sentence": "She lives a (   ) life.",
     "jp": "彼女は孤高の生活を送っている。",
     "jpBlank": "彼女は(   )生活を送っている。",
@@ -542,7 +542,7 @@
   {
     "wordNo": 2253,
     "word": "solitary",
-    "meaning": "ただ一つの",
+    "meaning": "ただひとつの",
     "sentence": "There was a (   ) tree on the hill.",
     "jp": "丘にはただ一つの木があった。",
     "jpBlank": "丘には(   )木があった。",
@@ -551,7 +551,7 @@
   {
     "wordNo": 2254,
     "word": "vulgar",
-    "meaning": "品のない",
+    "meaning": "（人，行動が）品がない",
     "sentence": "He made a (   ) remark.",
     "jp": "彼は品のない発言をした。",
     "jpBlank": "彼は(   )発言をした。",
@@ -560,16 +560,16 @@
   {
     "wordNo": 2254,
     "word": "vulgar",
-    "meaning": "世俗的な",
-    "sentence": "The word was used in the (   ) tongue.",
-    "jp": "その単語は世俗的な言葉で使われていた。",
-    "jpBlank": "その単語は(   )言葉で使われていた。",
-    "jpAnswer": "世俗的な"
+    "meaning": "（冗談などが）卑わいな",
+    "sentence": "He told a (   ) joke.",
+    "jp": "彼は卑わいな冗談を言った。",
+    "jpBlank": "彼は(   )冗談を言った。",
+    "jpAnswer": "卑わいな"
   },
   {
     "wordNo": 2255,
     "word": "skeptical",
-    "meaning": "懐疑的だ",
+    "meaning": "懐疑的な",
     "sentence": "I am (   ) about his claim.",
     "jp": "私は彼の主張に懐疑的だ。",
     "jpBlank": "私は彼の主張に(   )。",
@@ -578,7 +578,7 @@
   {
     "wordNo": 2256,
     "word": "accustomed",
-    "meaning": "慣れている",
+    "meaning": "（to 〜）（〜に）慣れている",
     "sentence": "She is (   ) to cold weather.",
     "jp": "彼女は寒い天気に慣れている。",
     "jpBlank": "彼女は寒い天気に(   )。",
@@ -587,7 +587,7 @@
   {
     "wordNo": 2257,
     "word": "obsessed",
-    "meaning": "取りつかれている",
+    "meaning": "（with [by] 〜）（〜に）取りつかれて，頭が一杯で",
     "sentence": "He is (   ) with his weight.",
     "jp": "彼は体重のことに取りつかれている。",
     "jpBlank": "彼は体重のことに(   )。",
@@ -596,7 +596,7 @@
   {
     "wordNo": 2258,
     "word": "preoccupied",
-    "meaning": "頭がいっぱいだ",
+    "meaning": "（with 〜）（〜に）夢中になった，（〜で）頭がいっぱいで",
     "sentence": "She is (   ) with work.",
     "jp": "彼女は仕事のことで頭がいっぱいだ。",
     "jpBlank": "彼女は仕事のことで(   )。",
@@ -605,7 +605,7 @@
   {
     "wordNo": 2259,
     "word": "prone",
-    "meaning": "ひきがちだ",
+    "meaning": "（be - to do）（好ましくないことを）〜しがちである",
     "sentence": "He is (   ) to catch colds.",
     "jp": "彼は風邪をひきがちだ。",
     "jpBlank": "彼は風邪を(   )。",
@@ -614,7 +614,7 @@
   {
     "wordNo": 2260,
     "word": "apt",
-    "meaning": "傾向がある",
+    "meaning": "（be - to do）（本来的に）〜する傾向がある",
     "sentence": "This river is (   ) to dry up in summer.",
     "jp": "この川は夏に干上がる傾向がある。",
     "jpBlank": "この川は夏に干上がる(   )。",
@@ -623,7 +623,7 @@
   {
     "wordNo": 2261,
     "word": "empirical",
-    "meaning": "経験による",
+    "meaning": "経験［実験］による",
     "sentence": "The conclusion is based on (   ) evidence.",
     "jp": "結論は経験による証拠に基づいている。",
     "jpBlank": "結論は(   )証拠に基づいている。",
@@ -632,7 +632,7 @@
   {
     "wordNo": 2262,
     "word": "susceptible",
-    "meaning": "影響を受けやすい",
+    "meaning": "（to 〜）（〜の）影響を受けやすい",
     "sentence": "Older people are (   ) to infection.",
     "jp": "高齢者は感染症の影響を受けやすい。",
     "jpBlank": "高齢者は感染症の(   )。",
@@ -704,7 +704,7 @@
   {
     "wordNo": 2269,
     "word": "renowned",
-    "meaning": "有名だ",
+    "meaning": "有名な",
     "sentence": "The town is (   ) for its cuisine.",
     "jp": "その町は料理で有名だ。",
     "jpBlank": "その町は料理で(   )。",
@@ -713,7 +713,7 @@
   {
     "wordNo": 2270,
     "word": "eminent",
-    "meaning": "著名な",
+    "meaning": "著名な，地位が高い",
     "sentence": "An (   ) scientist gave the lecture.",
     "jp": "著名な科学者が講義をした。",
     "jpBlank": "(   )科学者が講義をした。",
@@ -722,7 +722,7 @@
   {
     "wordNo": 2271,
     "word": "conspicuous",
-    "meaning": "目立った",
+    "meaning": "目立つ",
     "sentence": "His red coat was (   ).",
     "jp": "彼の赤いコートは目立った。",
     "jpBlank": "彼の赤いコートは(   )。",
@@ -731,7 +731,7 @@
   {
     "wordNo": 2272,
     "word": "adept",
-    "meaning": "熟練している",
+    "meaning": "（at 〜）（〜に）熟練した",
     "sentence": "She is (   ) at solving problems.",
     "jp": "彼女は問題の解決に熟練している。",
     "jpBlank": "彼女は問題の解決に(   )。",
@@ -740,7 +740,7 @@
   {
     "wordNo": 2273,
     "word": "proficient",
-    "meaning": "熟達している",
+    "meaning": "熟達した",
     "sentence": "He is (   ) in English.",
     "jp": "彼は英語に熟達している。",
     "jpBlank": "彼は英語に(   )。",
@@ -749,7 +749,7 @@
   {
     "wordNo": 2274,
     "word": "immense",
-    "meaning": "広大な",
+    "meaning": "莫大な，膨大な",
     "sentence": "They crossed an (   ) desert.",
     "jp": "彼らは広大な砂漠を横断した。",
     "jpBlank": "彼らは(   )砂漠を横断した。",
@@ -785,7 +785,7 @@
   {
     "wordNo": 2278,
     "word": "brutal",
-    "meaning": "残忍だった",
+    "meaning": "残忍な",
     "sentence": "The attack was (   ).",
     "jp": "攻撃は残忍だった。",
     "jpBlank": "攻撃は(   )。",
@@ -803,7 +803,7 @@
   {
     "wordNo": 2280,
     "word": "detrimental",
-    "meaning": "有害な",
+    "meaning": "（to 〜）（〜に）有害な",
     "sentence": "UV light can be (   ) to your eyesight.",
     "jp": "紫外線は視力に有害なことがある。",
     "jpBlank": "紫外線は視力に(   )ことがある。",
@@ -830,7 +830,7 @@
   {
     "wordNo": 2283,
     "word": "savage",
-    "meaning": "容赦ない",
+    "meaning": "（とても）容赦ない，どう猛な",
     "sentence": "They suffered a (   ) attack.",
     "jp": "彼らは容赦ない攻撃を受けた。",
     "jpBlank": "彼らは(   )攻撃を受けた。",
@@ -839,7 +839,7 @@
   {
     "wordNo": 2284,
     "word": "arbitrary",
-    "meaning": "独断的な",
+    "meaning": "独断的な，勝手な",
     "sentence": "It was an (   ) decision.",
     "jp": "それは独断的な決定だった。",
     "jpBlank": "それは(   )決定だった。",
@@ -848,7 +848,7 @@
   {
     "wordNo": 2285,
     "word": "monotonous",
-    "meaning": "単調だった",
+    "meaning": "単調な",
     "sentence": "The work was (   ).",
     "jp": "その仕事は単調だった。",
     "jpBlank": "その仕事は(   )。",
@@ -857,7 +857,7 @@
   {
     "wordNo": 2286,
     "word": "crude",
-    "meaning": "粗末な",
+    "meaning": "粗末な，粗野な",
     "sentence": "They built a (   ) rope bridge.",
     "jp": "彼らは粗末なつり橋を作った。",
     "jpBlank": "彼らは(   )つり橋を作った。",
@@ -875,7 +875,7 @@
   {
     "wordNo": 2287,
     "word": "extravagant",
-    "meaning": "法外な",
+    "meaning": "法外な，金遣いが荒い",
     "sentence": "He made an (   ) demand.",
     "jp": "彼は法外な要求をした。",
     "jpBlank": "彼は(   )要求をした。",
@@ -884,7 +884,7 @@
   {
     "wordNo": 2288,
     "word": "obsolete",
-    "meaning": "廃れている",
+    "meaning": "廃れた",
     "sentence": "The machine is now (   ).",
     "jp": "その機械は今では廃れている。",
     "jpBlank": "その機械は今では(   )。",
@@ -893,7 +893,7 @@
   {
     "wordNo": 2289,
     "word": "devoid",
-    "meaning": "全く欠けていた",
+    "meaning": "（of 〜）（〜を完全に）欠いている",
     "sentence": "His speech was (   ) of humor.",
     "jp": "彼の話にはユーモアが全く欠けていた。",
     "jpBlank": "彼の話にはユーモアが(   )。",
@@ -911,7 +911,7 @@
   {
     "wordNo": 2291,
     "word": "solemn",
-    "meaning": "厳粛な",
+    "meaning": "（場所，祝祭が）厳粛な，（音楽が）荘厳な",
     "sentence": "They held a (   ) ceremony.",
     "jp": "彼らは厳粛な儀式を行った。",
     "jpBlank": "彼らは(   )儀式を行った。",
@@ -920,7 +920,7 @@
   {
     "wordNo": 2291,
     "word": "solemn",
-    "meaning": "真面目な",
+    "meaning": "（態度が）真面目な",
     "sentence": "He looked (   ).",
     "jp": "彼は真面目な様子だった。",
     "jpBlank": "彼は(   )様子だった。",
@@ -938,7 +938,7 @@
   {
     "wordNo": 2292,
     "word": "rigid",
-    "meaning": "厳格な",
+    "meaning": "（規則・行為・人などが）厳格な",
     "sentence": "The school has (   ) rules.",
     "jp": "学校には厳格な規則がある。",
     "jpBlank": "学校には(   )規則がある。",
@@ -947,7 +947,7 @@
   {
     "wordNo": 2293,
     "word": "robust",
-    "meaning": "がっしりした",
+    "meaning": "がっしりした，（経済が）活発な",
     "sentence": "The bicycle has a (   ) frame.",
     "jp": "その自転車はがっしりしたフレームを持つ。",
     "jpBlank": "その自転車は(   )フレームを持つ。",
@@ -956,7 +956,7 @@
   {
     "wordNo": 2294,
     "word": "tangible",
-    "meaning": "明確な",
+    "meaning": "触れられる，明確な",
     "sentence": "We need (   ) evidence.",
     "jp": "私たちは明確な証拠を必要としている。",
     "jpBlank": "私たちは(   )証拠を必要としている。",
@@ -992,7 +992,7 @@
   {
     "wordNo": 2297,
     "word": "hollow",
-    "meaning": "くぼんだ",
+    "meaning": "（物の表面が）くぼんだ",
     "sentence": "He had (   ) cheeks.",
     "jp": "彼はくぼんだ頬をしていた。",
     "jpBlank": "彼は(   )頬をしていた。",
@@ -1010,7 +1010,7 @@
   {
     "wordNo": 2298,
     "word": "homogeneous",
-    "meaning": "均質だ",
+    "meaning": "均質の，同種の",
     "sentence": "The group is culturally (   ).",
     "jp": "その集団は文化的に均質だ。",
     "jpBlank": "その集団は文化的に(   )。",
@@ -1019,7 +1019,7 @@
   {
     "wordNo": 2299,
     "word": "feasible",
-    "meaning": "実行可能だ",
+    "meaning": "（計画・方法などが）実現［実行］可能な",
     "sentence": "The plan is technically (   ).",
     "jp": "その計画は技術的に実行可能だ。",
     "jpBlank": "その計画は技術的に(   )。",
@@ -1028,7 +1028,7 @@
   {
     "wordNo": 2300,
     "word": "viable",
-    "meaning": "実行可能な",
+    "meaning": "（計画などが）実行可能な",
     "sentence": "They offered a (   ) alternative.",
     "jp": "彼らは実行可能な代替案を提示した。",
     "jpBlank": "彼らは(   )代替案を提示した。",

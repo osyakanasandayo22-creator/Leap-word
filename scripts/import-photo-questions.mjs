@@ -24,6 +24,21 @@ for(const file of files)for(const [i,line] of fs.readFileSync('scripts/'+file,'u
 const missing=[...headwords.keys()].filter(n=>!entries.some(e=>e.wordNo===n));
 if(missing.length)throw Error(`Missing: ${missing}`);
 entries.sort((a,b)=>a.wordNo-b.wordNo);
+const meanings = new Map();
+for (const line of fs.readFileSync('scripts/headword-meanings.txt','utf8').trim().split(/\r?\n/)) {
+ const [number, ...parts] = line.split(' ');
+ const senses = parts.join(' ').split('|');
+ if (meanings.has(+number) || senses.some(s => !s.trim())) throw Error(`Invalid meanings for ${number}`);
+ meanings.set(+number, senses);
+}
+for (const number of headwords.keys()) {
+ const questions = entries.filter(e => e.wordNo === number);
+ const senses = meanings.get(number);
+ if (!senses || (senses.length !== 1 && senses.length !== questions.length)) {
+  throw Error(`Meaning count mismatch: ${number}: ${senses?.length} vs ${questions.length}`);
+ }
+ questions.forEach((question, i) => { question.meaning = senses.length === 1 ? senses[0] : senses[i]; });
+}
 const seen=new Set();for(const e of entries){const key=e.wordNo+'|'+e.sentence;if(seen.has(key))throw Error(`Duplicate question: ${key}`);seen.add(key)}
 const file='script.js';let code=fs.readFileSync(file,'utf8');
 const start=code.indexOf('const units = '),state=code.indexOf('// ====== 状態 ======'),end=code.lastIndexOf('};',state)+2;

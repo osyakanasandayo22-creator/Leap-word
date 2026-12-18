@@ -23345,7 +23345,7 @@ const units = {
   {
     wordNo: 1401,
     word: "assert",
-    meaning: "主張する",
+    meaning: "〜と断定する，〜を主張する",
     sentence: "(   ) that French cuisine is the world's best",
     jp: "フランス料理は世界で一番だと主張する",
     jpBlank: "フランス料理は世界で一番だと(   )",
@@ -23354,7 +23354,7 @@ const units = {
   {
     wordNo: 1402,
     word: "defy",
-    meaning: "反抗する",
+    meaning: "〜に逆らう",
     sentence: "(   ) the teacher",
     jp: "教師に反抗する",
     jpBlank: "教師に(   )",
@@ -23363,7 +23363,7 @@ const units = {
   {
     wordNo: 1402,
     word: "defied",
-    meaning: "拒んだ",
+    meaning: "〜を拒む",
     sentence: "His behavior (   ) understanding.",
     jp: "彼の行動は理解を拒んだ。",
     jpBlank: "彼の行動は理解を(   )。",
@@ -23372,7 +23372,7 @@ const units = {
   {
     wordNo: 1403,
     word: "condemn",
-    meaning: "非難する",
+    meaning: "〜を非難する",
     sentence: "(   ) racial discrimination",
     jp: "人種差別を非難する",
     jpBlank: "人種差別を(   )",
@@ -23381,7 +23381,7 @@ const units = {
   {
     wordNo: 1403,
     word: "condemned",
-    meaning: "判決が下される",
+    meaning: "〜に（刑の）宣告をする",
     sentence: "be (   ) to death",
     jp: "死刑判決が下される",
     jpBlank: "死刑(   )",
@@ -23390,7 +23390,7 @@ const units = {
   {
     wordNo: 1403,
     word: "condemned",
-    meaning: "強いられる",
+    meaning: "〜を強いる",
     sentence: "be (   ) to a life of poverty",
     jp: "貧乏生活を強いられる",
     jpBlank: "貧乏生活を(   )",
@@ -23399,7 +23399,7 @@ const units = {
   {
     wordNo: 1404,
     word: "cite",
-    meaning: "引き合いに出す",
+    meaning: "〜を引き合いに出す，引⽤する",
     sentence: "(   ) the example of Sweden",
     jp: "スウェーデンの例を引き合いに出す",
     jpBlank: "スウェーデンの例を(   )",
@@ -23408,7 +23408,7 @@ const units = {
   {
     wordNo: 1405,
     word: "illustrate",
-    meaning: "説明する",
+    meaning: "（例で）〜を説明する，例証する",
     sentence: "use several examples to (   ) my point",
     jp: "私の主張を説明するためにいくつかの例を用いる",
     jpBlank: "私の主張を(   )ためにいくつかの例を用いる",
@@ -23417,7 +23417,7 @@ const units = {
   {
     wordNo: 1405,
     word: "illustrated",
-    meaning: "挿絵入りの",
+    meaning: "〜に挿絵を入れる，〜を図解する",
     sentence: "an (   ) calendar",
     jp: "挿絵入りのカレンダー",
     jpBlank: "(   )カレンダー",
@@ -23426,7 +23426,7 @@ const units = {
   {
     wordNo: 1406,
     word: "refute",
-    meaning: "論駁する",
+    meaning: "〜を論駁する，〜に反論する",
     sentence: "(   ) his theory",
     jp: "彼の理論を論駁する",
     jpBlank: "彼の理論を(   )",
@@ -23435,7 +23435,7 @@ const units = {
   {
     wordNo: 1407,
     word: "sue",
-    meaning: "訴える",
+    meaning: "〜を訴える",
     sentence: "(   ) the magazine for libel",
     jp: "名誉毀損でその雑誌を訴える",
     jpBlank: "名誉毀損でその雑誌を(   )",
@@ -23444,7 +23444,7 @@ const units = {
   {
     wordNo: 1408,
     word: "articulate",
-    meaning: "はっきり述べる",
+    meaning: "（考えなど）をはっきり述べる",
     sentence: "(   ) my ideas to the boss",
     jp: "上司に自分の考えをはっきり述べる",
     jpBlank: "上司に自分の考えを(   )",
@@ -23453,7 +23453,7 @@ const units = {
   {
     wordNo: 1408,
     word: "articulate",
-    meaning: "はっきりものを言う",
+    meaning: "考えを明確に表現できる",
     sentence: "a bright, (   ) 12-year-old girl",
     jp: "聡明ではっきりものを言う12歳の少女",
     jpBlank: "聡明で(   )12歳の少女",
@@ -23462,7 +23462,7 @@ const units = {
   {
     wordNo: 1409,
     word: "version",
-    meaning: "解釈",
+    meaning: "（個人的な）解釈，意見",
     sentence: "his own (   ) of the episode",
     jp: "その出来事についての彼自身の解釈",
     jpBlank: "その出来事についての彼自身の(   )",
@@ -23471,7 +23471,7 @@ const units = {
   {
     wordNo: 1409,
     word: "version",
-    meaning: "版",
+    meaning: "（製品などの）〜版",
     sentence: "the latest (   ) of the software",
     jp: "そのソフトウェアの最新版",
     jpBlank: "そのソフトウェアの最新(   )",
@@ -23480,7 +23480,7 @@ const units = {
   {
     wordNo: 1410,
     word: "advocate",
-    meaning: "提唱者",
+    meaning: "提唱者，支持者",
     sentence: "an (   ) of disarmament",
     jp: "軍縮提唱者",
     jpBlank: "軍縮(   )",
@@ -23489,7 +23489,7 @@ const units = {
   {
     wordNo: 1410,
     word: "advocate",
-    meaning: "主張する",
+    meaning: "〜を主張する，支持する",
     sentence: "(   ) tax reform",
     jp: "税制改革を主張する",
     jpBlank: "税制改革を(   )",
@@ -23498,7 +23498,7 @@ const units = {
   {
     wordNo: 1411,
     word: "breakthrough",
-    meaning: "飛躍的進歩",
+    meaning: "飛躍的進歩，大発見",
     sentence: "a (   ) in the treatment of cancer",
     jp: "がん治療の飛躍的進歩",
     jpBlank: "がん治療の(   )",
@@ -23534,7 +23534,7 @@ const units = {
   {
     wordNo: 1414,
     word: "probe",
-    meaning: "探査する",
+    meaning: "〜を調査する",
     sentence: "(   ) the surface of the moon",
     jp: "月面を探査する",
     jpBlank: "月面を(   )",
@@ -23543,7 +23543,7 @@ const units = {
   {
     wordNo: 1415,
     word: "fluids",
-    meaning: "水分",
+    meaning: "流体",
     sentence: "drink plenty of (   )",
     jp: "十分な水分を補給する",
     jpBlank: "十分な(   )を補給する",
@@ -23552,7 +23552,7 @@ const units = {
   {
     wordNo: 1415,
     word: "fluid",
-    meaning: "流動的な",
+    meaning: "流動的な，なめらかな",
     sentence: "a (   ) situation",
     jp: "流動的な状況",
     jpBlank: "(   )状況",
@@ -23570,7 +23570,7 @@ const units = {
   {
     wordNo: 1416,
     word: "particle",
-    meaning: "かけら",
+    meaning: "（not a 〜 of A）（Aの）かけら（もない）",
     sentence: "not a single (   ) of truth",
     jp: "真実のかけらもない",
     jpBlank: "真実の(   )もない",
@@ -23588,7 +23588,7 @@ const units = {
   {
     wordNo: 1417,
     word: "gravity",
-    meaning: "深刻さ",
+    meaning: "重大さ",
     sentence: "recognize the (   ) of the situation",
     jp: "事態の深刻さを認識する",
     jpBlank: "事態の(   )を認識する",
@@ -23642,7 +23642,7 @@ const units = {
   {
     wordNo: 1422,
     word: "acid",
-    meaning: "酸性",
+    meaning: "酸性の",
     sentence: "(   ) rain",
     jp: "酸性雨",
     jpBlank: "(   )雨",
@@ -23660,7 +23660,7 @@ const units = {
   {
     wordNo: 1423,
     word: "toxic",
-    meaning: "有害",
+    meaning: "有害な，有毒な",
     sentence: "(   ) substances",
     jp: "有害物質",
     jpBlank: "(   )物質",
@@ -23669,7 +23669,7 @@ const units = {
   {
     wordNo: 1424,
     word: "endeavors",
-    meaning: "努力",
+    meaning: "努力，試み",
     sentence: "despite my best (   )",
     jp: "最大の努力にもかかわらず",
     jpBlank: "最大の(   )にもかかわらず",
@@ -23678,7 +23678,7 @@ const units = {
   {
     wordNo: 1424,
     word: "endeavor",
-    meaning: "努力する",
+    meaning: "（懸命に）努力する，試みる",
     sentence: "(   ) to please our customers",
     jp: "客を満足させようと努力する",
     jpBlank: "客を満足させようと(   )",
@@ -23687,7 +23687,7 @@ const units = {
   {
     wordNo: 1425,
     word: "doomed",
-    meaning: "運命にあった",
+    meaning: "（be -ed to 〜）〜の運命にある",
     sentence: "Dodoes were (   ) to extinction.",
     jp: "ドードー鳥は絶滅の運命にあった。",
     jpBlank: "ドードー鳥は絶滅の(   )。",
@@ -23696,7 +23696,7 @@ const units = {
   {
     wordNo: 1426,
     word: "manufacture",
-    meaning: "製造する",
+    meaning: "〜を製造する",
     sentence: "(   ) computer parts",
     jp: "コンピュータ部品を製造する",
     jpBlank: "コンピュータ部品を(   )",
@@ -23705,7 +23705,7 @@ const units = {
   {
     wordNo: 1426,
     word: "manufacture",
-    meaning: "製造",
+    meaning: "製造，製品",
     sentence: "arms (   ) in Israel",
     jp: "イスラエルにおける武器の製造",
     jpBlank: "イスラエルにおける武器の(   )",
@@ -23714,7 +23714,7 @@ const units = {
   {
     wordNo: 1427,
     word: "yield",
-    meaning: "生む",
+    meaning: "〜を産出する",
     sentence: "(   ) a large profit",
     jp: "大きな利益を生む",
     jpBlank: "大きな利益を(   )",
@@ -23723,7 +23723,7 @@ const units = {
   {
     wordNo: 1427,
     word: "yield",
-    meaning: "屈する",
+    meaning: "（to 〜）（〜に）屈する",
     sentence: "(   ) to her demand",
     jp: "彼女の要求に屈する",
     jpBlank: "彼女の要求に(   )",
@@ -23741,7 +23741,7 @@ const units = {
   {
     wordNo: 1428,
     word: "duplicate",
-    meaning: "複製する",
+    meaning: "〜を複製する",
     sentence: "(   ) a document",
     jp: "書類を複製する",
     jpBlank: "書類を(   )",
@@ -23750,7 +23750,7 @@ const units = {
   {
     wordNo: 1428,
     word: "duplicate",
-    meaning: "複製",
+    meaning: "複製品",
     sentence: "a (   ) of the document",
     jp: "書類の複製",
     jpBlank: "書類の(   )",
@@ -23768,7 +23768,7 @@ const units = {
   {
     wordNo: 1429,
     word: "assemble",
-    meaning: "組み立てる",
+    meaning: "〜を組み立てる",
     sentence: "(   ) thousands of cars",
     jp: "何千台もの車を組み立てる",
     jpBlank: "何千台もの車を(   )",
@@ -23777,7 +23777,7 @@ const units = {
   {
     wordNo: 1429,
     word: "assembled",
-    meaning: "集まった",
+    meaning: "集まる",
     sentence: "All the students (   ) in the gym.",
     jp: "全校生徒が体育館に集まった。",
     jpBlank: "全校生徒が体育館に(   )。",
@@ -23786,7 +23786,7 @@ const units = {
   {
     wordNo: 1430,
     word: "mold",
-    meaning: "作る",
+    meaning: "〜を（型に入れて）作る",
     sentence: "(   ) a chocolate bar",
     jp: "板チョコを作る",
     jpBlank: "板チョコを(   )",
@@ -23795,7 +23795,7 @@ const units = {
   {
     wordNo: 1430,
     word: "mold",
-    meaning: "形成する",
+    meaning: "（人格，意見など）を形成する",
     sentence: "(   ) public opinion",
     jp: "世論を形成する",
     jpBlank: "世論を(   )",
@@ -23804,7 +23804,7 @@ const units = {
   {
     wordNo: 1430,
     word: "mold",
-    meaning: "型",
+    meaning: "型，鋳型",
     sentence: "break the (   )",
     jp: "従来の型を破る",
     jpBlank: "従来の(   )を破る",
@@ -23813,7 +23813,7 @@ const units = {
   {
     wordNo: 1431,
     word: "coined",
-    meaning: "作られた",
+    meaning: "〜を作り出す",
     sentence: "The term \"black hole\" was (   ) in 1969.",
     jp: "「ブラックホール」という言葉は1969年に作られた。",
     jpBlank: "「ブラックホール」という言葉は1969年に(   )。",
@@ -23831,7 +23831,7 @@ const units = {
   {
     wordNo: 1432,
     word: "therapy",
-    meaning: "治療",
+    meaning: "治療（法）",
     sentence: "gene (   )",
     jp: "遺伝子治療",
     jpBlank: "遺伝子(   )",
@@ -23849,7 +23849,7 @@ const units = {
   {
     wordNo: 1434,
     word: "dose",
-    meaning: "服用量",
+    meaning: "（1回分の）服用量",
     sentence: "Take a (   ) of three pills after every meal.",
     jp: "毎食後3錠の服用量ずつ服用して下さい。",
     jpBlank: "毎食後3錠の(   )ずつ服用して下さい。",
@@ -23867,7 +23867,7 @@ const units = {
   {
     wordNo: 1436,
     word: "germs",
-    meaning: "細菌",
+    meaning: "細菌，ばい菌",
     sentence: "(   ) and dust",
     jp: "細菌とほこり",
     jpBlank: "(   )とほこり",
@@ -23885,7 +23885,7 @@ const units = {
   {
     wordNo: 1438,
     word: "stroke",
-    meaning: "熱中症",
+    meaning: "（脳）卒中，（強い）発作",
     sentence: "a heat (   )",
     jp: "熱中症",
     jpBlank: "(   )",
@@ -23903,7 +23903,7 @@ const units = {
   {
     wordNo: 1440,
     word: "plague",
-    meaning: "疫病",
+    meaning: "（大規模な）疫病，伝染病，災害",
     sentence: "die from the (   )",
     jp: "疫病で死ぬ",
     jpBlank: "(   )で死ぬ",
@@ -23912,7 +23912,7 @@ const units = {
   {
     wordNo: 1440,
     word: "plagued",
-    meaning: "苦しめられていた",
+    meaning: "〜を苦しめる",
     sentence: "The government was (   ) by scandals.",
     jp: "政府はスキャンダルに苦しめられていた。",
     jpBlank: "政府はスキャンダルに(   )。",
@@ -23921,7 +23921,7 @@ const units = {
   {
     wordNo: 1441,
     word: "fatigue",
-    meaning: "疲労",
+    meaning: "（ひどい）疲労",
     sentence: "His face was gray with (   ).",
     jp: "疲労のため、彼の顔は蒼白だった。",
     jpBlank: "(   )のため、彼の顔は蒼白だった。",
@@ -23939,7 +23939,7 @@ const units = {
   {
     wordNo: 1443,
     word: "mortality",
-    meaning: "死亡",
+    meaning: "（〜 rate）死亡率",
     sentence: "the infant (   ) rate",
     jp: "幼児死亡率",
     jpBlank: "幼児(   )率",
@@ -23975,7 +23975,7 @@ const units = {
   {
     wordNo: 1446,
     word: "immune",
-    meaning: "免疫がある",
+    meaning: "免疫の（ある）",
     sentence: "Most adults are (   ) to measles.",
     jp: "たいていの大人ははしかに免疫がある。",
     jpBlank: "たいていの大人ははしかに(   )。",
@@ -23984,7 +23984,7 @@ const units = {
   {
     wordNo: 1447,
     word: "terminal",
-    meaning: "末期",
+    meaning: "（病気が）末期の",
     sentence: "(   ) cancer",
     jp: "末期がん",
     jpBlank: "(   )がん",
@@ -23993,7 +23993,7 @@ const units = {
   {
     wordNo: 1447,
     word: "terminal",
-    meaning: "ターミナル",
+    meaning: "終着［始発］駅（の建物），ターミナルビル",
     sentence: "a bus (   )",
     jp: "バスターミナル",
     jpBlank: "バス(   )",
@@ -24002,7 +24002,7 @@ const units = {
   {
     wordNo: 1448,
     word: "sound",
-    meaning: "健全な",
+    meaning: "（身体・精神が）健全な",
     sentence: "a (   ) mind in a sound body",
     jp: "健全な肉体に健全な精神",
     jpBlank: "健全な肉体に(   )精神",
@@ -24011,7 +24011,7 @@ const units = {
   {
     wordNo: 1448,
     word: "sound",
-    meaning: "健全な",
+    meaning: "（身体・精神が）健全な",
     sentence: "a sound mind in a (   ) body",
     jp: "健全な肉体に健全な精神",
     jpBlank: "(   )肉体に健全な精神",
@@ -24020,7 +24020,7 @@ const units = {
   {
     wordNo: 1448,
     word: "sound",
-    meaning: "堅実な",
+    meaning: "（土台・理解などが）堅実な",
     sentence: "(   ) investment advice",
     jp: "堅実な投資のアドバイス",
     jpBlank: "(   )投資のアドバイス",
@@ -24029,7 +24029,7 @@ const units = {
   {
     wordNo: 1449,
     word: "respiratory",
-    meaning: "呼吸器系",
+    meaning: "呼吸の",
     sentence: "people with (   ) diseases",
     jp: "呼吸器系疾患のある人々",
     jpBlank: "(   )疾患のある人々",
@@ -24038,7 +24038,7 @@ const units = {
   {
     wordNo: 1450,
     word: "choke",
-    meaning: "のどに詰まらせる",
+    meaning: "（on 〜）（〜で）息が詰まる，窒息する",
     sentence: "(   ) on a rice cake",
     jp: "もちをのどに詰まらせる",
     jpBlank: "もちを(   )",
@@ -24047,7 +24047,7 @@ const units = {
   {
     wordNo: 1450,
     word: "choke",
-    meaning: "首を締める",
+    meaning: "〜を窒息させる",
     sentence: "(   ) him in judo practice",
     jp: "柔道の練習で、彼の首を締める",
     jpBlank: "柔道の練習で、彼の(   )",
@@ -24056,7 +24056,7 @@ const units = {
   {
     wordNo: 1451,
     word: "paralyzed",
-    meaning: "麻痺させた",
+    meaning: "〜を麻痺させる",
     sentence: "Snow (   ) public transportation.",
     jp: "雪は交通機関を麻痺させた。",
     jpBlank: "雪は交通機関を(   )。",
@@ -24065,7 +24065,7 @@ const units = {
   {
     wordNo: 1452,
     word: "prescribe",
-    meaning: "処方する",
+    meaning: "（薬など）を処方する",
     sentence: "(   ) some sleeping pills",
     jp: "睡眠薬を処方する",
     jpBlank: "睡眠薬を(   )",
@@ -24074,7 +24074,7 @@ const units = {
   {
     wordNo: 1452,
     word: "prescribed",
-    meaning: "指示された",
+    meaning: "（行為など）を指示する",
     sentence: "do things in the (   ) manner",
     jp: "指示されたように物事を行う",
     jpBlank: "(   )ように物事を行う",
@@ -24083,7 +24083,7 @@ const units = {
   {
     wordNo: 1453,
     word: "digest",
-    meaning: "消化",
+    meaning: "〜を消化する",
     sentence: "something easy to (   )",
     jp: "消化によい食べ物",
     jpBlank: "(   )によい食べ物",
@@ -24092,7 +24092,7 @@ const units = {
   {
     wordNo: 1453,
     word: "digest",
-    meaning: "理解する",
+    meaning: "〜を理解する",
     sentence: "(   ) a lot of information",
     jp: "多くの情報を理解する",
     jpBlank: "多くの情報を(   )",
@@ -24110,7 +24110,7 @@ const units = {
   {
     wordNo: 1454,
     word: "weary",
-    meaning: "疲労した",
+    meaning: "（極度に）疲れている",
     sentence: "(   ) hostages",
     jp: "疲労した人質たち",
     jpBlank: "(   )人質たち",
@@ -24119,7 +24119,7 @@ const units = {
   {
     wordNo: 1454,
     word: "weary",
-    meaning: "うんざりしている",
+    meaning: "うんざり［飽き飽き］している",
     sentence: "be (   ) of his lies",
     jp: "彼のうそにうんざりしている",
     jpBlank: "彼のうそに(   )",
@@ -24128,7 +24128,7 @@ const units = {
   {
     wordNo: 1455,
     word: "nourish",
-    meaning: "栄養を与える",
+    meaning: "〜に栄養を与える",
     sentence: "(   ) the skin",
     jp: "皮膚に栄養を与える",
     jpBlank: "皮膚に(   )",
@@ -24137,7 +24137,7 @@ const units = {
   {
     wordNo: 1455,
     word: "nourish",
-    meaning: "抱く",
+    meaning: "（考えなど）を抱く",
     sentence: "(   ) my hopes",
     jp: "希望を抱く",
     jpBlank: "希望を(   )",
@@ -24155,7 +24155,7 @@ const units = {
   {
     wordNo: 1457,
     word: "flesh",
-    meaning: "肉",
+    meaning: "（人，動物の皮，骨に対する）肉",
     sentence: "the (   ) of animals",
     jp: "動物の肉",
     jpBlank: "動物の(   )",
@@ -24164,7 +24164,7 @@ const units = {
   {
     wordNo: 1458,
     word: "limbs",
-    meaning: "手足",
+    meaning: "手足（の1本）",
     sentence: "have long (   )",
     jp: "手足が長い",
     jpBlank: "(   )が長い",
@@ -24173,7 +24173,7 @@ const units = {
   {
     wordNo: 1459,
     word: "erect",
-    meaning: "直立",
+    meaning: "直立した",
     sentence: "walk (   )",
     jp: "直立歩行する",
     jpBlank: "(   )歩行する",
@@ -24182,7 +24182,7 @@ const units = {
   {
     wordNo: 1459,
     word: "erected",
-    meaning: "建てられた",
+    meaning: "〜を建てる",
     sentence: "The Statue of Liberty was (   ) in 1886.",
     jp: "自由の女神像は1886年に建てられた。",
     jpBlank: "自由の女神像は1886年に(   )。",
@@ -24191,7 +24191,7 @@ const units = {
   {
     wordNo: 1460,
     word: "spinal",
-    meaning: "脊椎",
+    meaning: "脊椎の",
     sentence: "suffer a (   ) injury",
     jp: "脊椎を損傷する",
     jpBlank: "(   )を損傷する",
@@ -24200,7 +24200,7 @@ const units = {
   {
     wordNo: 1461,
     word: "suck",
-    meaning: "吸う",
+    meaning: "〜を吸う",
     sentence: "Leeches (   ) blood.",
     jp: "ヒルは血を吸う。",
     jpBlank: "ヒルは血を(   )。",
@@ -24209,7 +24209,7 @@ const units = {
   {
     wordNo: 1462,
     word: "shrug",
-    meaning: "肩をすくめる",
+    meaning: "（肩）をすくめる",
     sentence: "(   ) my shoulders",
     jp: "肩をすくめる",
     jpBlank: "(   )",
@@ -24218,7 +24218,7 @@ const units = {
   {
     wordNo: 1462,
     word: "shrug",
-    meaning: "肩をすくめて",
+    meaning: "肩をすくめる",
     sentence: "(   ) and walk away",
     jp: "肩をすくめて歩き去る",
     jpBlank: "(   )歩き去る",
@@ -24227,7 +24227,7 @@ const units = {
   {
     wordNo: 1463,
     word: "compensated",
-    meaning: "補償をした",
+    meaning: "（A for B）（A）に（Bを）補償する",
     sentence: "The airline (   ) us for our lost baggage.",
     jp: "航空会社は紛失した私たちの手荷物に対して私たちに補償をした。",
     jpBlank: "航空会社は紛失した私たちの手荷物に対して私たちに(   )。",
@@ -24254,7 +24254,7 @@ const units = {
   {
     wordNo: 1464,
     word: "abuse",
-    meaning: "悪用する",
+    meaning: "〜を悪用する",
     sentence: "(   ) his position",
     jp: "彼の地位を悪用する",
     jpBlank: "彼の地位を(   )",
@@ -24272,7 +24272,7 @@ const units = {
   {
     wordNo: 1466,
     word: "prestige",
-    meaning: "名声",
+    meaning: "名声，威信",
     sentence: "gain wealth and (   )",
     jp: "富と名声を得る",
     jpBlank: "富と(   )を得る",
@@ -24299,7 +24299,7 @@ const units = {
   {
     wordNo: 1469,
     word: "dignity",
-    meaning: "尊厳",
+    meaning: "威厳",
     sentence: "choose a death with (   )",
     jp: "尊厳死を選ぶ",
     jpBlank: "(   )死を選ぶ",
@@ -24308,7 +24308,7 @@ const units = {
   {
     wordNo: 1470,
     word: "virtue",
-    meaning: "徳",
+    meaning: "美徳",
     sentence: "lead a life of (   )",
     jp: "徳のある生活を送る",
     jpBlank: "(   )のある生活を送る",
@@ -24317,7 +24317,7 @@ const units = {
   {
     wordNo: 1470,
     word: "virtues",
-    meaning: "長所",
+    meaning: "（人，物の個々の）長所",
     sentence: "the (   ) of organic farming",
     jp: "有機農法の長所",
     jpBlank: "有機農法の(   )",
@@ -24326,7 +24326,7 @@ const units = {
   {
     wordNo: 1470,
     word: "virtue",
-    meaning: "ために",
+    meaning: "（by 〜 of 〜）〜のために",
     sentence: "She became an Australian resident by (   ) of her marriage.",
     jp: "彼女は結婚のためにオーストラリアの住人になった。",
     jpBlank: "彼女は結婚の(   )オーストラリアの住人になった。",
@@ -24335,7 +24335,7 @@ const units = {
   {
     wordNo: 1471,
     word: "aristocracy",
-    meaning: "貴族",
+    meaning: "（通例 the 〜）貴族（階級，社会）",
     sentence: "a pastime of the Polish (   )",
     jp: "ポーランド貴族の娯楽",
     jpBlank: "ポーランド(   )の娯楽",
@@ -24344,7 +24344,7 @@ const units = {
   {
     wordNo: 1472,
     word: "rebel",
-    meaning: "反乱",
+    meaning: "反逆者",
     sentence: "a (   ) army",
     jp: "反乱軍",
     jpBlank: "(   )軍",
@@ -24353,7 +24353,7 @@ const units = {
   {
     wordNo: 1472,
     word: "rebel",
-    meaning: "反抗する",
+    meaning: "（against 〜）（〜に）反逆する，反抗する",
     sentence: "(   ) against my parents",
     jp: "親に反抗する",
     jpBlank: "親に(   )",
@@ -24362,7 +24362,7 @@ const units = {
   {
     wordNo: 1473,
     word: "scheme",
-    meaning: "計画",
+    meaning: "（英）計画",
     sentence: "a clever marketing (   )",
     jp: "巧妙なマーケティング計画",
     jpBlank: "巧妙なマーケティング(   )",
@@ -24380,7 +24380,7 @@ const units = {
   {
     wordNo: 1474,
     word: "convention",
-    meaning: "大会",
+    meaning: "会議，大会",
     sentence: "a (   ) for anime fans",
     jp: "アニメファンの大会",
     jpBlank: "アニメファンの(   )",
@@ -24407,7 +24407,7 @@ const units = {
   {
     wordNo: 1475,
     word: "conference",
-    meaning: "会議",
+    meaning: "（on 〜）（〜に関する）会議",
     sentence: "a five-day (   ) on global warming",
     jp: "地球温暖化に関する5日間の会議",
     jpBlank: "地球温暖化に関する5日間の(   )",
@@ -24416,7 +24416,7 @@ const units = {
   {
     wordNo: 1476,
     word: "consent",
-    meaning: "同意",
+    meaning: "合意",
     sentence: "get married without our parents' (   )",
     jp: "親の同意なしで結婚する",
     jpBlank: "親の(   )なしで結婚する",
@@ -24425,7 +24425,7 @@ const units = {
   {
     wordNo: 1476,
     word: "consent",
-    meaning: "同意する",
+    meaning: "（to 〜）（〜に）合意する",
     sentence: "(   ) to the proposal",
     jp: "その提案に同意する",
     jpBlank: "その提案に(   )",
@@ -24434,7 +24434,7 @@ const units = {
   {
     wordNo: 1477,
     word: "initiative",
-    meaning: "新構想",
+    meaning: "新構想，新計画",
     sentence: "a diplomatic (   ) for the Middle East",
     jp: "中東外交に対する新構想",
     jpBlank: "中東外交に対する(   )",
@@ -24452,7 +24452,7 @@ const units = {
   {
     wordNo: 1478,
     word: "Province",
-    meaning: "州",
+    meaning: "（カナダなどの）州，（中国の）省",
     sentence: "the (   ) of Quebec",
     jp: "カナダのケベック州",
     jpBlank: "カナダのケベック(   )",
@@ -24461,7 +24461,7 @@ const units = {
   {
     wordNo: 1478,
     word: "provinces",
-    meaning: "地方",
+    meaning: "（the -s）地方",
     sentence: "She is touring the (   ).",
     jp: "彼女は地方でコンサートツアーをしている。",
     jpBlank: "彼女は(   )でコンサートツアーをしている。",
@@ -24479,7 +24479,7 @@ const units = {
   {
     wordNo: 1479,
     word: "colony",
-    meaning: "群れ",
+    meaning: "（アリなどの）群落",
     sentence: "a (   ) of ants",
     jp: "アリの群れ",
     jpBlank: "アリの(   )",
@@ -24488,7 +24488,7 @@ const units = {
   {
     wordNo: 1480,
     word: "frontier",
-    meaning: "辺境",
+    meaning: "辺境，（主に英）国境",
     sentence: "a tribe living on the (   )",
     jp: "辺境に暮らす部族",
     jpBlank: "(   )に暮らす部族",
@@ -24497,7 +24497,7 @@ const units = {
   {
     wordNo: 1480,
     word: "frontiers",
-    meaning: "最先端",
+    meaning: "（the -s）最前線",
     sentence: "the (   ) of biology",
     jp: "生物学の最先端",
     jpBlank: "生物学の(   )",
@@ -24515,7 +24515,7 @@ const units = {
   {
     wordNo: 1482,
     word: "tribe",
-    meaning: "部族",
+    meaning: "部族，種族",
     sentence: "a (   ) native to Hokkaido",
     jp: "北海道の先住民である部族",
     jpBlank: "北海道の先住民である(   )",
@@ -24533,7 +24533,7 @@ const units = {
   {
     wordNo: 1484,
     word: "stake",
-    meaning: "利害関係",
+    meaning: "（have a 〜 in 〜）（〜に）利害関係（を持つ）",
     sentence: "have a big (   ) in the success of the project",
     jp: "その計画の成功に大きな利害関係を持っている",
     jpBlank: "その計画の成功に大きな(   )を持っている",
@@ -24542,7 +24542,7 @@ const units = {
   {
     wordNo: 1484,
     word: "stake",
-    meaning: "危険",
+    meaning: "（at 〜）危険",
     sentence: "Five lives are at (   ).",
     jp: "5人の命が危険にさらされている。",
     jpBlank: "5人の命が(   )にさらされている。",
@@ -24551,7 +24551,7 @@ const units = {
   {
     wordNo: 1484,
     word: "stakes",
-    meaning: "賭け金",
+    meaning: "（-s）賭け金，配当金",
     sentence: "play cards for high (   )",
     jp: "高い賭け金でトランプをする",
     jpBlank: "高い(   )でトランプをする",
@@ -24569,7 +24569,7 @@ const units = {
   {
     wordNo: 1485,
     word: "coverage",
-    meaning: "補償",
+    meaning: "（保険の）補償（範囲）",
     sentence: "the accident (   )",
     jp: "保険の事故補償",
     jpBlank: "保険の事故(   )",
@@ -24578,7 +24578,7 @@ const units = {
   {
     wordNo: 1486,
     word: "obligations",
-    meaning: "責務",
+    meaning: "（社会に対する）責務",
     sentence: "fulfill social (   )",
     jp: "社会的責務を果たす",
     jpBlank: "社会的(   )を果たす",
@@ -24587,7 +24587,7 @@ const units = {
   {
     wordNo: 1486,
     word: "obligation",
-    meaning: "義務",
+    meaning: "（個人に対する）恩義",
     sentence: "I have no (   ) to attend his party.",
     jp: "彼のパーティーに行く義務はない。",
     jpBlank: "彼のパーティーに行く(   )はない。",
@@ -24596,7 +24596,7 @@ const units = {
   {
     wordNo: 1487,
     word: "hygiene",
-    meaning: "衛生",
+    meaning: "衛生（状態），衛生学",
     sentence: "the importance of dental (   )",
     jp: "歯科衛生の重要性",
     jpBlank: "歯科(   )の重要性",
@@ -24605,7 +24605,7 @@ const units = {
   {
     wordNo: 1488,
     word: "supervisor",
-    meaning: "監督者",
+    meaning: "（人・活動などの）監督者",
     sentence: "As a (   ), I am in charge of training new employees.",
     jp: "監督者として、私は新入社員の研修を担当しています。",
     jpBlank: "(   )として、私は新入社員の研修を担当しています。",
@@ -24614,7 +24614,7 @@ const units = {
   {
     wordNo: 1489,
     word: "norm",
-    meaning: "普通のこと",
+    meaning: "（the 〜）普通のこと",
     sentence: "Arranged marriages were the (   ) in the past.",
     jp: "お見合い結婚は昔は普通のことだった。",
     jpBlank: "お見合い結婚は昔は(   )だった。",
@@ -24623,7 +24623,7 @@ const units = {
   {
     wordNo: 1489,
     word: "norms",
-    meaning: "規範",
+    meaning: "（-s）規範",
     sentence: "the (   ) of civilized society",
     jp: "文明社会の規範",
     jpBlank: "文明社会の(   )",
@@ -24632,7 +24632,7 @@ const units = {
   {
     wordNo: 1490,
     word: "patent",
-    meaning: "特許",
+    meaning: "特許（権）",
     sentence: "file a (   )",
     jp: "特許を申請する",
     jpBlank: "(   )を申請する",
@@ -24641,7 +24641,7 @@ const units = {
   {
     wordNo: 1490,
     word: "patent",
-    meaning: "特許をとる",
+    meaning: "〜の特許をとる",
     sentence: "(   ) more than 20 inventions",
     jp: "20を超える発明品の特許をとる",
     jpBlank: "20を超える発明品の(   )",
@@ -24650,7 +24650,7 @@ const units = {
   {
     wordNo: 1490,
     word: "patent",
-    meaning: "見えすいた",
+    meaning: "明白な，見えすいた",
     sentence: "a (   ) lie",
     jp: "見えすいたうそ",
     jpBlank: "(   )うそ",
@@ -24659,7 +24659,7 @@ const units = {
   {
     wordNo: 1491,
     word: "primitive",
-    meaning: "原始的な",
+    meaning: "原始的な，未開の",
     sentence: "a (   ) society",
     jp: "原始的な社会",
     jpBlank: "(   )社会",
@@ -24668,7 +24668,7 @@ const units = {
   {
     wordNo: 1492,
     word: "ethnic",
-    meaning: "民族的な",
+    meaning: "民族の，民族的な",
     sentence: "(   ) minorities",
     jp: "民族的な少数派",
     jpBlank: "(   )少数派",
@@ -24695,7 +24695,7 @@ const units = {
   {
     wordNo: 1495,
     word: "entitled",
-    meaning: "権利がある",
+    meaning: "（to 〜）（〜の）権利がある",
     sentence: "She is (   ) to receive a pension.",
     jp: "彼女は年金をもらう権利がある。",
     jpBlank: "彼女は年金をもらう(   )。",
@@ -24704,7 +24704,7 @@ const units = {
   {
     wordNo: 1495,
     word: "entitled",
-    meaning: "という題の",
+    meaning: "〜と題された",
     sentence: "an essay (   ) \"My Future\"",
     jp: "「私の将来」という題の作文",
     jpBlank: "「私の将来」(   )作文",
@@ -24722,7 +24722,7 @@ const units = {
   {
     wordNo: 1496,
     word: "demographic",
-    meaning: "年齢層",
+    meaning: "（一群の人々から成る）年齢層",
     sentence: "the 18-30 (   )",
     jp: "18歳から30歳の年齢層",
     jpBlank: "18歳から30歳の(   )",
@@ -24731,7 +24731,7 @@ const units = {
   {
     wordNo: 1497,
     word: "donate",
-    meaning: "寄付する",
+    meaning: "〜を寄付する",
     sentence: "(   ) ten million yen to my old school",
     jp: "母校に1000万円を寄付する",
     jpBlank: "母校に1000万円を(   )",
@@ -24740,7 +24740,7 @@ const units = {
   {
     wordNo: 1497,
     word: "donate",
-    meaning: "献血する",
+    meaning: "（臓器など）を提供する",
     sentence: "(   ) blood every three months",
     jp: "3か月に一度献血する",
     jpBlank: "3か月に一度(   )",
@@ -24749,7 +24749,7 @@ const units = {
   {
     wordNo: 1498,
     word: "flourished",
-    meaning: "栄えた",
+    meaning: "栄える",
     sentence: "Lisbon (   ) as a trading center.",
     jp: "リスボンは貿易の中心地として栄えた。",
     jpBlank: "リスボンは貿易の中心地として(   )。",
@@ -24758,7 +24758,7 @@ const units = {
   {
     wordNo: 1499,
     word: "conform",
-    meaning: "合わせる",
+    meaning: "（to 〜）（〜に）合わせる",
     sentence: "pressure to (   ) to the group",
     jp: "集団に合わせる重圧",
     jpBlank: "集団に(   )重圧",
@@ -24767,7 +24767,7 @@ const units = {
   {
     wordNo: 1500,
     word: "comply",
-    meaning: "守る",
+    meaning: "（with 〜）（〜に）従う，遵守する",
     sentence: "(   ) with the regulations",
     jp: "その規則を守る",
     jpBlank: "その規則を(   )",
@@ -24778,7 +24778,7 @@ const units = {
   {
     wordNo: 1501,
     word: "legislation",
-    meaning: "法律",
+    meaning: "（集合的に）法律",
     sentence: "new (   ) on the sale of guns",
     jp: "銃販売の新たな法律",
     jpBlank: "銃販売の新たな(   )",
@@ -24787,7 +24787,7 @@ const units = {
   {
     wordNo: 1502,
     word: "testimony",
-    meaning: "証言",
+    meaning: "（法廷などでの）証言",
     sentence: "the witness's (   )",
     jp: "目撃者の証言",
     jpBlank: "目撃者の(   )",
@@ -24796,7 +24796,7 @@ const units = {
   {
     wordNo: 1503,
     word: "jury",
-    meaning: "陪審",
+    meaning: "陪審（員団）",
     sentence: "a trial by (   )",
     jp: "陪審裁判",
     jpBlank: "(   )裁判",
@@ -24823,7 +24823,7 @@ const units = {
   {
     wordNo: 1505,
     word: "enforce",
-    meaning: "施行する",
+    meaning: "〜を施行する",
     sentence: "(   ) the law",
     jp: "その法律を施行する",
     jpBlank: "その法律を(   )",
@@ -24832,7 +24832,7 @@ const units = {
   {
     wordNo: 1505,
     word: "enforce",
-    meaning: "強要する",
+    meaning: "〜を強制する",
     sentence: "(   ) his views on us",
     jp: "私たちに彼の見解を強要する",
     jpBlank: "私たちに彼の見解を(   )",
@@ -24841,7 +24841,7 @@ const units = {
   {
     wordNo: 1506,
     word: "regime",
-    meaning: "政権",
+    meaning: "政権，政治体制",
     sentence: "the Nazi (   ) in Germany",
     jp: "ドイツのナチス政権",
     jpBlank: "ドイツのナチス(   )",
@@ -24850,7 +24850,7 @@ const units = {
   {
     wordNo: 1507,
     word: "bureaucracy",
-    meaning: "官僚制度",
+    meaning: "官僚制度，官僚主義",
     sentence: "the government (   )",
     jp: "政府の官僚制度",
     jpBlank: "政府の(   )",
@@ -24859,7 +24859,7 @@ const units = {
   {
     wordNo: 1507,
     word: "bureaucracy",
-    meaning: "官僚",
+    meaning: "（集合的に）官僚",
     sentence: "government run by the (   )",
     jp: "官僚主導の政治",
     jpBlank: "(   )主導の政治",
@@ -24868,7 +24868,7 @@ const units = {
   {
     wordNo: 1508,
     word: "corruption",
-    meaning: "腐敗",
+    meaning: "腐敗，汚職",
     sentence: "(   ) of politicians",
     jp: "政治家の腐敗",
     jpBlank: "政治家の(   )",
@@ -24877,7 +24877,7 @@ const units = {
   {
     wordNo: 1509,
     word: "tyranny",
-    meaning: "圧政",
+    meaning: "圧政，専制政治",
     sentence: "the (   ) of the government",
     jp: "政府の圧政",
     jpBlank: "政府の(   )",
@@ -24886,7 +24886,7 @@ const units = {
   {
     wordNo: 1509,
     word: "tyranny",
-    meaning: "横暴",
+    meaning: "暴虐（な行為）",
     sentence: "the victim of his father's (   )",
     jp: "彼の父の横暴の犠牲者",
     jpBlank: "彼の父の(   )の犠牲者",
@@ -24895,7 +24895,7 @@ const units = {
   {
     wordNo: 1510,
     word: "sanctions",
-    meaning: "制裁",
+    meaning: "（-s）制裁",
     sentence: "impose (   ) on that country",
     jp: "その国に制裁を加える",
     jpBlank: "その国に(   )を加える",
@@ -24904,7 +24904,7 @@ const units = {
   {
     wordNo: 1510,
     word: "sanction",
-    meaning: "認可",
+    meaning: "（公的な）認可",
     sentence: "without White House (   )",
     jp: "ホワイトハウスの認可を得ないで",
     jpBlank: "ホワイトハウスの(   )を得ないで",
@@ -24913,7 +24913,7 @@ const units = {
   {
     wordNo: 1511,
     word: "candidate",
-    meaning: "候補者",
+    meaning: "（for 〜）（〜の）候補（者），（〜に）なりそうな人［物］",
     sentence: "a (   ) for the Nobel Prize",
     jp: "ノーベル賞の候補者",
     jpBlank: "ノーベル賞の(   )",
@@ -24922,7 +24922,7 @@ const units = {
   {
     wordNo: 1512,
     word: "Senator",
-    meaning: "上院議員",
+    meaning: "（米）上院議員",
     sentence: "(   ) Kennedy",
     jp: "ケネディ上院議員",
     jpBlank: "ケネディ(   )",
@@ -24958,7 +24958,7 @@ const units = {
   {
     wordNo: 1516,
     word: "ally",
-    meaning: "同盟国",
+    meaning: "同盟国，協力者",
     sentence: "an important (   )",
     jp: "重要な同盟国",
     jpBlank: "重要な(   )",
@@ -24967,7 +24967,7 @@ const units = {
   {
     wordNo: 1516,
     word: "ally",
-    meaning: "提携する",
+    meaning: "（with 〜）（〜と）提携する",
     sentence: "(   ) with a Taiwanese company",
     jp: "台湾の企業と提携する",
     jpBlank: "台湾の企業と(   )",
@@ -24976,7 +24976,7 @@ const units = {
   {
     wordNo: 1517,
     word: "reign",
-    meaning: "統治",
+    meaning: "（君主などの）統治（期間）",
     sentence: "under the (   ) of Queen Elizabeth II",
     jp: "エリザベス2世女王の統治の下で",
     jpBlank: "エリザベス2世女王の(   )の下で",
@@ -24985,7 +24985,7 @@ const units = {
   {
     wordNo: 1517,
     word: "reigned",
-    meaning: "統治した",
+    meaning: "君臨する",
     sentence: "Elizabeth II (   ) over the U.K. from 1952 to 2022.",
     jp: "エリザベス2世は1952年から2022年までイギリスを統治した。",
     jpBlank: "エリザベス2世は1952年から2022年までイギリスを(   )。",
@@ -24994,7 +24994,7 @@ const units = {
   {
     wordNo: 1518,
     word: "Federal",
-    meaning: "連邦",
+    meaning: "連邦の",
     sentence: "the (   ) Bureau of Investigation",
     jp: "米国連邦捜査局",
     jpBlank: "米国(   )捜査局",
@@ -25003,7 +25003,7 @@ const units = {
   {
     wordNo: 1519,
     word: "Communist",
-    meaning: "共産",
+    meaning: "共産主義（者）の",
     sentence: "the Chinese (   ) Party",
     jp: "中国共産党",
     jpBlank: "中国(   )党",
@@ -25021,7 +25021,7 @@ const units = {
   {
     wordNo: 1520,
     word: "municipal",
-    meaning: "市営",
+    meaning: "市（営）の，地方自治の",
     sentence: "a (   ) parking lot",
     jp: "市営駐車場",
     jpBlank: "(   )駐車場",
@@ -25030,7 +25030,7 @@ const units = {
   {
     wordNo: 1521,
     word: "estate",
-    meaning: "産",
+    meaning: "（全）財産",
     sentence: "real (   )",
     jp: "不動産",
     jpBlank: "不動(   )",
@@ -25039,7 +25039,7 @@ const units = {
   {
     wordNo: 1521,
     word: "estate",
-    meaning: "屋敷",
+    meaning: "地所",
     sentence: "own a large (   )",
     jp: "広大な屋敷を所有している",
     jpBlank: "広大な(   )を所有している",
@@ -25048,7 +25048,7 @@ const units = {
   {
     wordNo: 1522,
     word: "asset",
-    meaning: "財産",
+    meaning: "財産，資産",
     sentence: "She is a great (   ) to the company.",
     jp: "彼女は会社にとって大きな財産だ。",
     jpBlank: "彼女は会社にとって大きな(   )だ。",
@@ -25057,7 +25057,7 @@ const units = {
   {
     wordNo: 1523,
     word: "revenues",
-    meaning: "税収",
+    meaning: "（国などの）歳入，（事業などの）収益",
     sentence: "an increase in tax (   )",
     jp: "税収の増加",
     jpBlank: "(   )の増加",
@@ -25066,7 +25066,7 @@ const units = {
   {
     wordNo: 1524,
     word: "deficit",
-    meaning: "赤字",
+    meaning: "（会社，国の）赤字",
     sentence: "the USA trade (   ) with Japan",
     jp: "アメリカの対日貿易赤字",
     jpBlank: "アメリカの対日貿易(   )",
@@ -25075,7 +25075,7 @@ const units = {
   {
     wordNo: 1525,
     word: "commerce",
-    meaning: "商",
+    meaning: "商業",
     sentence: "(   ) and industry",
     jp: "商工業",
     jpBlank: "(   )工業",
@@ -25093,7 +25093,7 @@ const units = {
   {
     wordNo: 1526,
     word: "output",
-    meaning: "出力",
+    meaning: "（エンジン，発電機などの）出力",
     sentence: "an (   ) of 100 kilowatts",
     jp: "100キロワットの出力",
     jpBlank: "100キロワットの(   )",
@@ -25120,7 +25120,7 @@ const units = {
   {
     wordNo: 1529,
     word: "bankrupt",
-    meaning: "倒産する",
+    meaning: "倒産した，破産した",
     sentence: "go (   ) owing one billion yen",
     jp: "10億円の負債を抱えて倒産する",
     jpBlank: "10億円の負債を抱えて(   )",
@@ -25129,7 +25129,7 @@ const units = {
   {
     wordNo: 1530,
     word: "monetary",
-    meaning: "貨幣",
+    meaning: "貨幣の",
     sentence: "the (   ) system",
     jp: "貨幣制度",
     jpBlank: "(   )制度",
@@ -25147,7 +25147,7 @@ const units = {
   {
     wordNo: 1531,
     word: "corporation",
-    meaning: "企業",
+    meaning: "企業，法人",
     sentence: "a (   ) with 2,000 employees",
     jp: "従業員2000人を抱える企業",
     jpBlank: "従業員2000人を抱える(   )",
@@ -25165,7 +25165,7 @@ const units = {
   {
     wordNo: 1532,
     word: "enterprise",
-    meaning: "事業",
+    meaning: "（冒険的な）事業",
     sentence: "a joint (   ) between Japanese and Thai companies",
     jp: "日本とタイの会社の共同事業",
     jpBlank: "日本とタイの会社の共同(   )",
@@ -25174,7 +25174,7 @@ const units = {
   {
     wordNo: 1533,
     word: "venture",
-    meaning: "事業",
+    meaning: "（ベンチャー）事業",
     sentence: "embark on a joint (   )",
     jp: "合弁事業に乗り出す",
     jpBlank: "合弁(   )に乗り出す",
@@ -25183,7 +25183,7 @@ const units = {
   {
     wordNo: 1533,
     word: "venture",
-    meaning: "踏みこむ",
+    meaning: "危険を冒して行く",
     sentence: "(   ) into the unknown",
     jp: "未知の世界へ踏みこむ",
     jpBlank: "未知の世界へ(   )",
@@ -25192,7 +25192,7 @@ const units = {
   {
     wordNo: 1534,
     word: "Headquarters",
-    meaning: "本部",
+    meaning: "本社，本部",
     sentence: "the United Nations (   )",
     jp: "国連本部",
     jpBlank: "国連(   )",
@@ -25201,7 +25201,7 @@ const units = {
   {
     wordNo: 1535,
     word: "personnel",
-    meaning: "職員",
+    meaning: "（官庁，会社などの）全職員",
     sentence: "medical (   )",
     jp: "医療関係職員",
     jpBlank: "医療関係(   )",
@@ -25228,7 +25228,7 @@ const units = {
   {
     wordNo: 1537,
     word: "predecessor",
-    meaning: "前任者",
+    meaning: "前任者，以前あったもの",
     sentence: "my (   ) as manager",
     jp: "私の前の支配人としての前任者",
     jpBlank: "私の前の支配人としての(   )",
@@ -25237,7 +25237,7 @@ const units = {
   {
     wordNo: 1538,
     word: "toil",
-    meaning: "骨折って働く",
+    meaning: "（長時間）骨折って働く",
     sentence: "(   ) in the fields",
     jp: "畑で骨折って働く",
     jpBlank: "畑で(   )",
@@ -25246,7 +25246,7 @@ const units = {
   {
     wordNo: 1538,
     word: "toil",
-    meaning: "働きづくめの",
+    meaning: "骨の折れる仕事",
     sentence: "a life of (   )",
     jp: "働きづくめの人生",
     jpBlank: "(   )人生",
@@ -25255,7 +25255,7 @@ const units = {
   {
     wordNo: 1539,
     word: "undertake",
-    meaning: "引き受ける",
+    meaning: "（仕事など）を引き受ける，始める",
     sentence: "(   ) a big project",
     jp: "大きな事業を引き受ける",
     jpBlank: "大きな事業を(   )",
@@ -25264,7 +25264,7 @@ const units = {
   {
     wordNo: 1540,
     word: "merged",
-    meaning: "合併した",
+    meaning: "合併する",
     sentence: "The two departments have (   ).",
     jp: "その2つの部署が合併した。",
     jpBlank: "その2つの部署が(   )。",
@@ -25273,7 +25273,7 @@ const units = {
   {
     wordNo: 1540,
     word: "merge",
-    meaning: "合併させる",
+    meaning: "〜を合併させる",
     sentence: "(   ) one company with another",
     jp: "ある会社をほかの会社と合併させる",
     jpBlank: "ある会社をほかの会社と(   )",
@@ -25282,7 +25282,7 @@ const units = {
   {
     wordNo: 1541,
     word: "comprises",
-    meaning: "から成っている",
+    meaning: "〜から成る",
     sentence: "The USA (   ) 50 states.",
     jp: "アメリカは50の州から成っている。",
     jpBlank: "アメリカは50の州(   )。",
@@ -25291,7 +25291,7 @@ const units = {
   {
     wordNo: 1541,
     word: "comprise",
-    meaning: "占めている",
+    meaning: "（割合）を占める",
     sentence: "Men still (   ) the majority of smokers.",
     jp: "男性はいまだに喫煙者の大半を占めている。",
     jpBlank: "男性はいまだに喫煙者の大半を(   )。",
@@ -25300,7 +25300,7 @@ const units = {
   {
     wordNo: 1542,
     word: "components",
-    meaning: "部品",
+    meaning: "構成要素，成分，（車などの）部品",
     sentence: "aircraft engine (   )",
     jp: "飛行機のエンジン部品",
     jpBlank: "飛行機のエンジン(   )",
@@ -25327,7 +25327,7 @@ const units = {
   {
     wordNo: 1544,
     word: "prototype",
-    meaning: "原型",
+    meaning: "（of［for］〜）（〜の）原型",
     sentence: "a (   ) of the device",
     jp: "その装置の原型",
     jpBlank: "その装置の(   )",
@@ -25345,7 +25345,7 @@ const units = {
   {
     wordNo: 1544,
     word: "prototype",
-    meaning: "典型的な",
+    meaning: "典型",
     sentence: "He is the very (   ) of a politician.",
     jp: "彼はまさに典型的な政治家だ。",
     jpBlank: "彼はまさに(   )政治家だ。",
@@ -25354,7 +25354,7 @@ const units = {
   {
     wordNo: 1545,
     word: "dimensions",
-    meaning: "側面",
+    meaning: "（問題などの）側面，要因，次元",
     sentence: "the political (   ) of the meeting",
     jp: "その会議の政治的な側面",
     jpBlank: "その会議の政治的な(   )",
@@ -25363,7 +25363,7 @@ const units = {
   {
     wordNo: 1545,
     word: "dimensions",
-    meaning: "寸法",
+    meaning: "（-s）寸法，大きさ",
     sentence: "the (   ) of the table",
     jp: "テーブルの寸法",
     jpBlank: "テーブルの(   )",
@@ -25372,7 +25372,7 @@ const units = {
   {
     wordNo: 1546,
     word: "margins",
-    meaning: "余白",
+    meaning: "余白，欄外",
     sentence: "write in the (   )",
     jp: "余白に書き込む",
     jpBlank: "(   )に書き込む",
@@ -25381,7 +25381,7 @@ const units = {
   {
     wordNo: 1546,
     word: "margin",
-    meaning: "差",
+    meaning: "（票などの）差",
     sentence: "win by a narrow (   )",
     jp: "僅差という小さな差で勝つ",
     jpBlank: "僅差という小さな(   )で勝つ",
@@ -25399,7 +25399,7 @@ const units = {
   {
     wordNo: 1547,
     word: "excels",
-    meaning: "優れている",
+    meaning: "（in［at］〜）（〜において）優れている",
     sentence: "Jim (   ) at tennis.",
     jp: "ジムはテニスが優れている。",
     jpBlank: "ジムはテニスが(   )。",
@@ -25408,7 +25408,7 @@ const units = {
   {
     wordNo: 1548,
     word: "contradict",
-    meaning: "矛盾している",
+    meaning: "〜と矛盾する",
     sentence: "The two statements (   ) each other.",
     jp: "その2つの供述は互いに矛盾している。",
     jpBlank: "その2つの供述は互いに(   )。",
@@ -25417,7 +25417,7 @@ const units = {
   {
     wordNo: 1548,
     word: "contradicted",
-    meaning: "反論される",
+    meaning: "〜に反論する",
     sentence: "Ted hates to be (   ).",
     jp: "テッドは反論されるのが嫌いだ。",
     jpBlank: "テッドは(   )のが嫌いだ。",
@@ -25426,7 +25426,7 @@ const units = {
   {
     wordNo: 1549,
     word: "consensus",
-    meaning: "合意",
+    meaning: "（意見や証言などの）合意，総意",
     sentence: "reach a (   )",
     jp: "合意に達する",
     jpBlank: "(   )に達する",
@@ -25435,7 +25435,7 @@ const units = {
   {
     wordNo: 1550,
     word: "converse",
-    meaning: "逆",
+    meaning: "正反対",
     sentence: "The (   ) is also true.",
     jp: "逆もまた真なり。",
     jpBlank: "(   )もまた真なり。",
@@ -25444,7 +25444,7 @@ const units = {
   {
     wordNo: 1550,
     word: "converse",
-    meaning: "逆の",
+    meaning: "正反対の",
     sentence: "the (   ) point of view",
     jp: "逆の見方",
     jpBlank: "(   )見方",
@@ -25453,7 +25453,7 @@ const units = {
   {
     wordNo: 1550,
     word: "converse",
-    meaning: "会話する",
+    meaning: "（with 〜）（〜と）会話する",
     sentence: "(   ) with a Spanish person",
     jp: "スペイン人と会話する",
     jpBlank: "スペイン人と(   )",
@@ -25480,7 +25480,7 @@ const units = {
   {
     wordNo: 1552,
     word: "equivalent",
-    meaning: "相当するもの",
+    meaning: "同等のもの",
     sentence: "What is the English (   ) of \"wakame\"?",
     jp: "英語では「ワカメ」に相当するものは何ですか。",
     jpBlank: "英語では「ワカメ」に(   )は何ですか。",
@@ -25489,7 +25489,7 @@ const units = {
   {
     wordNo: 1553,
     word: "compatible",
-    meaning: "適合しない",
+    meaning: "（with 〜）（〜と）適合する，互換性がある",
     sentence: "His blood type is not (   ) with hers.",
     jp: "彼の血液型は彼女の血液型と適合しない。",
     jpBlank: "彼の血液型は彼女の血液型と(   )。",
@@ -25498,7 +25498,7 @@ const units = {
   {
     wordNo: 1554,
     word: "identical",
-    meaning: "うり二つの",
+    meaning: "同一の，うり二つの",
     sentence: "(   ) twins",
     jp: "うり二つの双子",
     jpBlank: "(   )双子",
@@ -25507,7 +25507,7 @@ const units = {
   {
     wordNo: 1555,
     word: "correspond",
-    meaning: "一致していない",
+    meaning: "（to［with］〜）（〜と）一致する",
     sentence: "The letters of the alphabet do not (   ) exactly to their sounds.",
     jp: "アルファベットの文字は厳密には音に一致していない。",
     jpBlank: "アルファベットの文字は厳密には音に(   )。",
@@ -25516,7 +25516,7 @@ const units = {
   {
     wordNo: 1555,
     word: "correspond",
-    meaning: "やりとりする",
+    meaning: "（with 〜）（〜と）（メールや手紙で）やりとりをする",
     sentence: "(   ) with her by email",
     jp: "彼女とEメールでやりとりする",
     jpBlank: "彼女とEメールで(   )",
@@ -25525,7 +25525,7 @@ const units = {
   {
     wordNo: 1556,
     word: "random",
-    meaning: "無作為な",
+    meaning: "無作為の，でたらめの",
     sentence: "a (   ) choice",
     jp: "無作為な選択",
     jpBlank: "(   )選択",
@@ -25543,7 +25543,7 @@ const units = {
   {
     wordNo: 1558,
     word: "assaults",
-    meaning: "暴行する",
+    meaning: "襲撃，暴行",
     sentence: "make (   ) on station staff",
     jp: "駅員たちに対して暴行する",
     jpBlank: "駅員たちに対して(   )",
@@ -25552,7 +25552,7 @@ const units = {
   {
     wordNo: 1559,
     word: "troops",
-    meaning: "軍",
+    meaning: "（-s）軍隊",
     sentence: "send (   ) to the disaster-affected area",
     jp: "被災地に軍を派遣する",
     jpBlank: "被災地に(   )を派遣する",
@@ -25561,7 +25561,7 @@ const units = {
   {
     wordNo: 1560,
     word: "shield",
-    meaning: "盾",
+    meaning: "（against 〜）（〜に対する）盾，防御物",
     sentence: "The ozone layer forms a (   ) against harmful solar rays.",
     jp: "オゾン層は有害な太陽光線を遮蔽する盾を形成する。",
     jpBlank: "オゾン層は有害な太陽光線を遮蔽する(   )を形成する。",
@@ -25579,7 +25579,7 @@ const units = {
   {
     wordNo: 1561,
     word: "torture",
-    meaning: "辛い",
+    meaning: "辛いこと",
     sentence: "This job is mental (   ).",
     jp: "この仕事は精神的に辛い。",
     jpBlank: "この仕事は精神的に(   )。",
@@ -25588,7 +25588,7 @@ const units = {
   {
     wordNo: 1561,
     word: "torture",
-    meaning: "拷問する",
+    meaning: "〜を拷問にかける",
     sentence: "(   ) an enemy with water",
     jp: "敵を水責めにして拷問する",
     jpBlank: "敵を水責めにして(   )",
@@ -25597,7 +25597,7 @@ const units = {
   {
     wordNo: 1562,
     word: "dispute",
-    meaning: "紛争",
+    meaning: "論争，紛争",
     sentence: "settle the border (   )",
     jp: "国境問題の紛争を解決する",
     jpBlank: "国境問題の(   )を解決する",
@@ -25606,7 +25606,7 @@ const units = {
   {
     wordNo: 1562,
     word: "dispute",
-    meaning: "異議を唱える",
+    meaning: "〜に異議を唱える",
     sentence: "(   ) the election results",
     jp: "選挙結果に異議を唱える",
     jpBlank: "選挙結果に(   )",
@@ -25624,7 +25624,7 @@ const units = {
   {
     wordNo: 1563,
     word: "combat",
-    meaning: "戦う",
+    meaning: "〜と戦う",
     sentence: "(   ) crime",
     jp: "犯罪と戦う",
     jpBlank: "犯罪と(   )",
@@ -25642,7 +25642,7 @@ const units = {
   {
     wordNo: 1565,
     word: "quarrel",
-    meaning: "口論する",
+    meaning: "（with 〜）（〜と）口論する",
     sentence: "(   ) with a neighbor",
     jp: "近所の人と口論する",
     jpBlank: "近所の人と(   )",
@@ -25660,7 +25660,7 @@ const units = {
   {
     wordNo: 1566,
     word: "contend",
-    meaning: "戦わ",
+    meaning: "（with 〜）（〜と）戦う",
     sentence: "have to (   ) with difficulties",
     jp: "困難と戦わなくてはならない",
     jpBlank: "困難と(   )なくてはならない",
@@ -25669,7 +25669,7 @@ const units = {
   {
     wordNo: 1566,
     word: "contend",
-    meaning: "主張する",
+    meaning: "（that SV）（〜と）（強く）主張する",
     sentence: "(   ) that she is innocent",
     jp: "彼女は無実だと主張する",
     jpBlank: "彼女は無実だと(   )",
@@ -25678,7 +25678,7 @@ const units = {
   {
     wordNo: 1567,
     word: "slaughtered",
-    meaning: "殺されている",
+    meaning: "〜を虐殺する，（食用肉に）殺す",
     sentence: "Thousands of seals are (   ) there every year.",
     jp: "そこでは毎年何千頭ものアザラシが殺されている。",
     jpBlank: "そこでは毎年何千頭ものアザラシが(   )。",
@@ -25687,7 +25687,7 @@ const units = {
   {
     wordNo: 1568,
     word: "suppress",
-    meaning: "鎮圧する",
+    meaning: "（反乱，暴動）を鎮圧する",
     sentence: "(   ) a rebellion",
     jp: "反乱を鎮圧する",
     jpBlank: "反乱を(   )",
@@ -25696,7 +25696,7 @@ const units = {
   {
     wordNo: 1568,
     word: "suppress",
-    meaning: "抑える",
+    meaning: "（笑い，怒り）を抑える",
     sentence: "(   ) my anger",
     jp: "怒りを抑える",
     jpBlank: "怒りを(   )",
@@ -25705,7 +25705,7 @@ const units = {
   {
     wordNo: 1569,
     word: "surrender",
-    meaning: "降伏する",
+    meaning: "（to 〜）（〜に）降伏する",
     sentence: "(   ) to the enemy",
     jp: "敵に降伏する",
     jpBlank: "敵に(   )",
@@ -25714,7 +25714,7 @@ const units = {
   {
     wordNo: 1569,
     word: "surrender",
-    meaning: "明け渡す",
+    meaning: "〜を引き渡す",
     sentence: "(   ) our castle to the enemy",
     jp: "敵に城を明け渡す",
     jpBlank: "敵に城を(   )",
@@ -25723,7 +25723,7 @@ const units = {
   {
     wordNo: 1570,
     word: "hostile",
-    meaning: "敵対的だ",
+    meaning: "敵意のある",
     sentence: "She is (   ) to me.",
     jp: "彼女は私に対して敵対的だ。",
     jpBlank: "彼女は私に対して(   )。",
@@ -25741,7 +25741,7 @@ const units = {
   {
     wordNo: 1570,
     word: "hostile",
-    meaning: "厳しい",
+    meaning: "（環境などが）厳しい",
     sentence: "the (   ) environment of space",
     jp: "宇宙の厳しい環境",
     jpBlank: "宇宙の(   )環境",
@@ -25750,7 +25750,7 @@ const units = {
   {
     wordNo: 1571,
     word: "wreck",
-    meaning: "残骸",
+    meaning: "（乗り物，家の）残骸",
     sentence: "the (   ) of the Titanic",
     jp: "タイタニック号の残骸",
     jpBlank: "タイタニック号の(   )",
@@ -25759,7 +25759,7 @@ const units = {
   {
     wordNo: 1571,
     word: "wreck",
-    meaning: "参った人",
+    meaning: "（健康を損ね）ボロボロの人",
     sentence: "a nervous (   )",
     jp: "神経の参った人",
     jpBlank: "神経の(   )",
@@ -25768,7 +25768,7 @@ const units = {
   {
     wordNo: 1572,
     word: "toll",
-    meaning: "死亡者数",
+    meaning: "犠牲［死傷］者（数），被害",
     sentence: "the death (   ) from the earthquake",
     jp: "その地震の死亡者数",
     jpBlank: "その地震の(   )",
@@ -25777,7 +25777,7 @@ const units = {
   {
     wordNo: 1572,
     word: "toll",
-    meaning: "通行料",
+    meaning: "（高速道路などの）通行料",
     sentence: "pay a (   ) to use the expressway",
     jp: "高速道路を使うために通行料を払う",
     jpBlank: "高速道路を使うために(   )を払う",
@@ -25795,7 +25795,7 @@ const units = {
   {
     wordNo: 1573,
     word: "disrupt",
-    meaning: "乱す",
+    meaning: "（活動の進行など）をかき乱す",
     sentence: "(   ) the train schedule",
     jp: "鉄道のダイヤを乱す",
     jpBlank: "鉄道のダイヤを(   )",
@@ -25804,7 +25804,7 @@ const units = {
   {
     wordNo: 1574,
     word: "interfered",
-    meaning: "邪魔になった",
+    meaning: "（with 〜）（〜を）邪魔する，干渉する",
     sentence: "The music (   ) with my studies.",
     jp: "その音楽は私の勉強の邪魔になった。",
     jpBlank: "その音楽は私の勉強の(   )。",
@@ -25813,7 +25813,7 @@ const units = {
   {
     wordNo: 1575,
     word: "confronted",
-    meaning: "直面した",
+    meaning: "（困難などが人）に立ちはだかる",
     sentence: "We were (   ) with hardships.",
     jp: "私たちは試練に直面した。",
     jpBlank: "私たちは試練に(   )。",
@@ -25822,7 +25822,7 @@ const units = {
   {
     wordNo: 1575,
     word: "confronted",
-    meaning: "直面した",
+    meaning: "（人が困難など）に直面する，立ち向かう",
     sentence: "We (   ) the problems.",
     jp: "私たちはその問題に直面した。",
     jpBlank: "私たちはその問題に(   )。",
@@ -25831,7 +25831,7 @@ const units = {
   {
     wordNo: 1576,
     word: "exploded",
-    meaning: "爆発した",
+    meaning: "爆発する",
     sentence: "A bomb (   ) in the warehouse.",
     jp: "倉庫で爆弾が爆発した。",
     jpBlank: "倉庫で爆弾が(   )。",
@@ -25840,7 +25840,7 @@ const units = {
   {
     wordNo: 1576,
     word: "exploded",
-    meaning: "爆発的に増えた",
+    meaning: "爆発的に増加する",
     sentence: "This town's population (   ).",
     jp: "この都市の人口は爆発的に増えた。",
     jpBlank: "この都市の人口は(   )。",
@@ -25849,7 +25849,7 @@ const units = {
   {
     wordNo: 1577,
     word: "collided",
-    meaning: "衝突した",
+    meaning: "（with 〜）（〜と）衝突する",
     sentence: "A bus (   ) head-on with a truck.",
     jp: "バスがトラックと正面衝突した。",
     jpBlank: "バスがトラックと正面(   )。",
@@ -25867,7 +25867,7 @@ const units = {
   {
     wordNo: 1579,
     word: "infant",
-    meaning: "幼児",
+    meaning: "（主に歩く前の）幼児",
     sentence: "a breast-fed (   )",
     jp: "母乳で育てられた幼児",
     jpBlank: "母乳で育てられた(   )",
@@ -25876,7 +25876,7 @@ const units = {
   {
     wordNo: 1579,
     word: "infant",
-    meaning: "幼児",
+    meaning: "（主に歩く前の）幼児",
     sentence: "a bottle-fed (   )",
     jp: "ミルクで育てられた幼児",
     jpBlank: "ミルクで育てられた(   )",
@@ -25894,7 +25894,7 @@ const units = {
   {
     wordNo: 1581,
     word: "heir",
-    meaning: "継承者",
+    meaning: "相続人，後継者",
     sentence: "the (   ) to the throne",
     jp: "王位の継承者",
     jpBlank: "王位の(   )",
@@ -25912,7 +25912,7 @@ const units = {
   {
     wordNo: 1582,
     word: "folk",
-    meaning: "民間",
+    meaning: "民間（起源）の",
     sentence: "(   ) medicine",
     jp: "民間療法",
     jpBlank: "(   )療法",
@@ -25921,7 +25921,7 @@ const units = {
   {
     wordNo: 1583,
     word: "peers",
-    meaning: "同等の者",
+    meaning: "（-s）同等の人，同輩",
     sentence: "It is easy to relax among your (   ).",
     jp: "同等の者同士で集まると気が楽だ。",
     jpBlank: "(   )同士で集まると気が楽だ。",
@@ -25930,7 +25930,7 @@ const units = {
   {
     wordNo: 1583,
     word: "peer",
-    meaning: "目を凝らす",
+    meaning: "（よく見えなくて）じっと見る",
     sentence: "(   ) into the darkness",
     jp: "暗闇に目を凝らす",
     jpBlank: "暗闇に(   )",
@@ -25939,7 +25939,7 @@ const units = {
   {
     wordNo: 1584,
     word: "recipient",
-    meaning: "受給者",
+    meaning: "受け取る人，被移植者",
     sentence: "a welfare (   )",
     jp: "生活保護受給者",
     jpBlank: "生活保護(   )",
@@ -25948,7 +25948,7 @@ const units = {
   {
     wordNo: 1585,
     word: "navigate",
-    meaning: "進路を決める",
+    meaning: "（旅などで）進路を決める",
     sentence: "(   ) by the stars",
     jp: "星によって進路を決める",
     jpBlank: "星によって(   )",
@@ -25957,7 +25957,7 @@ const units = {
   {
     wordNo: 1585,
     word: "navigate",
-    meaning: "航行する",
+    meaning: "〜を克服して進む，〜を航行する",
     sentence: "(   ) the Pacific Ocean",
     jp: "太平洋を航行する",
     jpBlank: "太平洋を(   )",
@@ -25975,7 +25975,7 @@ const units = {
   {
     wordNo: 1587,
     word: "retreated",
-    meaning: "退いた",
+    meaning: "退く",
     sentence: "When he saw me, he (   ) into the room.",
     jp: "彼は私を見ると部屋の中に退いた。",
     jpBlank: "彼は私を見ると部屋の中に(   )。",
@@ -25984,7 +25984,7 @@ const units = {
   {
     wordNo: 1587,
     word: "retreat",
-    meaning: "撤退",
+    meaning: "撤退，退却",
     sentence: "Napoleon's (   ) from Moscow",
     jp: "ナポレオンのモスクワからの撤退",
     jpBlank: "ナポレオンのモスクワからの(   )",
@@ -25993,7 +25993,7 @@ const units = {
   {
     wordNo: 1588,
     word: "crawl",
-    meaning: "這うように入る",
+    meaning: "這って進む，（渋滞などで）這うように進む",
     sentence: "(   ) into bed at four in the morning",
     jp: "朝4時にベッドに這うように入る",
     jpBlank: "朝4時にベッドに(   )",
@@ -26002,7 +26002,7 @@ const units = {
   {
     wordNo: 1589,
     word: "hover",
-    meaning: "空中にとどまる",
+    meaning: "（鳥などが）空中にとどまる",
     sentence: "Helicopters can (   ).",
     jp: "ヘリコプターは空中にとどまることができる。",
     jpBlank: "ヘリコプターは(   )ことができる。",
@@ -26011,7 +26011,7 @@ const units = {
   {
     wordNo: 1589,
     word: "hover",
-    meaning: "さまよう",
+    meaning: "うろつく，さまよう",
     sentence: "(   ) between life and death",
     jp: "生死の境をさまよう",
     jpBlank: "生死の境を(   )",
@@ -26029,7 +26029,7 @@ const units = {
   {
     wordNo: 1591,
     word: "alter",
-    meaning: "変わる",
+    meaning: "〜を変える",
     sentence: "This does not (   ) the fact.",
     jp: "これによって事実が変わるわけではない。",
     jpBlank: "これによって事実が(   )わけではない。",
@@ -26038,7 +26038,7 @@ const units = {
   {
     wordNo: 1592,
     word: "convert",
-    meaning: "転換する",
+    meaning: "（A into B）（A）を（Bに）転換する",
     sentence: "(   ) the basement into an office",
     jp: "地下室を事務所に転換する",
     jpBlank: "地下室を事務所に(   )",
@@ -26047,7 +26047,7 @@ const units = {
   {
     wordNo: 1592,
     word: "converted",
-    meaning: "改宗させられる",
+    meaning: "〜を改宗させる",
     sentence: "be (   ) to Christianity",
     jp: "キリスト教へ改宗させられる",
     jpBlank: "キリスト教へ(   )",
@@ -26056,7 +26056,7 @@ const units = {
   {
     wordNo: 1593,
     word: "overtake",
-    meaning: "追い越す",
+    meaning: "〜を追い越す",
     sentence: "(   ) the truck ahead of us",
     jp: "前のトラックを追い越す",
     jpBlank: "前のトラックを(   )",
@@ -26065,7 +26065,7 @@ const units = {
   {
     wordNo: 1594,
     word: "dispatch",
-    meaning: "派遣する",
+    meaning: "（使者・軍隊など）を派遣する，（物資など）を送る",
     sentence: "(   ) troops to the border",
     jp: "国境に軍隊を派遣する",
     jpBlank: "国境に軍隊を(   )",
@@ -26074,7 +26074,7 @@ const units = {
   {
     wordNo: 1595,
     word: "shrunk",
-    meaning: "縮んだ",
+    meaning: "縮む",
     sentence: "This shirt has (   ).",
     jp: "このシャツは縮んだ。",
     jpBlank: "このシャツは(   )。",
@@ -26083,7 +26083,7 @@ const units = {
   {
     wordNo: 1595,
     word: "shrinking",
-    meaning: "低下している",
+    meaning: "（数量が）減る",
     sentence: "the (   ) birthrate",
     jp: "低下している出生率",
     jpBlank: "(   )出生率",
@@ -26092,7 +26092,7 @@ const units = {
   {
     wordNo: 1595,
     word: "shrink",
-    meaning: "減少させる",
+    meaning: "〜を縮ませる，減らす",
     sentence: "(   ) the deficit",
     jp: "赤字を減少させる",
     jpBlank: "赤字を(   )",
@@ -26101,7 +26101,7 @@ const units = {
   {
     wordNo: 1596,
     word: "withered",
-    meaning: "しおれた",
+    meaning: "しおれる，しぼむ",
     sentence: "The flower (   ) in the heat.",
     jp: "暑さで花がしおれた。",
     jpBlank: "暑さで花が(   )。",
@@ -26110,7 +26110,7 @@ const units = {
   {
     wordNo: 1597,
     word: "descend",
-    meaning: "下降",
+    meaning: "降下する",
     sentence: "Our plane started to (   ).",
     jp: "飛行機が下降を開始した。",
     jpBlank: "飛行機が(   )を開始した。",
@@ -26119,7 +26119,7 @@ const units = {
   {
     wordNo: 1598,
     word: "accelerate",
-    meaning: "早める",
+    meaning: "〜を加速する",
     sentence: "(   ) the aging process",
     jp: "老化を早める",
     jpBlank: "老化を(   )",
@@ -26128,7 +26128,7 @@ const units = {
   {
     wordNo: 1599,
     word: "fluctuating",
-    meaning: "変動している",
+    meaning: "（数値，物価が）変動する",
     sentence: "Stock prices are (   ) wildly.",
     jp: "株価は乱高下している（激しく変動している）。",
     jpBlank: "株価は乱高下している（激しく(   )）。",
@@ -26137,7 +26137,7 @@ const units = {
   {
     wordNo: 1600,
     word: "distort",
-    meaning: "歪める",
+    meaning: "〜を歪める",
     sentence: "(   ) a historical fact",
     jp: "史実を歪める",
     jpBlank: "史実を(   )",
@@ -26148,7 +26148,7 @@ const units = {
   {
     wordNo: 1601,
     word: "cracked",
-    meaning: "ひび割れていた",
+    meaning: "割れる，砕ける",
     sentence: "The wall (   ) in several places.",
     jp: "壁はいくつかの場所でひび割れていた。",
     jpBlank: "壁はいくつかの場所で(   )。",
@@ -26157,7 +26157,7 @@ const units = {
   {
     wordNo: 1601,
     word: "cracked",
-    meaning: "鳴り響いた",
+    meaning: "（パシッと）音を出す",
     sentence: "A shot (   ) across the ridge.",
     jp: "1発の銃声が尾根に鳴り響いた。",
     jpBlank: "1発の銃声が尾根に(   )。",
@@ -26166,7 +26166,7 @@ const units = {
   {
     wordNo: 1601,
     word: "crack",
-    meaning: "割って",
+    meaning: "〜を割る，砕く",
     sentence: "(   ) two eggs into the frying pan",
     jp: "2つの卵を割ってフライパンに入れる",
     jpBlank: "2つの卵を(   )フライパンに入れる",
@@ -26175,7 +26175,7 @@ const units = {
   {
     wordNo: 1601,
     word: "cracks",
-    meaning: "ひび",
+    meaning: "割れ目",
     sentence: "(   ) in a cup",
     jp: "カップのひび",
     jpBlank: "カップの(   )",
@@ -26184,7 +26184,7 @@ const units = {
   {
     wordNo: 1602,
     word: "transitions",
-    meaning: "移り変わり",
+    meaning: "移り変わり，推移",
     sentence: "seasonal (   )",
     jp: "季節の移り変わり",
     jpBlank: "季節の(   )",
@@ -26193,7 +26193,7 @@ const units = {
   {
     wordNo: 1603,
     word: "game-changer",
-    meaning: "革命的なもの",
+    meaning: "革命的なこと［人・物］",
     sentence: "This new marketing approach will be a (   ).",
     jp: "この新しいマーケティング手法は革命的なものになるだろう。",
     jpBlank: "この新しいマーケティング手法は(   )になるだろう。",
@@ -26202,7 +26202,7 @@ const units = {
   {
     wordNo: 1604,
     word: "reinforce",
-    meaning: "補強する",
+    meaning: "〜を補強する",
     sentence: "(   ) the elbows of a jacket with patches",
     jp: "当て布で上着のひじを補強する",
     jpBlank: "当て布で上着のひじを(   )",
@@ -26211,7 +26211,7 @@ const units = {
   {
     wordNo: 1605,
     word: "foster",
-    meaning: "育てる",
+    meaning: "（才能など）を育成する",
     sentence: "(   ) good community relationships",
     jp: "地域のよい関係を育てる",
     jpBlank: "地域のよい関係を(   )",
@@ -26220,7 +26220,7 @@ const units = {
   {
     wordNo: 1605,
     word: "foster",
-    meaning: "里親になる",
+    meaning: "〜の里親になる",
     sentence: "(   ) an orphan",
     jp: "孤児の里親になる",
     jpBlank: "孤児の(   )",
@@ -26229,7 +26229,7 @@ const units = {
   {
     wordNo: 1605,
     word: "foster",
-    meaning: "里親",
+    meaning: "里親の",
     sentence: "a (   ) parent",
     jp: "里親",
     jpBlank: "(   )",
@@ -26265,7 +26265,7 @@ const units = {
   {
     wordNo: 1607,
     word: "collapse",
-    meaning: "倒壊する",
+    meaning: "崩壊する，倒れる",
     sentence: "(   ) under the weight of the snow",
     jp: "雪の重みで倒壊する",
     jpBlank: "雪の重みで(   )",
@@ -26274,7 +26274,7 @@ const units = {
   {
     wordNo: 1607,
     word: "collapse",
-    meaning: "崩壊",
+    meaning: "崩壊，倒れること",
     sentence: "the (   ) of the Berlin Wall",
     jp: "ベルリンの壁の崩壊",
     jpBlank: "ベルリンの壁の(   )",
@@ -26283,7 +26283,7 @@ const units = {
   {
     wordNo: 1608,
     word: "rendered",
-    meaning: "状態にした",
+    meaning: "（SVOC）（O）を（C）にする",
     sentence: "His remark (   ) her speechless.",
     jp: "彼の発言は彼女を言葉の出ない状態にした。",
     jpBlank: "彼の発言は彼女を言葉の出ない(   )。",
@@ -26292,7 +26292,7 @@ const units = {
   {
     wordNo: 1608,
     word: "render",
-    meaning: "与える",
+    meaning: "（援助など）を与える",
     sentence: "(   ) assistance",
     jp: "援助を与える",
     jpBlank: "援助を(   )",
@@ -26301,7 +26301,7 @@ const units = {
   {
     wordNo: 1609,
     word: "impairs",
-    meaning: "低下させる",
+    meaning: "（人間の機能など）を低下させる，損なう",
     sentence: "Alcohol (   ) your ability to think.",
     jp: "アルコールは思考力を低下させる。",
     jpBlank: "アルコールは思考力を(   )。",
@@ -26310,7 +26310,7 @@ const units = {
   {
     wordNo: 1610,
     word: "undermine",
-    meaning: "揺るがす",
+    meaning: "〜を弱める，揺るがす",
     sentence: "(   ) Japan's social welfare system",
     jp: "日本の社会福祉制度を揺るがす",
     jpBlank: "日本の社会福祉制度を(   )",
@@ -26319,7 +26319,7 @@ const units = {
   {
     wordNo: 1611,
     word: "coping",
-    meaning: "対処する",
+    meaning: "（with 〜）（〜に）対処する",
     sentence: "I am having trouble (   ) with the huge amount of work I have to do.",
     jp: "やらなければならない膨大な量の仕事に対処するのに苦労している。",
     jpBlank: "やらなければならない膨大な量の仕事に(   )のに苦労している。",
@@ -26328,7 +26328,7 @@ const units = {
   {
     wordNo: 1612,
     word: "tackle",
-    meaning: "取り組む",
+    meaning: "〜に取り組む",
     sentence: "(   ) the unemployment problem",
     jp: "失業問題に取り組む",
     jpBlank: "失業問題に(   )",
@@ -26337,7 +26337,7 @@ const units = {
   {
     wordNo: 1613,
     word: "demolish",
-    meaning: "取り壊す",
+    meaning: "（建物など）を取り壊す",
     sentence: "(   ) the old apartment building",
     jp: "その古いアパートを取り壊す",
     jpBlank: "その古いアパートを(   )",
@@ -26346,7 +26346,7 @@ const units = {
   {
     wordNo: 1614,
     word: "confined",
-    meaning: "閉じ込められた",
+    meaning: "〜を閉じ込める",
     sentence: "We were (   ) to a small room.",
     jp: "私たちは小さな部屋に閉じ込められた。",
     jpBlank: "私たちは小さな部屋に(   )。",
@@ -26355,7 +26355,7 @@ const units = {
   {
     wordNo: 1614,
     word: "confined",
-    meaning: "余儀なくされる",
+    meaning: "（活動など）を制限する",
     sentence: "be (   ) to a wheelchair after the accident",
     jp: "事故の後、車いすの生活を余儀なくされる",
     jpBlank: "事故の後、車いすの生活を(   )",
@@ -26364,7 +26364,7 @@ const units = {
   {
     wordNo: 1615,
     word: "designated",
-    meaning: "指定された",
+    meaning: "（通例，受け身で）〜を指定する",
     sentence: "a (   ) smoking area",
     jp: "指定された喫煙場所",
     jpBlank: "(   )喫煙場所",
@@ -26373,7 +26373,7 @@ const units = {
   {
     wordNo: 1616,
     word: "regulate",
-    meaning: "規制する",
+    meaning: "（主に規則によって）〜を規制する",
     sentence: "(   ) air pollution",
     jp: "大気汚染を規制する",
     jpBlank: "大気汚染を(   )",
@@ -26382,7 +26382,7 @@ const units = {
   {
     wordNo: 1616,
     word: "regulates",
-    meaning: "調整する",
+    meaning: "（機器など）を調整する",
     sentence: "a hormone that (   ) metabolism",
     jp: "新陳代謝を調整するホルモン",
     jpBlank: "新陳代謝を(   )ホルモン",
@@ -26391,7 +26391,7 @@ const units = {
   {
     wordNo: 1617,
     word: "refrain",
-    meaning: "控えて",
+    meaning: "（from 〜）（〜を）控える",
     sentence: "Please (   ) from smoking.",
     jp: "たばこは控えてください。",
     jpBlank: "たばこは(   )ください。",
@@ -26400,7 +26400,7 @@ const units = {
   {
     wordNo: 1618,
     word: "prohibited",
-    meaning: "禁止されている",
+    meaning: "〜を禁じる",
     sentence: "We are (   ) from holding second jobs.",
     jp: "私たちは副業を禁止されている。",
     jpBlank: "私たちは副業を(   )。",
@@ -26409,7 +26409,7 @@ const units = {
   {
     wordNo: 1619,
     word: "halt",
-    meaning: "止める",
+    meaning: "〜を止める",
     sentence: "(   ) the hunting of whales",
     jp: "捕鯨を止める",
     jpBlank: "捕鯨を(   )",
@@ -26418,7 +26418,7 @@ const units = {
   {
     wordNo: 1619,
     word: "Halt",
-    meaning: "止まれ",
+    meaning: "止まる",
     sentence: "\"(   )!\" said the soldier.",
     jp: "「止まれ！」と兵士は言った。",
     jpBlank: "「(   )！」と兵士は言った。",
@@ -26427,7 +26427,7 @@ const units = {
   {
     wordNo: 1619,
     word: "halt",
-    meaning: "停止した",
+    meaning: "停止",
     sentence: "The train came to a (   ).",
     jp: "列車が突然停止した。",
     jpBlank: "列車が突然(   )。",
@@ -26445,7 +26445,7 @@ const units = {
   {
     wordNo: 1621,
     word: "stimulates",
-    meaning: "刺激する",
+    meaning: "〜を刺激する",
     sentence: "Light (   ) plant growth.",
     jp: "光は植物の成長を刺激する。",
     jpBlank: "光は植物の成長を(   )。",
@@ -26454,7 +26454,7 @@ const units = {
   {
     wordNo: 1622,
     word: "animate",
-    meaning: "活気づける",
+    meaning: "〜を活気づける",
     sentence: "(   ) the discussion",
     jp: "議論を活気づける",
     jpBlank: "議論を(   )",
@@ -26463,7 +26463,7 @@ const units = {
   {
     wordNo: 1622,
     word: "animated",
-    meaning: "アニメ化された",
+    meaning: "〜をアニメ化する",
     sentence: "an (   ) Disney film",
     jp: "ディズニーのアニメ化された映画",
     jpBlank: "ディズニーの(   )映画",
@@ -26472,7 +26472,7 @@ const units = {
   {
     wordNo: 1623,
     word: "spur",
-    meaning: "促す",
+    meaning: "〜を駆り立てる，促す",
     sentence: "(   ) economic growth",
     jp: "経済成長を促す",
     jpBlank: "経済成長を(   )",
@@ -26481,7 +26481,7 @@ const units = {
   {
     wordNo: 1623,
     word: "spur",
-    meaning: "勢い",
+    meaning: "拍車，刺激，動機",
     sentence: "on the (   ) of the moment",
     jp: "その場の勢いで",
     jpBlank: "その場の(   )で",
@@ -26490,7 +26490,7 @@ const units = {
   {
     wordNo: 1624,
     word: "urge",
-    meaning: "強く勧める",
+    meaning: "〜をせき立てる，〜に強く勧める",
     sentence: "(   ) him to rest",
     jp: "彼に休むよう強く勧める",
     jpBlank: "彼に休むよう(   )",
@@ -26499,7 +26499,7 @@ const units = {
   {
     wordNo: 1624,
     word: "urge",
-    meaning: "衝動",
+    meaning: "（何かがしたい）衝動",
     sentence: "have an (   ) to eat some fish",
     jp: "魚が食べたくて仕方がない衝動を持つ",
     jpBlank: "魚が食べたくて仕方がない(   )を持つ",
@@ -26508,7 +26508,7 @@ const units = {
   {
     wordNo: 1625,
     word: "compelled",
-    meaning: "強いられている",
+    meaning: "（A to do）（A）に（〜することを）強制する",
     sentence: "feel (   ) to resign because of the scandal",
     jp: "スキャンダルのため辞職せざるを得ないと感じる（辞職を強いられていると感じる）",
     jpBlank: "スキャンダルのため辞職せざるを得ないと感じる（辞職を(   )と感じる）",
@@ -26517,7 +26517,7 @@ const units = {
   {
     wordNo: 1626,
     word: "blurred",
-    meaning: "ぼやけた",
+    meaning: "〜をぼやかす",
     sentence: "Tears (   ) my vision.",
     jp: "涙で視界がぼやけた。",
     jpBlank: "涙で視界が(   )。",
@@ -26526,7 +26526,7 @@ const units = {
   {
     wordNo: 1626,
     word: "blurred",
-    meaning: "ぼやけた",
+    meaning: "ぼやける",
     sentence: "My vision has (   ).",
     jp: "視界がぼやけた。",
     jpBlank: "視界が(   )。",
@@ -26535,7 +26535,7 @@ const units = {
   {
     wordNo: 1627,
     word: "divert",
-    meaning: "方向を変える",
+    meaning: "（川など）の方向を変える",
     sentence: "(   ) the course of a stream",
     jp: "川の流れの方向を変える",
     jpBlank: "川の流れの(   )",
@@ -26544,7 +26544,7 @@ const units = {
   {
     wordNo: 1627,
     word: "divert",
-    meaning: "そらす",
+    meaning: "（注意など）をそらす",
     sentence: "(   ) his attention",
     jp: "彼の注意をそらす",
     jpBlank: "彼の注意を(   )",
@@ -26553,7 +26553,7 @@ const units = {
   {
     wordNo: 1628,
     word: "reverse",
-    meaning: "覆す",
+    meaning: "〜を逆転する，覆す",
     sentence: "(   ) the decision",
     jp: "その決定を覆す",
     jpBlank: "その決定を(   )",
@@ -26580,7 +26580,7 @@ const units = {
   {
     wordNo: 1629,
     word: "overshadowed",
-    meaning: "影に隠れてしまった",
+    meaning: "〜の影を薄くさせる",
     sentence: "His performance was (   ) by his sister's.",
     jp: "彼の成績は姉の影に隠れてしまった。",
     jpBlank: "彼の成績は姉の(   )。",
@@ -26589,7 +26589,7 @@ const units = {
   {
     wordNo: 1630,
     word: "worsen",
-    meaning: "悪化させる",
+    meaning: "〜を悪化させる",
     sentence: "(   ) the problem",
     jp: "その問題を悪化させる",
     jpBlank: "その問題を(   )",
@@ -26598,7 +26598,7 @@ const units = {
   {
     wordNo: 1631,
     word: "jeopardize",
-    meaning: "危険にさらす",
+    meaning: "（生命，経歴，制度など）を危険にさらす",
     sentence: "(   ) the country's economic future",
     jp: "その国の経済の将来を危険にさらす",
     jpBlank: "その国の経済の将来を(   )",
@@ -26607,7 +26607,7 @@ const units = {
   {
     wordNo: 1632,
     word: "supplement",
-    meaning: "補う",
+    meaning: "（栄養，収入など）を補う",
     sentence: "(   ) my salary by working part-time",
     jp: "アルバイトをして給料を補う",
     jpBlank: "アルバイトをして給料を(   )",
@@ -26616,7 +26616,7 @@ const units = {
   {
     wordNo: 1632,
     word: "supplement",
-    meaning: "栄養補助食品",
+    meaning: "補充，栄養補助食品",
     sentence: "take a vitamin (   )",
     jp: "ビタミンの栄養補助食品をとる",
     jpBlank: "ビタミンの(   )をとる",
@@ -26634,7 +26634,7 @@ const units = {
   {
     wordNo: 1633,
     word: "poses",
-    meaning: "もたらす",
+    meaning: "〜をもたらす",
     sentence: "Pollution (   ) a threat to fish.",
     jp: "汚染が魚に脅威をもたらす。",
     jpBlank: "汚染が魚に脅威を(   )。",
@@ -26643,7 +26643,7 @@ const units = {
   {
     wordNo: 1634,
     word: "induce",
-    meaning: "誘発する",
+    meaning: "〜を引き起こす",
     sentence: "(   ) childbirth",
     jp: "分娩を誘発する",
     jpBlank: "分娩を(   )",
@@ -26652,7 +26652,7 @@ const units = {
   {
     wordNo: 1634,
     word: "induce",
-    meaning: "説得して",
+    meaning: "（人 to do）（人）に〜するよう説得する",
     sentence: "(   ) him to give up smoking",
     jp: "彼を説得して喫煙を止めさせる",
     jpBlank: "彼を(   )喫煙を止めさせる",
@@ -26661,7 +26661,7 @@ const units = {
   {
     wordNo: 1635,
     word: "betray",
-    meaning: "裏切る",
+    meaning: "〜を裏切る",
     sentence: "(   ) her close friend",
     jp: "彼女の親友を裏切る",
     jpBlank: "彼女の親友を(   )",
@@ -26670,7 +26670,7 @@ const units = {
   {
     wordNo: 1635,
     word: "betrayed",
-    meaning: "さらけ出した",
+    meaning: "〜を漏らす，（うっかり）さらけ出す",
     sentence: "Her voice (   ) her nervousness.",
     jp: "彼女の声は緊張していることをさらけ出した。",
     jpBlank: "彼女の声は緊張していることを(   )。",
@@ -26679,7 +26679,7 @@ const units = {
   {
     wordNo: 1636,
     word: "bully",
-    meaning: "いじめる",
+    meaning: "〜をいじめる",
     sentence: "Don't (   ) small children.",
     jp: "幼い子どもたちをいじめるな。",
     jpBlank: "幼い子どもたちを(   )な。",
@@ -26697,7 +26697,7 @@ const units = {
   {
     wordNo: 1637,
     word: "disregard",
-    meaning: "無視する",
+    meaning: "〜を無視する",
     sentence: "(   ) his advice",
     jp: "彼の忠告を無視する",
     jpBlank: "彼の忠告を(   )",
@@ -26706,7 +26706,7 @@ const units = {
   {
     wordNo: 1638,
     word: "squeeze",
-    meaning: "搾る",
+    meaning: "（果汁など）を搾る",
     sentence: "(   ) juice from an orange",
     jp: "オレンジからジュースを搾る",
     jpBlank: "オレンジからジュースを(   )",
@@ -26715,7 +26715,7 @@ const units = {
   {
     wordNo: 1638,
     word: "squeeze",
-    meaning: "押し込む",
+    meaning: "（手，指で）〜を強く押す",
     sentence: "(   ) people into a train",
     jp: "列車内に人々を押し込む",
     jpBlank: "列車内に人々を(   )",
@@ -26724,7 +26724,7 @@ const units = {
   {
     wordNo: 1639,
     word: "rubbed",
-    meaning: "こすりつけた",
+    meaning: "〜をこする",
     sentence: "The dog (   ) his head against my leg.",
     jp: "イヌが私の脚に頭をこすりつけた。",
     jpBlank: "イヌが私の脚に頭を(   )。",
@@ -26733,7 +26733,7 @@ const units = {
   {
     wordNo: 1639,
     word: "rubbed",
-    meaning: "こすりつけてきた",
+    meaning: "（against 〜）（〜に）こすりつける",
     sentence: "The cat (   ) against my leg.",
     jp: "ネコが私の脚に体をこすりつけてきた。",
     jpBlank: "ネコが私の脚に体を(   )。",
@@ -26742,7 +26742,7 @@ const units = {
   {
     wordNo: 1640,
     word: "smash",
-    meaning: "粉砕する",
+    meaning: "〜を粉砕する",
     sentence: "(   ) the showcases",
     jp: "ショーケースを粉砕する",
     jpBlank: "ショーケースを(   )",
@@ -26751,7 +26751,7 @@ const units = {
   {
     wordNo: 1641,
     word: "insert",
-    meaning: "入れる",
+    meaning: "〜を差し込む",
     sentence: "(   ) a ticket into an automatic ticket gate",
     jp: "自動改札機に切符を入れる",
     jpBlank: "自動改札機に切符を(   )",
@@ -26760,7 +26760,7 @@ const units = {
   {
     wordNo: 1641,
     word: "insert",
-    meaning: "書き込む",
+    meaning: "（語句など）を書き込む",
     sentence: "(   ) my comments in the space",
     jp: "空欄にコメントを書き込む",
     jpBlank: "空欄にコメントを(   )",
@@ -26769,7 +26769,7 @@ const units = {
   {
     wordNo: 1642,
     word: "detach",
-    meaning: "取り外す",
+    meaning: "（A from B）（A）を（Bから）切り離す",
     sentence: "(   ) the hood from a jacket",
     jp: "上着からフードを取り外す",
     jpBlank: "上着からフードを(   )",
@@ -26778,7 +26778,7 @@ const units = {
   {
     wordNo: 1643,
     word: "withdraw",
-    meaning: "回収する",
+    meaning: "〜を引っ込める",
     sentence: "(   ) a product from the market",
     jp: "市場から製品を回収する",
     jpBlank: "市場から製品を(   )",
@@ -26787,7 +26787,7 @@ const units = {
   {
     wordNo: 1643,
     word: "withdraw",
-    meaning: "引き出す",
+    meaning: "（預金など）を引き出す",
     sentence: "(   ) $300 from an ATM",
     jp: "ATMから300ドルを引き出す",
     jpBlank: "ATMから300ドルを(   )",
@@ -26796,7 +26796,7 @@ const units = {
   {
     wordNo: 1643,
     word: "withdraw",
-    meaning: "撤退する",
+    meaning: "退く",
     sentence: "(   ) from the war zone",
     jp: "戦闘地帯から撤退する",
     jpBlank: "戦闘地帯から(   )",
@@ -26805,7 +26805,7 @@ const units = {
   {
     wordNo: 1644,
     word: "compile",
-    meaning: "まとめる",
+    meaning: "〜をまとめる，（辞書など）を編集する",
     sentence: "(   ) data for a report",
     jp: "報告書のためにデータをまとめる",
     jpBlank: "報告書のためにデータを(   )",
@@ -26814,7 +26814,7 @@ const units = {
   {
     wordNo: 1645,
     word: "browse",
-    meaning: "ざっと目を通す",
+    meaning: "拾い読みする",
     sentence: "(   ) through the photographs",
     jp: "写真にざっと目を通す",
     jpBlank: "写真に(   )",
@@ -26823,7 +26823,7 @@ const units = {
   {
     wordNo: 1645,
     word: "browse",
-    meaning: "閲覧する",
+    meaning: "〜を拾い読みする",
     sentence: "(   ) the internet",
     jp: "インターネットを閲覧する",
     jpBlank: "インターネットを(   )",
@@ -26832,7 +26832,7 @@ const units = {
   {
     wordNo: 1646,
     word: "manipulate",
-    meaning: "操作する",
+    meaning: "〜を操作する",
     sentence: "(   ) public opinion",
     jp: "世論を操作する",
     jpBlank: "世論を(   )",
@@ -26841,7 +26841,7 @@ const units = {
   {
     wordNo: 1647,
     word: "implement",
-    meaning: "実行する",
+    meaning: "（契約，計画など）を実行する",
     sentence: "(   ) political reform",
     jp: "政治改革を実行する",
     jpBlank: "政治改革を(   )",
@@ -26850,7 +26850,7 @@ const units = {
   {
     wordNo: 1647,
     word: "implements",
-    meaning: "機具",
+    meaning: "（単純な）道具",
     sentence: "farming (   )",
     jp: "農機具",
     jpBlank: "農(   )",
@@ -26859,7 +26859,7 @@ const units = {
   {
     wordNo: 1648,
     word: "execute",
-    meaning: "実行する",
+    meaning: "〜を遂行する，実行する",
     sentence: "(   ) the plan from Monday",
     jp: "月曜日からその計画を実行する",
     jpBlank: "月曜日からその計画を(   )",
@@ -26868,7 +26868,7 @@ const units = {
   {
     wordNo: 1648,
     word: "execute",
-    meaning: "処刑する",
+    meaning: "〜を処刑する",
     sentence: "(   ) the murderer",
     jp: "その殺人犯を処刑する",
     jpBlank: "その殺人犯を(   )",
@@ -26877,7 +26877,7 @@ const units = {
   {
     wordNo: 1649,
     word: "host",
-    meaning: "主催する",
+    meaning: "（大会など）を主催する",
     sentence: "(   ) the Olympic Games",
     jp: "オリンピックを主催する",
     jpBlank: "オリンピックを(   )",
@@ -26886,7 +26886,7 @@ const units = {
   {
     wordNo: 1649,
     word: "host",
-    meaning: "多くの",
+    meaning: "（a 〜 of）多くの",
     sentence: "a (   ) of difficulties",
     jp: "多くの困難",
     jpBlank: "(   )困難",
@@ -26895,7 +26895,7 @@ const units = {
   {
     wordNo: 1649,
     word: "host",
-    meaning: "主人",
+    meaning: "（客を接待する）主人，主催者，開催地，（生物）宿主",
     sentence: "Our (   ) greeted us at the door.",
     jp: "主人が玄関で私たちに挨拶した。",
     jpBlank: "(   )が玄関で私たちに挨拶した。",
@@ -26904,7 +26904,7 @@ const units = {
   {
     wordNo: 1650,
     word: "mount",
-    meaning: "取り付ける",
+    meaning: "〜を据え付ける",
     sentence: "(   ) a new television on the wall",
     jp: "新しいテレビを壁に取り付ける",
     jpBlank: "新しいテレビを壁に(   )",
@@ -26913,7 +26913,7 @@ const units = {
   {
     wordNo: 1650,
     word: "mount",
-    meaning: "乗る",
+    meaning: "（馬，自転車）に乗る",
     sentence: "(   ) a horse",
     jp: "馬に乗る",
     jpBlank: "馬に(   )",
@@ -26922,7 +26922,7 @@ const units = {
   {
     wordNo: 1650,
     word: "mounting",
-    meaning: "高まっている",
+    meaning: "増加する",
     sentence: "Tension is (   ) in the Middle East.",
     jp: "中東で緊張が高まっている。",
     jpBlank: "中東で緊張が(   )。",
@@ -26931,7 +26931,7 @@ const units = {
   {
     wordNo: 1651,
     word: "discharge",
-    meaning: "吐き出す",
+    meaning: "〜を排出する",
     sentence: "(   ) black smoke",
     jp: "黒い煙を吐き出す",
     jpBlank: "黒い煙を(   )",
@@ -26940,7 +26940,7 @@ const units = {
   {
     wordNo: 1651,
     word: "discharged",
-    meaning: "解放される",
+    meaning: "（職務，任地などから）〜を解放する",
     sentence: "be (   ) from the navy",
     jp: "海軍から解放される",
     jpBlank: "海軍から(   )",
@@ -26949,7 +26949,7 @@ const units = {
   {
     wordNo: 1652,
     word: "drain",
-    meaning: "水を抜く",
+    meaning: "〜の水を抜く",
     sentence: "(   ) the bathtub",
     jp: "風呂の水を抜く",
     jpBlank: "風呂の(   )",
@@ -26958,7 +26958,7 @@ const units = {
   {
     wordNo: 1652,
     word: "drain",
-    meaning: "水分を切る",
+    meaning: "〜の水分を切る",
     sentence: "(   ) the cooked spaghetti",
     jp: "ゆでたスパゲッティの水分を切る",
     jpBlank: "ゆでたスパゲッティの(   )",
@@ -26967,7 +26967,7 @@ const units = {
   {
     wordNo: 1652,
     word: "drain",
-    meaning: "水はけ",
+    meaning: "（液体が）流出する，乾く",
     sentence: "This playground does not (   ) well.",
     jp: "この運動場は水はけがよくない。",
     jpBlank: "この運動場は(   )がよくない。",
@@ -26976,7 +26976,7 @@ const units = {
   {
     wordNo: 1653,
     word: "soaked",
-    meaning: "びしょ濡れになる",
+    meaning: "〜を浸す",
     sentence: "get (   ) in the rain",
     jp: "雨でびしょ濡れになる",
     jpBlank: "雨で(   )",
@@ -26985,7 +26985,7 @@ const units = {
   {
     wordNo: 1653,
     word: "soak",
-    meaning: "吸収する",
+    meaning: "（up）（日光，考えなど）を吸収する",
     sentence: "(   ) up new ideas",
     jp: "新しい考えを吸収する",
     jpBlank: "新しい考えを(   )",
@@ -26994,7 +26994,7 @@ const units = {
   {
     wordNo: 1654,
     word: "dip",
-    meaning: "つける",
+    meaning: "〜を（ちょっと）つける，浸す",
     sentence: "(   ) sashimi in soy sauce",
     jp: "刺身をしょう油につける",
     jpBlank: "刺身をしょう油に(   )",
@@ -27003,7 +27003,7 @@ const units = {
   {
     wordNo: 1654,
     word: "dip",
-    meaning: "少し下げて",
+    meaning: "〜を少し下げる",
     sentence: "(   ) my head and speak into the microphone",
     jp: "頭を少し下げてマイクに向かって話す",
     jpBlank: "頭を(   )マイクに向かって話す",
@@ -27012,7 +27012,7 @@ const units = {
   {
     wordNo: 1655,
     word: "suspended",
-    meaning: "吊るされている",
+    meaning: "〜を吊るす",
     sentence: "a lamp (   ) from the ceiling",
     jp: "天井から吊るされているランプ",
     jpBlank: "天井から(   )ランプ",
@@ -27021,7 +27021,7 @@ const units = {
   {
     wordNo: 1655,
     word: "suspend",
-    meaning: "中断する",
+    meaning: "〜を中断する",
     sentence: "(   ) the ferry service",
     jp: "フェリーの運航を中断する",
     jpBlank: "フェリーの運航を(   )",
@@ -27030,7 +27030,7 @@ const units = {
   {
     wordNo: 1655,
     word: "suspended",
-    meaning: "停学になる",
+    meaning: "〜を停職［停学］にする",
     sentence: "be (   ) from school",
     jp: "停学になる",
     jpBlank: "(   )",
@@ -27039,7 +27039,7 @@ const units = {
   {
     wordNo: 1656,
     word: "extract",
-    meaning: "抽出する",
+    meaning: "〜を取り出す，抽出する",
     sentence: "(   ) oil from olives",
     jp: "オリーブの実から油を抽出する",
     jpBlank: "オリーブの実から油を(   )",
@@ -27048,7 +27048,7 @@ const units = {
   {
     wordNo: 1656,
     word: "extracts",
-    meaning: "抜粋",
+    meaning: "抽出したもの，抜粋",
     sentence: "(   ) from the novel",
     jp: "その小説の抜粋",
     jpBlank: "その小説の(   )",
@@ -27057,7 +27057,7 @@ const units = {
   {
     wordNo: 1657,
     word: "slap",
-    meaning: "平手打ちする",
+    meaning: "〜を平手打ちする",
     sentence: "(   ) him in the face",
     jp: "彼の顔を平手打ちする",
     jpBlank: "彼の顔を(   )",
@@ -27066,7 +27066,7 @@ const units = {
   {
     wordNo: 1658,
     word: "embrace",
-    meaning: "抱擁する",
+    meaning: "〜を抱擁する",
     sentence: "(   ) his daughter",
     jp: "彼の娘を抱擁する",
     jpBlank: "彼の娘を(   )",
@@ -27075,7 +27075,7 @@ const units = {
   {
     wordNo: 1658,
     word: "embrace",
-    meaning: "受け入れる",
+    meaning: "（思想など）を受け入れる",
     sentence: "(   ) many different values",
     jp: "多くのさまざまな価値観を受け入れる",
     jpBlank: "多くのさまざまな価値観を(   )",
@@ -27084,7 +27084,7 @@ const units = {
   {
     wordNo: 1659,
     word: "embark",
-    meaning: "着手する",
+    meaning: "（on 〜）（〜に）着手する，乗り込む",
     sentence: "(   ) on a huge project",
     jp: "巨大なプロジェクトに着手する",
     jpBlank: "巨大なプロジェクトに(   )",
@@ -27093,7 +27093,7 @@ const units = {
   {
     wordNo: 1660,
     word: "intervene",
-    meaning: "介入する",
+    meaning: "（in 〜）（〜に）介入する",
     sentence: "(   ) in disputes between husbands and wives",
     jp: "夫婦間の争いに介入する",
     jpBlank: "夫婦間の争いに(   )",
@@ -27102,7 +27102,7 @@ const units = {
   {
     wordNo: 1661,
     word: "penetrate",
-    meaning: "入り込む",
+    meaning: "〜に入り込む",
     sentence: "(   ) new markets",
     jp: "新たな市場に入り込む",
     jpBlank: "新たな市場に(   )",
@@ -27111,7 +27111,7 @@ const units = {
   {
     wordNo: 1661,
     word: "penetrated",
-    meaning: "貫通した",
+    meaning: "〜を貫通する",
     sentence: "The bullet (   ) his leg.",
     jp: "弾丸が彼の足を貫通した。",
     jpBlank: "弾丸が彼の足を(   )。",
@@ -27120,7 +27120,7 @@ const units = {
   {
     wordNo: 1661,
     word: "penetrate",
-    meaning: "入り込む",
+    meaning: "貫通する，入る",
     sentence: "(   ) deep into the ground",
     jp: "地中深くに入り込む",
     jpBlank: "地中深くに(   )",
@@ -27129,7 +27129,7 @@ const units = {
   {
     wordNo: 1662,
     word: "intrude",
-    meaning: "立ち入る",
+    meaning: "（on 〜）（〜に）立ち入る",
     sentence: "Don't (   ) on her privacy.",
     jp: "彼女のプライバシーに立ち入るな。",
     jpBlank: "彼女のプライバシーに(   )な。",
@@ -27138,7 +27138,7 @@ const units = {
   {
     wordNo: 1663,
     word: "utilized",
-    meaning: "利用できる",
+    meaning: "〜を利用する",
     sentence: "Solar energy can be (   ) for various purposes.",
     jp: "太陽エネルギーはさまざまな目的で利用できる。",
     jpBlank: "太陽エネルギーはさまざまな目的で(   )。",
@@ -27147,7 +27147,7 @@ const units = {
   {
     wordNo: 1664,
     word: "embedded",
-    meaning: "埋め込まれる",
+    meaning: "（in ...）（…に）〜を埋め込む",
     sentence: "become deeply (   ) in the organization",
     jp: "その組織の中に深く埋め込まれる",
     jpBlank: "その組織の中に深く(   )",
@@ -27156,7 +27156,7 @@ const units = {
   {
     wordNo: 1665,
     word: "allocate",
-    meaning: "割り当てる",
+    meaning: "〜を割り当てる",
     sentence: "(   ) him a suite",
     jp: "彼にスイートルームを割り当てる",
     jpBlank: "彼にスイートルームを(   )",
@@ -27165,7 +27165,7 @@ const units = {
   {
     wordNo: 1666,
     word: "coordinate",
-    meaning: "うまく調整する",
+    meaning: "（活動など）をうまく調整する",
     sentence: "(   ) volunteers",
     jp: "ボランティアをうまく調整する",
     jpBlank: "ボランティアを(   )",
@@ -27174,7 +27174,7 @@ const units = {
   {
     wordNo: 1667,
     word: "blinking",
-    meaning: "まばたき",
+    meaning: "まばたきする",
     sentence: "gaze at a screen without (   )",
     jp: "まばたき一つせず画面に見入る",
     jpBlank: "(   )一つせず画面に見入る",
@@ -27183,7 +27183,7 @@ const units = {
   {
     wordNo: 1668,
     word: "spinning",
-    meaning: "くらくらする",
+    meaning: "ぐるぐる回る",
     sentence: "My head is (   ) with a fever.",
     jp: "熱で頭がくらくらする。",
     jpBlank: "熱で頭が(   )。",
@@ -27192,7 +27192,7 @@ const units = {
   {
     wordNo: 1668,
     word: "spin",
-    meaning: "回す",
+    meaning: "〜を回す",
     sentence: "(   ) a top",
     jp: "こまを回す",
     jpBlank: "こまを(   )",
@@ -27201,7 +27201,7 @@ const units = {
   {
     wordNo: 1668,
     word: "spin",
-    meaning: "紡いで",
+    meaning: "〜を紡ぐ",
     sentence: "(   ) cotton into threads",
     jp: "綿を紡いで糸にする",
     jpBlank: "綿を(   )糸にする",
@@ -27210,7 +27210,7 @@ const units = {
   {
     wordNo: 1669,
     word: "rotates",
-    meaning: "自転する",
+    meaning: "回転する",
     sentence: "The earth (   ) on its axis.",
     jp: "地球は地軸を中心に自転する。",
     jpBlank: "地球は地軸を中心に(   )。",
@@ -27219,7 +27219,7 @@ const units = {
   {
     wordNo: 1669,
     word: "rotate",
-    meaning: "輪作する",
+    meaning: "〜を回転させる",
     sentence: "(   ) crops",
     jp: "作物を輪作する",
     jpBlank: "作物を(   )",
@@ -27228,7 +27228,7 @@ const units = {
   {
     wordNo: 1670,
     word: "scramble",
-    meaning: "急いで",
+    meaning: "急いで動く",
     sentence: "(   ) into a car",
     jp: "急いで車に乗り込む",
     jpBlank: "(   )車に乗り込む",
@@ -27237,7 +27237,7 @@ const units = {
   {
     wordNo: 1671,
     word: "vanished",
-    meaning: "消えた",
+    meaning: "消える",
     sentence: "The magician (   ) without trace.",
     jp: "そのマジシャンは跡形もなく消えた。",
     jpBlank: "そのマジシャンは跡形もなく(   )。",
@@ -27246,7 +27246,7 @@ const units = {
   {
     wordNo: 1672,
     word: "snapped",
-    meaning: "折れた",
+    meaning: "ポキンと折れる",
     sentence: "The branch (   ) in two.",
     jp: "その枝が2つに折れた。",
     jpBlank: "その枝が2つに(   )。",
@@ -27255,7 +27255,7 @@ const units = {
   {
     wordNo: 1672,
     word: "snap",
-    meaning: "パチンと鳴らす",
+    meaning: "〜をポキンと折る，パチンと鳴らす",
     sentence: "(   ) my fingers",
     jp: "指をパチンと鳴らす",
     jpBlank: "指を(   )",
@@ -27264,7 +27264,7 @@ const units = {
   {
     wordNo: 1673,
     word: "rattling",
-    meaning: "ガタガタ音がする",
+    meaning: "ガタガタ鳴る",
     sentence: "a (   ) old bus",
     jp: "ガタガタ音がする古いバス",
     jpBlank: "(   )古いバス",
@@ -27273,7 +27273,7 @@ const units = {
   {
     wordNo: 1673,
     word: "rattle",
-    meaning: "鳴らす",
+    meaning: "〜を鳴らす",
     sentence: "(   ) some change",
     jp: "小銭を鳴らす",
     jpBlank: "小銭を(   )",
@@ -27291,7 +27291,7 @@ const units = {
   {
     wordNo: 1674,
     word: "ceased",
-    meaning: "しなくなった",
+    meaning: "（to do［doing］）〜しなくなる",
     sentence: "East Germany (   ) to exist in 1990.",
     jp: "東ドイツは1990年に存在しなくなった。",
     jpBlank: "東ドイツは1990年に存在(   )。",
@@ -27300,7 +27300,7 @@ const units = {
   {
     wordNo: 1675,
     word: "Haste",
-    meaning: "急ぐと損をする",
+    meaning: "急ぐこと",
     sentence: "(   ) makes waste.",
     jp: "急ぐと損をする。",
     jpBlank: "(   )。",
@@ -27309,7 +27309,7 @@ const units = {
   {
     wordNo: 1676,
     word: "concealed",
-    meaning: "隠した",
+    meaning: "〜を隠す",
     sentence: "The students (   ) the facts from the teacher.",
     jp: "生徒たちは先生にその事実を隠した。",
     jpBlank: "生徒たちは先生にその事実を(   )。",
@@ -27318,7 +27318,7 @@ const units = {
   {
     wordNo: 1677,
     word: "disguise",
-    meaning: "隠す",
+    meaning: "〜を（偽装して）隠す",
     sentence: "(   ) my sorrow with a smile",
     jp: "笑顔で悲しみを隠す",
     jpBlank: "笑顔で悲しみを(   )",
@@ -27327,7 +27327,7 @@ const units = {
   {
     wordNo: 1677,
     word: "disguise",
-    meaning: "変装する",
+    meaning: "（oneself as 〜）〜に変装する",
     sentence: "(   ) myself as a pirate",
     jp: "海賊に変装する",
     jpBlank: "海賊に(   )",
@@ -27336,7 +27336,7 @@ const units = {
   {
     wordNo: 1677,
     word: "disguise",
-    meaning: "変装している",
+    meaning: "変装",
     sentence: "a princess in (   )",
     jp: "変装している王女",
     jpBlank: "(   )王女",
@@ -27345,7 +27345,7 @@ const units = {
   {
     wordNo: 1678,
     word: "deceived",
-    meaning: "だまされて",
+    meaning: "〜をだます",
     sentence: "I was (   ) into believing that Kathy was a woman.",
     jp: "私はだまされてキャシーは女性だと信じていた。",
     jpBlank: "私は(   )キャシーは女性だと信じていた。",
@@ -27354,7 +27354,7 @@ const units = {
   {
     wordNo: 1679,
     word: "neglect",
-    meaning: "怠る",
+    meaning: "〜を怠る，放置する",
     sentence: "(   ) my duty",
     jp: "業務を怠る",
     jpBlank: "業務を(   )",
@@ -27363,7 +27363,7 @@ const units = {
   {
     wordNo: 1679,
     word: "neglect",
-    meaning: "世話をしない",
+    meaning: "（子ども）の世話をしない",
     sentence: "(   ) a child",
     jp: "子どもの世話をしない",
     jpBlank: "子どもの(   )",
@@ -27381,7 +27381,7 @@ const units = {
   {
     wordNo: 1680,
     word: "evacuated",
-    meaning: "避難した",
+    meaning: "（しばしば受動態で）〜を避難させる",
     sentence: "We were (   ) to the roof.",
     jp: "私たちは屋上に避難した。",
     jpBlank: "私たちは屋上に(   )。",
@@ -27390,7 +27390,7 @@ const units = {
   {
     wordNo: 1681,
     word: "coincided",
-    meaning: "重なった",
+    meaning: "（with 〜）（〜と）同時に起きる",
     sentence: "That day (   ) with my birthday.",
     jp: "その日は私の誕生日と重なった。",
     jpBlank: "その日は私の誕生日と(   )。",
@@ -27399,7 +27399,7 @@ const units = {
   {
     wordNo: 1681,
     word: "coincided",
-    meaning: "一致していた",
+    meaning: "（with 〜）（〜と）一致する",
     sentence: "Her views (   ) with ours.",
     jp: "彼女と我々の見解は一致していた。",
     jpBlank: "彼女と我々の見解は(   )。",
@@ -27408,7 +27408,7 @@ const units = {
   {
     wordNo: 1682,
     word: "prevails",
-    meaning: "普及している",
+    meaning: "（考え，習慣などが）普及している",
     sentence: "Buddhism (   ) throughout the country.",
     jp: "その国では仏教が隅々にまで普及している。",
     jpBlank: "その国では仏教が隅々にまで(   )。",
@@ -27417,7 +27417,7 @@ const units = {
   {
     wordNo: 1682,
     word: "prevailed",
-    meaning: "勝った",
+    meaning: "（最後に人，考えが）優勢となる",
     sentence: "I considered lying, but common sense (   ).",
     jp: "うそをつこうと思ったが、良識が勝った。",
     jpBlank: "うそをつこうと思ったが、良識が(   )。",
@@ -27426,7 +27426,7 @@ const units = {
   {
     wordNo: 1683,
     word: "sustain",
-    meaning: "支える",
+    meaning: "（生命など）を維持する，支える",
     sentence: "(   ) life on Earth",
     jp: "地球上の生命を支える",
     jpBlank: "地球上の生命を(   )",
@@ -27435,7 +27435,7 @@ const units = {
   {
     wordNo: 1684,
     word: "lingered",
-    meaning: "残っていた",
+    meaning: "（いつまでも）残る",
     sentence: "A strong smell (   ) in the elevator.",
     jp: "エレベーターの中に強烈な臭いが残っていた。",
     jpBlank: "エレベーターの中に強烈な臭いが(   )。",
@@ -27444,7 +27444,7 @@ const units = {
   {
     wordNo: 1684,
     word: "lingered",
-    meaning: "残っていた",
+    meaning: "（on）長居する",
     sentence: "A lot of fans (   ) in the hall.",
     jp: "多くのファンがホールに残っていた。",
     jpBlank: "多くのファンがホールに(   )。",
@@ -27453,7 +27453,7 @@ const units = {
   {
     wordNo: 1685,
     word: "revive",
-    meaning: "持ち直し",
+    meaning: "生き返る，よみがえる",
     sentence: "The economy is beginning to (   ) after the slump.",
     jp: "経済は不況以降持ち直し始めている。",
     jpBlank: "経済は不況以降(   )始めている。",
@@ -27462,7 +27462,7 @@ const units = {
   {
     wordNo: 1685,
     word: "revive",
-    meaning: "よみがえらせる",
+    meaning: "〜を生き返らせる",
     sentence: "(   ) the film industry",
     jp: "映画産業をよみがえらせる",
     jpBlank: "映画産業を(   )",
@@ -27471,7 +27471,7 @@ const units = {
   {
     wordNo: 1686,
     word: "resume",
-    meaning: "再開する",
+    meaning: "〜を再開する",
     sentence: "(   ) work",
     jp: "仕事を再開する",
     jpBlank: "仕事を(   )",
@@ -27480,7 +27480,7 @@ const units = {
   {
     wordNo: 1686,
     word: "resumed",
-    meaning: "再開した",
+    meaning: "再開する",
     sentence: "The meeting has (   ).",
     jp: "会議が再開した。",
     jpBlank: "会議が(   )。",
@@ -27489,7 +27489,7 @@ const units = {
   {
     wordNo: 1686,
     word: "resume",
-    meaning: "履歴書",
+    meaning: "（米）履歴書",
     sentence: "Could you show me how to write a (   )?",
     jp: "履歴書の書き方を教えていただけませんか。",
     jpBlank: "(   )の書き方を教えていただけませんか。",
@@ -27498,7 +27498,7 @@ const units = {
   {
     wordNo: 1686,
     word: "resume",
-    meaning: "概要",
+    meaning: "概要，レジュメ",
     sentence: "a (   ) of the day's events",
     jp: "その日の出来事の概要",
     jpBlank: "その日の出来事の(   )",
@@ -27507,7 +27507,7 @@ const units = {
   {
     wordNo: 1687,
     word: "outbreak",
-    meaning: "発生",
+    meaning: "発生，勃発",
     sentence: "an (   ) of smallpox",
     jp: "天然痘の発生",
     jpBlank: "天然痘の(   )",
@@ -27516,7 +27516,7 @@ const units = {
   {
     wordNo: 1688,
     word: "inspect",
-    meaning: "検査する",
+    meaning: "〜を検査する",
     sentence: "(   ) the elevators regularly",
     jp: "定期的にエレベーターを検査する",
     jpBlank: "定期的にエレベーターを(   )",
@@ -27525,7 +27525,7 @@ const units = {
   {
     wordNo: 1689,
     word: "expedition",
-    meaning: "遠征",
+    meaning: "（研究・探求・戦争目的の）探検，遠征",
     sentence: "an (   ) to the North Pole",
     jp: "北極点への遠征",
     jpBlank: "北極点への(   )",
@@ -27534,7 +27534,7 @@ const units = {
   {
     wordNo: 1689,
     word: "expedition",
-    meaning: "隊",
+    meaning: "探検隊",
     sentence: "the Antarctic (   )",
     jp: "南極観測隊",
     jpBlank: "南極観測(   )",
@@ -27543,7 +27543,7 @@ const units = {
   {
     wordNo: 1690,
     word: "enroll",
-    meaning: "入る",
+    meaning: "（in 〜）（〜に）入学する",
     sentence: "(   ) in yoga classes",
     jp: "ヨガのクラスに入る",
     jpBlank: "ヨガのクラスに(   )",
@@ -27552,7 +27552,7 @@ const units = {
   {
     wordNo: 1690,
     word: "enrolled",
-    meaning: "在籍している",
+    meaning: "（be -ed）在籍している",
     sentence: "2,000 students are (   ) at this college.",
     jp: "この大学には2000人の学生が在籍している。",
     jpBlank: "この大学には2000人の学生が(   )。",
@@ -27561,7 +27561,7 @@ const units = {
   {
     wordNo: 1691,
     word: "discipline",
-    meaning: "しつける",
+    meaning: "（体罰などで）〜をしつける",
     sentence: "(   ) children",
     jp: "子どもをしつける",
     jpBlank: "子どもを(   )",
@@ -27570,7 +27570,7 @@ const units = {
   {
     wordNo: 1691,
     word: "discipline",
-    meaning: "規律",
+    meaning: "躾，規律",
     sentence: "keep (   )",
     jp: "規律を守る",
     jpBlank: "(   )を守る",
@@ -27579,7 +27579,7 @@ const units = {
   {
     wordNo: 1691,
     word: "discipline",
-    meaning: "規律",
+    meaning: "躾，規律",
     sentence: "break (   )",
     jp: "規律を破る",
     jpBlank: "(   )を破る",
@@ -27588,7 +27588,7 @@ const units = {
   {
     wordNo: 1691,
     word: "discipline",
-    meaning: "分野",
+    meaning: "（学問）分野",
     sentence: "an academic (   )",
     jp: "学問分野",
     jpBlank: "学問(   )",
@@ -27597,7 +27597,7 @@ const units = {
   {
     wordNo: 1692,
     word: "tuition",
-    meaning: "授業料",
+    meaning: "（米）授業料",
     sentence: "pay my (   ) by bank transfer",
     jp: "授業料を銀行振込で払う",
     jpBlank: "(   )を銀行振込で払う",
@@ -27606,7 +27606,7 @@ const units = {
   {
     wordNo: 1692,
     word: "tuition",
-    meaning: "授業",
+    meaning: "（少人数での）授業",
     sentence: "give (   ) in Russian",
     jp: "ロシア語の授業をする",
     jpBlank: "ロシア語の(   )をする",
@@ -27615,7 +27615,7 @@ const units = {
   {
     wordNo: 1693,
     word: "ethics",
-    meaning: "倫理",
+    meaning: "（-s）（社会や職業上の）倫理（観）",
     sentence: "medical (   )",
     jp: "医療倫理",
     jpBlank: "医療(   )",
@@ -27624,7 +27624,7 @@ const units = {
   {
     wordNo: 1693,
     word: "ethic",
-    meaning: "倫理観",
+    meaning: "（伝統的に守られた）倫理",
     sentence: "the old (   ) of hard work",
     jp: "勤勉という古い倫理観",
     jpBlank: "勤勉という古い(   )",
@@ -27669,7 +27669,7 @@ const units = {
   {
     wordNo: 1697,
     word: "thesis",
-    meaning: "論文",
+    meaning: "論文（複数形 theses）",
     sentence: "work on my graduation (   )",
     jp: "卒業論文に取り組む",
     jpBlank: "卒業(   )に取り組む",
@@ -27678,7 +27678,7 @@ const units = {
   {
     wordNo: 1697,
     word: "thesis",
-    meaning: "テーマ",
+    meaning: "（正式な議論などの）テーマ",
     sentence: "today's main (   )",
     jp: "今日の主なテーマ",
     jpBlank: "今日の主な(   )",
@@ -27696,7 +27696,7 @@ const units = {
   {
     wordNo: 1699,
     word: "grasp",
-    meaning: "理解する",
+    meaning: "〜を理解する",
     sentence: "(   ) the meaning of life",
     jp: "人生の意味を理解する",
     jpBlank: "人生の意味を(   )",
@@ -27705,7 +27705,7 @@ const units = {
   {
     wordNo: 1699,
     word: "grasp",
-    meaning: "つかむ",
+    meaning: "〜をつかむ",
     sentence: "(   ) his arm firmly",
     jp: "しっかりと彼の腕をつかむ",
     jpBlank: "しっかりと彼の腕を(   )",
@@ -27714,7 +27714,7 @@ const units = {
   {
     wordNo: 1699,
     word: "grasp",
-    meaning: "理解",
+    meaning: "理解，つかむこと",
     sentence: "beyond my (   )",
     jp: "私の理解を超える",
     jpBlank: "私の(   )を超える",
@@ -27723,7 +27723,7 @@ const units = {
   {
     wordNo: 1700,
     word: "anticipate",
-    meaning: "予想する",
+    meaning: "〜を予想する",
     sentence: "(   ) customers' needs",
     jp: "顧客の要求を予想する",
     jpBlank: "顧客の要求を(   )",
@@ -27732,7 +27732,7 @@ const units = {
   {
     wordNo: 1700,
     word: "anticipate",
-    meaning: "楽しみにして待つ",
+    meaning: "〜を期待する",
     sentence: "eagerly (   ) his arrival",
     jp: "彼の到着を楽しみにして待つ",
     jpBlank: "彼の到着を(   )",
@@ -27743,7 +27743,7 @@ const units = {
   {
     wordNo: 1701,
     word: "foresee",
-    meaning: "予知する",
+    meaning: "〜を予知する",
     sentence: "No one can (   ) the future.",
     jp: "誰にも未来を予知することはできない。",
     jpBlank: "誰にも未来を(   )ことはできない。",
@@ -27752,7 +27752,7 @@ const units = {
   {
     wordNo: 1702,
     word: "infer",
-    meaning: "推測する",
+    meaning: "（A from B）（BからA）を推測する",
     sentence: "(   ) the meaning from the context",
     jp: "文脈から意味を推測する",
     jpBlank: "文脈から意味を(   )",
@@ -27761,7 +27761,7 @@ const units = {
   {
     wordNo: 1703,
     word: "deduce",
-    meaning: "推測します",
+    meaning: "（A from B）（BからA）を推定する",
     sentence: "What do you (   ) from these figures?",
     jp: "これらの数字から何を推測しますか。",
     jpBlank: "これらの数字から何を(   )か。",
@@ -27770,7 +27770,7 @@ const units = {
   {
     wordNo: 1704,
     word: "deemed",
-    meaning: "思われている",
+    meaning: "（O（to be）C）OをCだと思う",
     sentence: "This area is (   ) unsafe.",
     jp: "この地域は治安が悪いと思われている。",
     jpBlank: "この地域は治安が悪いと(   )。",
@@ -27779,7 +27779,7 @@ const units = {
   {
     wordNo: 1705,
     word: "ponder",
-    meaning: "熟考する",
+    meaning: "〜を熟考する",
     sentence: "(   ) ways to bring more tourists to the town",
     jp: "より多くの観光客を町に招致する方法を熟考する",
     jpBlank: "より多くの観光客を町に招致する方法を(   )",
@@ -27788,7 +27788,7 @@ const units = {
   {
     wordNo: 1706,
     word: "assured",
-    meaning: "保証してくれた",
+    meaning: "〜に保証する，確信させる",
     sentence: "The doctor (   ) me that her life was not in danger.",
     jp: "医者は彼女の命に危険はないと私に保証してくれた。",
     jpBlank: "医者は彼女の命に危険はないと私に(   )。",
@@ -27797,7 +27797,7 @@ const units = {
   {
     wordNo: 1707,
     word: "assess",
-    meaning: "査定する",
+    meaning: "〜を評価する，査定する",
     sentence: "(   ) the method's efficiency",
     jp: "その方法の効率を査定する",
     jpBlank: "その方法の効率を(   )",
@@ -27806,7 +27806,7 @@ const units = {
   {
     wordNo: 1708,
     word: "conceded",
-    meaning: "認めた",
+    meaning: "（譲歩して）〜を認める",
     sentence: "Jim finally (   ) that my proposal might be better.",
     jp: "私の提案のほうがよいかもしれないとジムはとうとう認めた。",
     jpBlank: "私の提案のほうがよいかもしれないとジムはとうとう(   )。",
@@ -27824,7 +27824,7 @@ const units = {
   {
     wordNo: 1709,
     word: "compromise",
-    meaning: "曲げる",
+    meaning: "（主義など）を曲げる",
     sentence: "(   ) my beliefs",
     jp: "私の信念を曲げる",
     jpBlank: "私の信念を(   )",
@@ -27833,7 +27833,7 @@ const units = {
   {
     wordNo: 1709,
     word: "compromise",
-    meaning: "妥協する",
+    meaning: "妥協",
     sentence: "make a (   ) about the plan",
     jp: "その計画について妥協する",
     jpBlank: "その計画について(   )",
@@ -27842,7 +27842,7 @@ const units = {
   {
     wordNo: 1710,
     word: "comprehend",
-    meaning: "理解できなかった",
+    meaning: "〜を（十分に）理解している",
     sentence: "I could not (   ) what had happened.",
     jp: "私は何が起きたのか理解できなかった。",
     jpBlank: "私は何が起きたのか(   )。",
@@ -27851,7 +27851,7 @@ const units = {
   {
     wordNo: 1711,
     word: "reconcile",
-    meaning: "折り合いをつける",
+    meaning: "（A with B）（A）を（Bと）調和させる，和解させる",
     sentence: "(   ) an ideal with reality",
     jp: "理想と現実との折り合いをつける",
     jpBlank: "理想と現実との(   )",
@@ -27860,7 +27860,7 @@ const units = {
   {
     wordNo: 1711,
     word: "reconcile",
-    meaning: "受け入れる",
+    meaning: "（oneself to 〜）（〜を）仕方なく受け入れる",
     sentence: "(   ) myself to reality",
     jp: "現実を仕方なく受け入れる",
     jpBlank: "現実を仕方なく(   )",
@@ -27869,7 +27869,7 @@ const units = {
   {
     wordNo: 1712,
     word: "instill",
-    meaning: "教える",
+    meaning: "（思想など）を（徐々に）教える，〜を植え付ける",
     sentence: "(   ) good manners in children",
     jp: "子どもたちにマナーを教える",
     jpBlank: "子どもたちにマナーを(   )",
@@ -27878,7 +27878,7 @@ const units = {
   {
     wordNo: 1713,
     word: "alert",
-    meaning: "用心している",
+    meaning: "油断のない，用心深い",
     sentence: "We are (   ) to any possible danger.",
     jp: "私たちはどんな危険にも対処できるように用心している。",
     jpBlank: "私たちはどんな危険にも対処できるように(   )。",
@@ -27887,7 +27887,7 @@ const units = {
   {
     wordNo: 1713,
     word: "alert",
-    meaning: "警報",
+    meaning: "（公的な）警告",
     sentence: "A tsunami (   ) was issued.",
     jp: "津波警報が出された。",
     jpBlank: "津波(   )が出された。",
@@ -27896,7 +27896,7 @@ const units = {
   {
     wordNo: 1714,
     word: "cognitive",
-    meaning: "認知",
+    meaning: "認知の",
     sentence: "(   ) science",
     jp: "認知科学",
     jpBlank: "(   )科学",
@@ -27923,7 +27923,7 @@ const units = {
   {
     wordNo: 1716,
     word: "vow",
-    meaning: "誓う",
+    meaning: "〜を誓う",
     sentence: "(   ) eternal love",
     jp: "永遠の愛を誓う",
     jpBlank: "永遠の愛を(   )",
@@ -27941,7 +27941,7 @@ const units = {
   {
     wordNo: 1717,
     word: "nightmare",
-    meaning: "悪夢",
+    meaning: "悪夢のようなこと",
     sentence: "Working in the rain was a (   ).",
     jp: "雨の中での作業は悪夢だった。",
     jpBlank: "雨の中での作業は(   )だった。",
@@ -27977,7 +27977,7 @@ const units = {
   {
     wordNo: 1721,
     word: "ideology",
-    meaning: "イデオロギー",
+    meaning: "イデオロギー，（政治・経済的）思想",
     sentence: "capitalist (   )",
     jp: "資本主義のイデオロギー",
     jpBlank: "資本主義の(   )",
@@ -27986,7 +27986,7 @@ const units = {
   {
     wordNo: 1722,
     word: "tolerate",
-    meaning: "耐える",
+    meaning: "〜を大目に見る，我慢する",
     sentence: "(   ) unfair treatment",
     jp: "不当な扱いに耐える",
     jpBlank: "不当な扱いに(   )",
@@ -27995,7 +27995,7 @@ const units = {
   {
     wordNo: 1723,
     word: "overlook",
-    meaning: "見落とす",
+    meaning: "〜を（うっかり）見落とす",
     sentence: "(   ) some important evidence",
     jp: "ある大切な証拠を見落とす",
     jpBlank: "ある大切な証拠を(   )",
@@ -28004,7 +28004,7 @@ const units = {
   {
     wordNo: 1723,
     word: "overlook",
-    meaning: "見逃そう",
+    meaning: "（人の欠点やミスなど）を見逃す，大目に見る",
     sentence: "I'll (   ) your mistake this time.",
     jp: "今回は君のミスを見逃そう。",
     jpBlank: "今回は君のミスを(   )。",
@@ -28013,7 +28013,7 @@ const units = {
   {
     wordNo: 1723,
     word: "overlooks",
-    meaning: "見渡せる",
+    meaning: "（場所が）〜を見渡す",
     sentence: "My room (   ) the Seine.",
     jp: "私の部屋からセーヌ川が見渡せる。",
     jpBlank: "私の部屋からセーヌ川が(   )。",
@@ -28022,7 +28022,7 @@ const units = {
   {
     wordNo: 1724,
     word: "conceive",
-    meaning: "思いつく",
+    meaning: "〜を思い浮かべる",
     sentence: "(   ) a good idea",
     jp: "よいアイデアを思いつく",
     jpBlank: "よいアイデアを(   )",
@@ -28031,7 +28031,7 @@ const units = {
   {
     wordNo: 1724,
     word: "conceived",
-    meaning: "妊娠した",
+    meaning: "〜を妊娠する",
     sentence: "Betty (   ) a child.",
     jp: "ベティは子どもを妊娠した。",
     jpBlank: "ベティは子どもを(   )。",
@@ -28040,7 +28040,7 @@ const units = {
   {
     wordNo: 1724,
     word: "conceive",
-    meaning: "想像する",
+    meaning: "（of 〜）（〜を）想像する",
     sentence: "(   ) of a world without war",
     jp: "戦争のない世界を想像する",
     jpBlank: "戦争のない世界を(   )",
@@ -28049,7 +28049,7 @@ const units = {
   {
     wordNo: 1725,
     word: "misunderstand",
-    meaning: "誤解している",
+    meaning: "（人，人の言うこと）を誤解している",
     sentence: "I am afraid you (   ) me.",
     jp: "君は私のことを誤解しているようだね。",
     jpBlank: "君は私のことを(   )ようだね。",
@@ -28058,7 +28058,7 @@ const units = {
   {
     wordNo: 1726,
     word: "keen",
-    meaning: "鋭い",
+    meaning: "（頭脳，感性などが）鋭い",
     sentence: "have a (   ) eye for talent",
     jp: "才能を見る鋭い目がある",
     jpBlank: "才能を見る(   )目がある",
@@ -28067,7 +28067,7 @@ const units = {
   {
     wordNo: 1726,
     word: "keen",
-    meaning: "好き",
+    meaning: "（be 〜 on 〜）（〜に）熱中して，好きで",
     sentence: "I am not (   ) on cabbage.",
     jp: "私はキャベツが好きじゃない。",
     jpBlank: "私はキャベツが(   )じゃない。",
@@ -28085,7 +28085,7 @@ const units = {
   {
     wordNo: 1728,
     word: "compulsory",
-    meaning: "義務",
+    meaning: "義務的な",
     sentence: "We have nine years of (   ) education in Japan.",
     jp: "日本では義務教育は9年間だ。",
     jpBlank: "日本では(   )教育は9年間だ。",
@@ -28094,7 +28094,7 @@ const units = {
   {
     wordNo: 1728,
     word: "compulsory",
-    meaning: "必修",
+    meaning: "規定の",
     sentence: "a (   ) subject",
     jp: "必修科目",
     jpBlank: "(   )科目",
@@ -28103,7 +28103,7 @@ const units = {
   {
     wordNo: 1729,
     word: "relieve",
-    meaning: "発散させる",
+    meaning: "〜を取り除く",
     sentence: "(   ) my stress",
     jp: "ストレスを発散させる",
     jpBlank: "ストレスを(   )",
@@ -28112,7 +28112,7 @@ const units = {
   {
     wordNo: 1729,
     word: "relieved",
-    meaning: "ほっとしている",
+    meaning: "〜を安心させる",
     sentence: "He looked (   ) when he heard the news.",
     jp: "彼はその知らせを聞いてほっとしているようだった。",
     jpBlank: "彼はその知らせを聞いて(   )ようだった。",
@@ -28121,7 +28121,7 @@ const units = {
   {
     wordNo: 1730,
     word: "trim",
-    meaning: "切り落とす",
+    meaning: "〜を刈り込む，切り取る",
     sentence: "(   ) the fat off the meat",
     jp: "肉から脂身を切り落とす",
     jpBlank: "肉から脂身を(   )",
@@ -28139,7 +28139,7 @@ const units = {
   {
     wordNo: 1731,
     word: "disposal",
-    meaning: "処理",
+    meaning: "処分，廃棄",
     sentence: "waste (   )",
     jp: "廃棄物処理",
     jpBlank: "廃棄物(   )",
@@ -28148,7 +28148,7 @@ const units = {
   {
     wordNo: 1731,
     word: "disposal",
-    meaning: "自由に使える",
+    meaning: "（at one's 〜）〜を自由にする",
     sentence: "have a lot of money at my (   )",
     jp: "大金が自由に使える",
     jpBlank: "大金が(   )",
@@ -28157,7 +28157,7 @@ const units = {
   {
     wordNo: 1732,
     word: "scent",
-    meaning: "香り",
+    meaning: "（花，果物の良い）香り",
     sentence: "the sweet (   ) of perfume",
     jp: "香水の甘い香り",
     jpBlank: "香水の甘い(   )",
@@ -28166,7 +28166,7 @@ const units = {
   {
     wordNo: 1732,
     word: "scent",
-    meaning: "臭い",
+    meaning: "（動物が残したそれ自身の）臭い",
     sentence: "The dogs followed the deer's (   ).",
     jp: "イヌたちはシカの臭いを追った。",
     jpBlank: "イヌたちはシカの(   )を追った。",
@@ -28184,7 +28184,7 @@ const units = {
   {
     wordNo: 1733,
     word: "grain",
-    meaning: "粒",
+    meaning: "粒，少量",
     sentence: "a (   ) of sand",
     jp: "一粒の砂",
     jpBlank: "一(   )の砂",
@@ -28229,7 +28229,7 @@ const units = {
   {
     wordNo: 1738,
     word: "spectacle",
-    meaning: "すばらしい眺め",
+    meaning: "（きわめて印象的な）光景",
     sentence: "The sunset was quite a (   ).",
     jp: "夕日は実にすばらしい眺めだった。",
     jpBlank: "夕日は実に(   )だった。",
@@ -28238,7 +28238,7 @@ const units = {
   {
     wordNo: 1738,
     word: "spectacle",
-    meaning: "見せ物",
+    meaning: "（大がかりな）見せ物",
     sentence: "The opening ceremony was a magnificent (   ).",
     jp: "その開会式は壮大な見せ物だった。",
     jpBlank: "その開会式は壮大な(   )だった。",
@@ -28247,7 +28247,7 @@ const units = {
   {
     wordNo: 1739,
     word: "altitude",
-    meaning: "高度",
+    meaning: "標高，高度",
     sentence: "at an (   ) of 10,000 meters",
     jp: "高度10000メートルで",
     jpBlank: "(   )10000メートルで",
@@ -28256,7 +28256,7 @@ const units = {
   {
     wordNo: 1740,
     word: "catastrophes",
-    meaning: "大災害",
+    meaning: "大災害，災難",
     sentence: "natural (   ) such as earthquakes, floods, and droughts",
     jp: "地震、洪水、干ばつのような自然の大災害",
     jpBlank: "地震、洪水、干ばつのような自然の(   )",
@@ -28265,7 +28265,7 @@ const units = {
   {
     wordNo: 1741,
     word: "wilderness",
-    meaning: "原野",
+    meaning: "荒野，原野",
     sentence: "Hokkaido's (   )",
     jp: "北海道の原野",
     jpBlank: "北海道の(   )",
@@ -28283,7 +28283,7 @@ const units = {
   {
     wordNo: 1742,
     word: "decaying",
-    meaning: "衰えてきている",
+    meaning: "腐敗する，衰える",
     sentence: "The queen's authority is (   ).",
     jp: "女王の権威は衰えてきている。",
     jpBlank: "女王の権威は(   )。",
@@ -28301,7 +28301,7 @@ const units = {
   {
     wordNo: 1744,
     word: "flame",
-    meaning: "火",
+    meaning: "炎",
     sentence: "a candle (   )",
     jp: "ろうそくの火",
     jpBlank: "ろうそくの(   )",
@@ -28319,7 +28319,7 @@ const units = {
   {
     wordNo: 1746,
     word: "chill",
-    meaning: "冷えた",
+    meaning: "寒気",
     sentence: "I got a (   ) from standing outside.",
     jp: "外に立っていたので冷えた。",
     jpBlank: "外に立っていたので(   )。",
@@ -28328,7 +28328,7 @@ const units = {
   {
     wordNo: 1746,
     word: "chill",
-    meaning: "冷やす",
+    meaning: "〜を冷やす",
     sentence: "(   ) a can of orange juice",
     jp: "オレンジジュースの缶を冷やす",
     jpBlank: "オレンジジュースの缶を(   )",
@@ -28337,7 +28337,7 @@ const units = {
   {
     wordNo: 1747,
     word: "thermal",
-    meaning: "熱",
+    meaning: "熱の",
     sentence: "(   ) energy",
     jp: "熱エネルギー",
     jpBlank: "(   )エネルギー",
@@ -28346,7 +28346,7 @@ const units = {
   {
     wordNo: 1748,
     word: "fertile",
-    meaning: "肥沃な",
+    meaning: "肥沃な，肥えた",
     sentence: "(   ) soil",
     jp: "肥沃な土壌",
     jpBlank: "(   )土壌",
@@ -28355,7 +28355,7 @@ const units = {
   {
     wordNo: 1749,
     word: "fossil",
-    meaning: "化石",
+    meaning: "化石化した",
     sentence: "(   ) fuel",
     jp: "化石燃料",
     jpBlank: "(   )燃料",
@@ -28373,7 +28373,7 @@ const units = {
   {
     wordNo: 1750,
     word: "exploit",
-    meaning: "利用する",
+    meaning: "（自然の力など）を利用する",
     sentence: "(   ) natural resources",
     jp: "天然資源を利用する",
     jpBlank: "天然資源を(   )",
@@ -28382,7 +28382,7 @@ const units = {
   {
     wordNo: 1750,
     word: "exploit",
-    meaning: "搾取する",
+    meaning: "〜を搾取する",
     sentence: "(   ) foreign workers",
     jp: "外国人労働者を搾取する",
     jpBlank: "外国人労働者を(   )",
@@ -28391,7 +28391,7 @@ const units = {
   {
     wordNo: 1751,
     word: "contaminated",
-    meaning: "汚染された",
+    meaning: "〜を汚染する",
     sentence: "fish (   ) with chemicals",
     jp: "化学物質で汚染された魚",
     jpBlank: "化学物質で(   )魚",
@@ -28400,7 +28400,7 @@ const units = {
   {
     wordNo: 1752,
     word: "erupt",
-    meaning: "噴火する",
+    meaning: "（火山などが）噴火する",
     sentence: "(   ) at regular intervals",
     jp: "周期的に噴火する",
     jpBlank: "周期的に(   )",
@@ -28409,7 +28409,7 @@ const units = {
   {
     wordNo: 1753,
     word: "roared",
-    meaning: "ほえた",
+    meaning: "ほえる",
     sentence: "The lion (   ).",
     jp: "ライオンがほえた。",
     jpBlank: "ライオンが(   )。",
@@ -28418,7 +28418,7 @@ const units = {
   {
     wordNo: 1753,
     word: "roar",
-    meaning: "轟音",
+    meaning: "うなり声，怒号，轟音",
     sentence: "the (   ) of the traffic",
     jp: "走る車の轟音",
     jpBlank: "走る車の(   )",
@@ -28427,7 +28427,7 @@ const units = {
   {
     wordNo: 1754,
     word: "inhabit",
-    meaning: "生息する",
+    meaning: "〜に生息している，ある",
     sentence: "birds that (   ) New Zealand",
     jp: "ニュージーランドに生息する鳥",
     jpBlank: "ニュージーランドに(   )鳥",
@@ -28436,7 +28436,7 @@ const units = {
   {
     wordNo: 1755,
     word: "nurture",
-    meaning: "育む",
+    meaning: "〜を育てる",
     sentence: "(   ) new industries",
     jp: "新たな産業を育む",
     jpBlank: "新たな産業を(   )",
@@ -28445,7 +28445,7 @@ const units = {
   {
     wordNo: 1755,
     word: "Nurture",
-    meaning: "育ち",
+    meaning: "養育，教育",
     sentence: "(   ) is above nature.",
     jp: "氏より育ち。",
     jpBlank: "氏より(   )。",
@@ -28463,7 +28463,7 @@ const units = {
   {
     wordNo: 1757,
     word: "instinct",
-    meaning: "本能的に",
+    meaning: "本能",
     sentence: "Birds learn to fly by (   ).",
     jp: "鳥は本能的に飛び方を習得する。",
     jpBlank: "鳥は(   )飛び方を習得する。",
@@ -28481,7 +28481,7 @@ const units = {
   {
     wordNo: 1758,
     word: "prey",
-    meaning: "餌食にする",
+    meaning: "（on 〜）餌食にする",
     sentence: "Cats (   ) on mice.",
     jp: "ネコはネズミを餌食にする。",
     jpBlank: "ネコはネズミを(   )。",
@@ -28490,7 +28490,7 @@ const units = {
   {
     wordNo: 1759,
     word: "anatomy",
-    meaning: "解剖学",
+    meaning: "解剖（学）",
     sentence: "study (   )",
     jp: "解剖学を勉強する",
     jpBlank: "(   )を勉強する",
@@ -28499,7 +28499,7 @@ const units = {
   {
     wordNo: 1759,
     word: "anatomy",
-    meaning: "構造",
+    meaning: "（解剖学的に見た動植物の）構造",
     sentence: "study human (   )",
     jp: "人体の構造を研究する",
     jpBlank: "人体の(   )を研究する",
@@ -28508,7 +28508,7 @@ const units = {
   {
     wordNo: 1760,
     word: "mammals",
-    meaning: "哺乳類",
+    meaning: "哺乳動物，哺乳類",
     sentence: "Whales are classified as (   ).",
     jp: "クジラは哺乳類に分類されている。",
     jpBlank: "クジラは(   )に分類されている。",
@@ -28517,7 +28517,7 @@ const units = {
   {
     wordNo: 1761,
     word: "predators",
-    meaning: "捕食動物",
+    meaning: "捕食動物，捕食者",
     sentence: "marine (   )",
     jp: "海の捕食動物",
     jpBlank: "海の(   )",
@@ -28526,7 +28526,7 @@ const units = {
   {
     wordNo: 1762,
     word: "hybrid",
-    meaning: "交配種",
+    meaning: "交配種，雑種，ハイブリッド",
     sentence: "A mule is a (   ) of a horse and a donkey.",
     jp: "ラバは馬とロバの交配種である。",
     jpBlank: "ラバは馬とロバの(   )である。",
@@ -28544,7 +28544,7 @@ const units = {
   {
     wordNo: 1764,
     word: "timber",
-    meaning: "材木",
+    meaning: "（主に英）材木",
     sentence: "a (   ) dealer",
     jp: "材木商",
     jpBlank: "(   )商",
@@ -28562,7 +28562,7 @@ const units = {
   {
     wordNo: 1765,
     word: "textile",
-    meaning: "織物",
+    meaning: "織物の",
     sentence: "the (   ) industry",
     jp: "織物業界",
     jpBlank: "(   )業界",
@@ -28571,7 +28571,7 @@ const units = {
   {
     wordNo: 1766,
     word: "fabric",
-    meaning: "布地",
+    meaning: "布地，織物",
     sentence: "sweat-absorbing (   )",
     jp: "汗を吸収しやすい布地",
     jpBlank: "汗を吸収しやすい(   )",
@@ -28580,7 +28580,7 @@ const units = {
   {
     wordNo: 1766,
     word: "fabric",
-    meaning: "構造",
+    meaning: "組織，構造",
     sentence: "the (   ) of our society",
     jp: "私たちの社会の構造",
     jpBlank: "私たちの社会の(   )",
@@ -28589,7 +28589,7 @@ const units = {
   {
     wordNo: 1767,
     word: "mill",
-    meaning: "工場",
+    meaning: "製造工場",
     sentence: "a cotton (   )",
     jp: "紡績工場",
     jpBlank: "紡績(   )",
@@ -28598,7 +28598,7 @@ const units = {
   {
     wordNo: 1768,
     word: "weave",
-    meaning: "織る",
+    meaning: "〜を織る",
     sentence: "(   ) fabric from wool",
     jp: "羊毛から布地を織る",
     jpBlank: "羊毛から布地を(   )",
@@ -28607,7 +28607,7 @@ const units = {
   {
     wordNo: 1768,
     word: "weave",
-    meaning: "編んで",
+    meaning: "〜を編む",
     sentence: "(   ) bamboo into a basket",
     jp: "竹を編んでかごを作る",
     jpBlank: "竹を(   )かごを作る",
@@ -28625,7 +28625,7 @@ const units = {
   {
     wordNo: 1770,
     word: "optimistic",
-    meaning: "楽観する",
+    meaning: "楽観的な",
     sentence: "have an (   ) view of his future",
     jp: "彼の将来を楽観する考えを持つ",
     jpBlank: "彼の将来を(   )考えを持つ",
@@ -28634,7 +28634,7 @@ const units = {
   {
     wordNo: 1771,
     word: "patriotic",
-    meaning: "愛国的になる",
+    meaning: "（人，言動などが）愛国的な",
     sentence: "People feel more (   ) when they are abroad.",
     jp: "人は海外に出ると愛国的になるものだ。",
     jpBlank: "人は海外に出ると(   )ものだ。",
@@ -28670,7 +28670,7 @@ const units = {
   {
     wordNo: 1773,
     word: "naughty",
-    meaning: "いたずらっ子",
+    meaning: "いたずらな",
     sentence: "Sam is really (   ), but at the same time he is so cute.",
     jp: "サムは本当にいたずらっ子だけど、同時にかわいいんだ。",
     jpBlank: "サムは本当に(   )だけど、同時にかわいいんだ。",
@@ -28679,7 +28679,7 @@ const units = {
   {
     wordNo: 1774,
     word: "arrogant",
-    meaning: "傲慢に",
+    meaning: "傲慢な",
     sentence: "Society's elite tend to be (   ).",
     jp: "社会のエリートは傲慢になりがちだ。",
     jpBlank: "社会のエリートは(   )なりがちだ。",
@@ -28688,7 +28688,7 @@ const units = {
   {
     wordNo: 1775,
     word: "vigorous",
-    meaning: "精力的な",
+    meaning: "（人，活動が）精力的な",
     sentence: "a (   ) supporter",
     jp: "精力的な支持者",
     jpBlank: "(   )支持者",
@@ -28715,7 +28715,7 @@ const units = {
   {
     wordNo: 1776,
     word: "humble",
-    meaning: "貧しい",
+    meaning: "卑しい，貧しい",
     sentence: "children of (   ) backgrounds",
     jp: "貧しい家の子どもたち",
     jpBlank: "(   )家の子どもたち",
@@ -28724,7 +28724,7 @@ const units = {
   {
     wordNo: 1777,
     word: "eligible",
-    meaning: "資格を持つ",
+    meaning: "資格のある",
     sentence: "become (   ) to vote",
     jp: "選挙で投票する資格を持つ",
     jpBlank: "選挙で投票する(   )",
@@ -28733,7 +28733,7 @@ const units = {
   {
     wordNo: 1778,
     word: "courtesy",
-    meaning: "礼儀",
+    meaning: "礼儀正しさ",
     sentence: "common (   )",
     jp: "当たり前の礼儀",
     jpBlank: "当たり前の(   )",
@@ -28742,7 +28742,7 @@ const units = {
   {
     wordNo: 1779,
     word: "resilient",
-    meaning: "立ち直りが早い",
+    meaning: "回復の早い，回復力のある",
     sentence: "a remarkably (   ) man",
     jp: "驚くほど立ち直りが早い男",
     jpBlank: "驚くほど(   )男",
@@ -28751,7 +28751,7 @@ const units = {
   {
     wordNo: 1780,
     word: "inclined",
-    meaning: "傾向にある",
+    meaning: "（be 〜 to do）〜する傾向がある",
     sentence: "People are (   ) to judge someone by their appearance.",
     jp: "人は人を外見で判断する傾向にある。",
     jpBlank: "人は人を外見で判断する(   )。",
@@ -28760,7 +28760,7 @@ const units = {
   {
     wordNo: 1780,
     word: "inclined",
-    meaning: "みようと思う",
+    meaning: "〜したい気持ちだ",
     sentence: "feel (   ) to believe him",
     jp: "彼を信じてみようと思う",
     jpBlank: "彼を信じて(   )",
@@ -28769,7 +28769,7 @@ const units = {
   {
     wordNo: 1781,
     word: "haunted",
-    meaning: "つきまとわれている",
+    meaning: "（亡霊，考えなどが）〜につきまとう，出没する",
     sentence: "I am still (   ) by regret.",
     jp: "まだ後悔につきまとわれている。",
     jpBlank: "まだ後悔に(   )。",
@@ -28778,7 +28778,7 @@ const units = {
   {
     wordNo: 1781,
     word: "haunt",
-    meaning: "好んで行く場所",
+    meaning: "好んで行く場所，たまり場",
     sentence: "The cafe is my favorite (   ).",
     jp: "そのカフェは私が好んで行く場所だ。",
     jpBlank: "そのカフェは私が(   )だ。",
@@ -28787,7 +28787,7 @@ const units = {
   {
     wordNo: 1782,
     word: "intent",
-    meaning: "没頭していた",
+    meaning: "（on 〜）（〜に）没頭した，決心した",
     sentence: "I was (   ) on my work.",
     jp: "仕事に没頭していた。",
     jpBlank: "仕事に(   )。",
@@ -28796,7 +28796,7 @@ const units = {
   {
     wordNo: 1782,
     word: "intent",
-    meaning: "つもり",
+    meaning: "意図",
     sentence: "It was not my (   ) to hurt you.",
     jp: "あなたを傷つけるつもりはなかった。",
     jpBlank: "あなたを傷つける(   )はなかった。",
@@ -28805,7 +28805,7 @@ const units = {
   {
     wordNo: 1783,
     word: "indulge",
-    meaning: "ふける",
+    meaning: "（in 〜）（〜に）ふける",
     sentence: "(   ) in drinking",
     jp: "飲酒にふける",
     jpBlank: "飲酒に(   )",
@@ -28814,7 +28814,7 @@ const units = {
   {
     wordNo: 1783,
     word: "indulges",
-    meaning: "思いのままにさせる",
+    meaning: "〜を思いのままにさせる",
     sentence: "someone who (   ) me",
     jp: "私を思いのままにさせる人",
     jpBlank: "私を(   )人",
@@ -28823,7 +28823,7 @@ const units = {
   {
     wordNo: 1784,
     word: "flaw",
-    meaning: "傷",
+    meaning: "傷，欠点",
     sentence: "a (   ) in the jewel",
     jp: "その宝石の傷",
     jpBlank: "その宝石の(   )",
@@ -28850,7 +28850,7 @@ const units = {
   {
     wordNo: 1787,
     word: "analogy",
-    meaning: "類似点",
+    meaning: "類似点，類推，例え",
     sentence: "draw an (   ) between the brain and a computer",
     jp: "脳をコンピュータに例え、両者の類似点を示す",
     jpBlank: "脳をコンピュータに例え、両者の(   )を示す",
@@ -28859,7 +28859,7 @@ const units = {
   {
     wordNo: 1788,
     word: "parallel",
-    meaning: "類似するもの",
+    meaning: "類似（物）",
     sentence: "have no (   ) in the 20th century",
     jp: "20世紀には類似するものがない",
     jpBlank: "20世紀には(   )がない",
@@ -28868,7 +28868,7 @@ const units = {
   {
     wordNo: 1788,
     word: "parallel",
-    meaning: "平行する",
+    meaning: "（to 〜）（〜と）平行の，類似した",
     sentence: "Two (   ) lines never meet.",
     jp: "平行する2直線は交わらない。",
     jpBlank: "(   )2直線は交わらない。",
@@ -28877,7 +28877,7 @@ const units = {
   {
     wordNo: 1789,
     word: "indispensable",
-    meaning: "不可欠だ",
+    meaning: "不可欠な",
     sentence: "Cars are (   ) to a rural lifestyle.",
     jp: "車は田舎の生活に不可欠だ。",
     jpBlank: "車は田舎の生活に(   )。",
@@ -28886,7 +28886,7 @@ const units = {
   {
     wordNo: 1790,
     word: "crucial",
-    meaning: "極めて重要な",
+    meaning: "（極めて）重大な",
     sentence: "play a (   ) role in the negotiations",
     jp: "その交渉で極めて重要な役割を果たす",
     jpBlank: "その交渉で(   )役割を果たす",
@@ -28904,7 +28904,7 @@ const units = {
   {
     wordNo: 1791,
     word: "graves",
-    meaning: "お墓",
+    meaning: "墓（穴）",
     sentence: "visit our ancestors' (   )",
     jp: "先祖のお墓参りに行く",
     jpBlank: "先祖の(   )参りに行く",
@@ -28913,7 +28913,7 @@ const units = {
   {
     wordNo: 1792,
     word: "primary",
-    meaning: "一番の",
+    meaning: "主な，第1の",
     sentence: "My (   ) concern is your well-being.",
     jp: "私の一番の関心は君の幸福だ。",
     jpBlank: "私の(   )関心は君の幸福だ。",
@@ -28922,7 +28922,7 @@ const units = {
   {
     wordNo: 1792,
     word: "primary",
-    meaning: "初期",
+    meaning: "初期の，原始の",
     sentence: "(   ) care",
     jp: "初期医療",
     jpBlank: "(   )医療",
@@ -28931,7 +28931,7 @@ const units = {
   {
     wordNo: 1793,
     word: "vital",
-    meaning: "不可欠だ",
+    meaning: "不可欠な，きわめて重要な",
     sentence: "Calcium is (   ) for healthy bones.",
     jp: "カルシウムは健康な骨に不可欠だ。",
     jpBlank: "カルシウムは健康な骨に(   )。",
@@ -28967,7 +28967,7 @@ const units = {
   {
     wordNo: 1796,
     word: "grim",
-    meaning: "厳しい",
+    meaning: "（状況などが）厳しい",
     sentence: "face a (   ) reality",
     jp: "厳しい現実に直面する",
     jpBlank: "(   )現実に直面する",
@@ -28976,7 +28976,7 @@ const units = {
   {
     wordNo: 1797,
     word: "fierce",
-    meaning: "激しい",
+    meaning: "（競争，嵐などが）激しい",
     sentence: "(   ) competition",
     jp: "激しい競争",
     jpBlank: "(   )競争",
@@ -29012,7 +29012,7 @@ const units = {
   {
     wordNo: 1799,
     word: "acute",
-    meaning: "鋭い",
+    meaning: "（知能，知覚などが）鋭い",
     sentence: "an (   ) sense of smell",
     jp: "鋭い嗅覚",
     jpBlank: "(   )嗅覚",
@@ -29021,7 +29021,7 @@ const units = {
   {
     wordNo: 1799,
     word: "acute",
-    meaning: "急性",
+    meaning: "急性の",
     sentence: "(   ) alcohol poisoning",
     jp: "急性アルコール中毒",
     jpBlank: "(   )アルコール中毒",
@@ -29041,7 +29041,7 @@ const units = {
   {
     wordNo: 1801,
     word: "misleading",
-    meaning: "誤解を招く",
+    meaning: "誤解を招く，紛らわしい",
     sentence: "a (   ) article",
     jp: "誤解を招く記事",
     jpBlank: "(   )記事",
@@ -29050,7 +29050,7 @@ const units = {
   {
     wordNo: 1802,
     word: "obscure",
-    meaning: "わかりにくい",
+    meaning: "ぼやけた，わかりにくい",
     sentence: "an (   ) explanation",
     jp: "わかりにくい説明",
     jpBlank: "(   )説明",
@@ -29068,7 +29068,7 @@ const units = {
   {
     wordNo: 1803,
     word: "mature",
-    meaning: "成熟している",
+    meaning: "成熟した，熟成した",
     sentence: "Ann is (   ) for her age.",
     jp: "アンは年の割には成熟している。",
     jpBlank: "アンは年の割には(   )。",
@@ -29077,7 +29077,7 @@ const units = {
   {
     wordNo: 1803,
     word: "mature",
-    meaning: "成長して",
+    meaning: "成熟する，熟成する",
     sentence: "(   ) into an adult",
     jp: "成長して大人になる",
     jpBlank: "(   )大人になる",
@@ -29086,7 +29086,7 @@ const units = {
   {
     wordNo: 1804,
     word: "neat",
-    meaning: "きちんと",
+    meaning: "きちんとした",
     sentence: "(   ) piles of towels",
     jp: "きちんと積まれたタオル",
     jpBlank: "(   )積まれたタオル",
@@ -29095,7 +29095,7 @@ const units = {
   {
     wordNo: 1805,
     word: "decent",
-    meaning: "まずまずの",
+    meaning: "まともな，きちんとした",
     sentence: "I am paid a (   ) salary.",
     jp: "私はまずまずの給料をもらっている。",
     jpBlank: "私は(   )給料をもらっている。",
@@ -29104,7 +29104,7 @@ const units = {
   {
     wordNo: 1806,
     word: "straightforward",
-    meaning: "わかりやすい",
+    meaning: "（方法などが）わかりやすい",
     sentence: "Installing this program is quite (   ).",
     jp: "このプログラムのインストールはかなりわかりやすい。",
     jpBlank: "このプログラムのインストールはかなり(   )。",
@@ -29113,7 +29113,7 @@ const units = {
   {
     wordNo: 1806,
     word: "straightforward",
-    meaning: "率直だ",
+    meaning: "（人や行動が）率直な",
     sentence: "He is always (   ).",
     jp: "彼はいつも率直だ。",
     jpBlank: "彼はいつも(   )。",
@@ -29122,7 +29122,7 @@ const units = {
   {
     wordNo: 1807,
     word: "sophisticated",
-    meaning: "高度な",
+    meaning: "（機械，システムが）高度な",
     sentence: "a (   ) alarm system",
     jp: "高度な警報システム",
     jpBlank: "(   )警報システム",
@@ -29131,7 +29131,7 @@ const units = {
   {
     wordNo: 1807,
     word: "sophisticated",
-    meaning: "洗練された",
+    meaning: "洗練された，教養のある",
     sentence: "a (   ) restaurant",
     jp: "洗練されたレストラン",
     jpBlank: "(   )レストラン",
@@ -29140,7 +29140,7 @@ const units = {
   {
     wordNo: 1808,
     word: "elaborate",
-    meaning: "手の込んだ",
+    meaning: "手の込んだ，凝った",
     sentence: "an (   ) meal",
     jp: "手の込んだ食事",
     jpBlank: "(   )食事",
@@ -29149,7 +29149,7 @@ const units = {
   {
     wordNo: 1808,
     word: "elaborate",
-    meaning: "練り上げる",
+    meaning: "〜を苦労して作り上げる",
     sentence: "(   ) the plan",
     jp: "計画を練り上げる",
     jpBlank: "計画を(   )",
@@ -29158,7 +29158,7 @@ const units = {
   {
     wordNo: 1808,
     word: "elaborate",
-    meaning: "詳しく述べる",
+    meaning: "（on 〜）（〜を）詳しく話す",
     sentence: "(   ) on the circumstances",
     jp: "状況を詳しく述べる",
     jpBlank: "状況を(   )",
@@ -29176,7 +29176,7 @@ const units = {
   {
     wordNo: 1809,
     word: "prompted",
-    meaning: "買う気になった",
+    meaning: "〜に促す",
     sentence: "What (   ) you to buy that?",
     jp: "どうしてそんなものを買う気になったのか。",
     jpBlank: "どうしてそんなものを(   )のか。",
@@ -29194,7 +29194,7 @@ const units = {
   {
     wordNo: 1811,
     word: "mightier",
-    meaning: "強し",
+    meaning: "強力な",
     sentence: "The pen is (   ) than the sword.",
     jp: "ペンは剣より強し。",
     jpBlank: "ペンは剣より(   )。",
@@ -29203,7 +29203,7 @@ const units = {
   {
     wordNo: 1812,
     word: "explicit",
-    meaning: "明確な",
+    meaning: "（発言や文章などが）明確な",
     sentence: "(   ) instructions",
     jp: "明確な指示",
     jpBlank: "(   )指示",
@@ -29221,7 +29221,7 @@ const units = {
   {
     wordNo: 1814,
     word: "wit",
-    meaning: "機知",
+    meaning: "機知，機知に富んだ人",
     sentence: "a man of great (   )",
     jp: "機知に富んだ男性",
     jpBlank: "(   )に富んだ男性",
@@ -29230,7 +29230,7 @@ const units = {
   {
     wordNo: 1815,
     word: "thriving",
-    meaning: "好調だ",
+    meaning: "（会社などが）好調である，繁栄する",
     sentence: "The IT industry is (   ).",
     jp: "IT業界は好調だ。",
     jpBlank: "IT業界は(   )。",
@@ -29239,7 +29239,7 @@ const units = {
   {
     wordNo: 1815,
     word: "thriving",
-    meaning: "すくすく育っている",
+    meaning: "（動［植］物などが）健康に育つ",
     sentence: "Our children are (   ).",
     jp: "うちの子どもたちはすくすく育っている。",
     jpBlank: "うちの子どもたちは(   )。",
@@ -29257,7 +29257,7 @@ const units = {
   {
     wordNo: 1816,
     word: "dim",
-    meaning: "ぼんやりした",
+    meaning: "（記憶などが）ぼんやりした",
     sentence: "a (   ) memory",
     jp: "ぼんやりした記憶",
     jpBlank: "(   )記憶",
@@ -29266,7 +29266,7 @@ const units = {
   {
     wordNo: 1816,
     word: "dim",
-    meaning: "暗くする",
+    meaning: "〜を暗くする",
     sentence: "(   ) the light",
     jp: "照明を暗くする",
     jpBlank: "照明を(   )",
@@ -29275,7 +29275,7 @@ const units = {
   {
     wordNo: 1817,
     word: "gloomy",
-    meaning: "薄暗く",
+    meaning: "薄暗い",
     sentence: "a (   ) old room",
     jp: "薄暗く古びた部屋",
     jpBlank: "(   )古びた部屋",
@@ -29284,7 +29284,7 @@ const units = {
   {
     wordNo: 1817,
     word: "gloomy",
-    meaning: "悲観的な",
+    meaning: "陰気な，悲観的な",
     sentence: "a (   ) forecast",
     jp: "悲観的な予想",
     jpBlank: "(   )予想",
@@ -29302,7 +29302,7 @@ const units = {
   {
     wordNo: 1819,
     word: "idle",
-    meaning: "何もせずに",
+    meaning: "（仕事がなく）何もしていない",
     sentence: "sit (   ) in the morning",
     jp: "午前中何もせずに座っている",
     jpBlank: "午前中(   )座っている",
@@ -29320,7 +29320,7 @@ const units = {
   {
     wordNo: 1819,
     word: "idle",
-    meaning: "何もしないで過ごす",
+    meaning: "（away）（〜を）何もしないで過ごす",
     sentence: "(   ) away the afternoon",
     jp: "午後を何もしないで過ごす",
     jpBlank: "午後を(   )",
@@ -29329,7 +29329,7 @@ const units = {
   {
     wordNo: 1820,
     word: "adverse",
-    meaning: "不都合な",
+    meaning: "（何かを行うのに）不都合な，悪い",
     sentence: "(   ) weather conditions",
     jp: "悪い、不都合な天候",
     jpBlank: "悪い、(   )天候",
@@ -29338,7 +29338,7 @@ const units = {
   {
     wordNo: 1821,
     word: "tiresome",
-    meaning: "退屈な",
+    meaning: "退屈な，うんざりする",
     sentence: "a (   ) lecture",
     jp: "退屈な講義",
     jpBlank: "(   )講義",
@@ -29347,7 +29347,7 @@ const units = {
   {
     wordNo: 1822,
     word: "clumsy",
-    meaning: "無器用だ",
+    meaning: "無器用な",
     sentence: "I am (   ) with my hands.",
     jp: "手先が無器用だ。",
     jpBlank: "手先が(   )。",
@@ -29356,7 +29356,7 @@ const units = {
   {
     wordNo: 1823,
     word: "foul",
-    meaning: "不快な",
+    meaning: "（味，臭いなどが）不快な",
     sentence: "a (   ) smell",
     jp: "不快な臭い",
     jpBlank: "(   )臭い",
@@ -29365,7 +29365,7 @@ const units = {
   {
     wordNo: 1823,
     word: "foul",
-    meaning: "反則",
+    meaning: "（スポーツなどでの）違反，ファウル",
     sentence: "A red card was given for the (   ).",
     jp: "その反則に対してレッドカードが出された。",
     jpBlank: "その(   )に対してレッドカードが出された。",
@@ -29374,7 +29374,7 @@ const units = {
   {
     wordNo: 1824,
     word: "shabby",
-    meaning: "みすぼらしい",
+    meaning: "みすぼらしい，おんぼろの",
     sentence: "a (   ) jacket",
     jp: "みすぼらしい上着",
     jpBlank: "(   )上着",
@@ -29383,7 +29383,7 @@ const units = {
   {
     wordNo: 1825,
     word: "outrageous",
-    meaning: "常軌を逸した",
+    meaning: "常軌を逸した，奇想天外な",
     sentence: "his (   ) hairstyle",
     jp: "彼の常軌を逸した髪型",
     jpBlank: "彼の(   )髪型",
@@ -29401,7 +29401,7 @@ const units = {
   {
     wordNo: 1827,
     word: "fragile",
-    meaning: "壊れやすい",
+    meaning: "壊れやすい，もろい",
     sentence: "(   ) china",
     jp: "壊れやすい陶磁器",
     jpBlank: "(   )陶磁器",
@@ -29410,7 +29410,7 @@ const units = {
   {
     wordNo: 1828,
     word: "vulnerable",
-    meaning: "弱い",
+    meaning: "傷つきやすい，弱い",
     sentence: "Paper is (   ) to moisture.",
     jp: "紙は湿気に弱い。",
     jpBlank: "紙は湿気に(   )。",
@@ -29419,7 +29419,7 @@ const units = {
   {
     wordNo: 1828,
     word: "vulnerable",
-    meaning: "かかりやすい",
+    meaning: "（非難，攻撃を）受けやすい，（病気に）かかりやすい",
     sentence: "People with high blood pressure are (   ) to heart disease.",
     jp: "高血圧の人は心臓病にかかりやすい。",
     jpBlank: "高血圧の人は心臓病に(   )。",
@@ -29428,7 +29428,7 @@ const units = {
   {
     wordNo: 1829,
     word: "static",
-    meaning: "静",
+    meaning: "静的な，（経済などで）変化のない，活気のない",
     sentence: "I got a shock from (   ) electricity.",
     jp: "静電気がぴりっときた。",
     jpBlank: "(   )電気がぴりっときた。",
@@ -29437,7 +29437,7 @@ const units = {
   {
     wordNo: 1830,
     word: "innate",
-    meaning: "先天的な",
+    meaning: "（才能などが）先天的な，生まれつきの",
     sentence: "an (   ) ability to make people laugh",
     jp: "人を笑わせる先天的な才能",
     jpBlank: "人を笑わせる(   )才能",
@@ -29446,7 +29446,7 @@ const units = {
   {
     wordNo: 1831,
     word: "exotic",
-    meaning: "外来",
+    meaning: "（動［植］物が）外来の",
     sentence: "(   ) plants",
     jp: "外来植物",
     jpBlank: "(   )植物",
@@ -29455,7 +29455,7 @@ const units = {
   {
     wordNo: 1831,
     word: "exotic",
-    meaning: "異国情緒の漂う",
+    meaning: "異国情緒のある",
     sentence: "a hotel with an (   ) atmosphere",
     jp: "異国情緒の漂うホテル",
     jpBlank: "(   )ホテル",
@@ -29464,7 +29464,7 @@ const units = {
   {
     wordNo: 1832,
     word: "tame",
-    meaning: "飼い慣らされた",
+    meaning: "飼い慣らされた，従順な",
     sentence: "a (   ) dog",
     jp: "おとなしい飼い慣らされたイヌ",
     jpBlank: "おとなしい(   )イヌ",
@@ -29473,7 +29473,7 @@ const units = {
   {
     wordNo: 1832,
     word: "tame",
-    meaning: "飼い慣らす",
+    meaning: "〜を飼い慣らす",
     sentence: "It takes a long time to (   ) a lion.",
     jp: "ライオンを飼い慣らすには時間がかかる。",
     jpBlank: "ライオンを(   )には時間がかかる。",
@@ -29482,7 +29482,7 @@ const units = {
   {
     wordNo: 1833,
     word: "manifest",
-    meaning: "明白な",
+    meaning: "明らかな",
     sentence: "a (   ) error",
     jp: "明白な間違い",
     jpBlank: "(   )間違い",
@@ -29491,7 +29491,7 @@ const units = {
   {
     wordNo: 1833,
     word: "manifest",
-    meaning: "表す",
+    meaning: "（姿勢，感情など）を明らかにする",
     sentence: "(   ) dissatisfaction",
     jp: "不満を表す",
     jpBlank: "不満を(   )",
@@ -29500,7 +29500,7 @@ const units = {
   {
     wordNo: 1834,
     word: "dense",
-    meaning: "濃い",
+    meaning: "密集した，（霧などが）濃い",
     sentence: "a (   ) fog",
     jp: "濃い霧",
     jpBlank: "(   )霧",
@@ -29518,7 +29518,7 @@ const units = {
   {
     wordNo: 1836,
     word: "consistent",
-    meaning: "一致していない",
+    meaning: "（with 〜）矛盾のない，一致している",
     sentence: "His words are not (   ) with his behavior.",
     jp: "彼の発言は行動と一致していない。",
     jpBlank: "彼の発言は行動と(   )。",
@@ -29527,7 +29527,7 @@ const units = {
   {
     wordNo: 1836,
     word: "consistent",
-    meaning: "安定した",
+    meaning: "安定した，不変の",
     sentence: "run at a (   ) pace",
     jp: "安定したペースで走る",
     jpBlank: "(   )ペースで走る",
@@ -29536,7 +29536,7 @@ const units = {
   {
     wordNo: 1837,
     word: "coherent",
-    meaning: "一貫した",
+    meaning: "一貫している",
     sentence: "give a (   ) account of the event",
     jp: "その出来事の一貫した説明をする",
     jpBlank: "その出来事の(   )説明をする",
@@ -29563,7 +29563,7 @@ const units = {
   {
     wordNo: 1840,
     word: "spontaneous",
-    meaning: "自然に起こる",
+    meaning: "自然発生的な",
     sentence: "a (   ) cheer from the crowd",
     jp: "群衆から自然に起こる声援",
     jpBlank: "群衆から(   )声援",
@@ -29572,7 +29572,7 @@ const units = {
   {
     wordNo: 1841,
     word: "mock",
-    meaning: "模擬",
+    meaning: "模擬の，見せかけの",
     sentence: "a (   ) exam",
     jp: "模擬試験",
     jpBlank: "(   )試験",
@@ -29581,7 +29581,7 @@ const units = {
   {
     wordNo: 1841,
     word: "mock",
-    meaning: "まねる",
+    meaning: "（からかって）〜をまねる",
     sentence: "(   ) the way the teacher talks",
     jp: "その先生の話し方をまねる",
     jpBlank: "その先生の話し方を(   )",
@@ -29590,7 +29590,7 @@ const units = {
   {
     wordNo: 1841,
     word: "mock",
-    meaning: "ばかにする",
+    meaning: "〜をあざける",
     sentence: "Don't (   ) me any more.",
     jp: "これ以上私をばかにするな。",
     jpBlank: "これ以上私を(   )な。",
@@ -29599,7 +29599,7 @@ const units = {
   {
     wordNo: 1842,
     word: "collective",
-    meaning: "集団",
+    meaning: "集団の，共同の",
     sentence: "(   ) leadership",
     jp: "集団指導体制",
     jpBlank: "(   )指導体制",
@@ -29608,7 +29608,7 @@ const units = {
   {
     wordNo: 1843,
     word: "vertical",
-    meaning: "垂直の",
+    meaning: "垂直の，縦の",
     sentence: "draw a (   ) line",
     jp: "垂直の線を引く",
     jpBlank: "(   )線を引く",
@@ -29617,7 +29617,7 @@ const units = {
   {
     wordNo: 1844,
     word: "ongoing",
-    meaning: "進行中の",
+    meaning: "進行中の，継続中の",
     sentence: "an (   ) project",
     jp: "進行中の計画",
     jpBlank: "(   )計画",
@@ -29626,7 +29626,7 @@ const units = {
   {
     wordNo: 1845,
     word: "tender",
-    meaning: "柔らかい",
+    meaning: "（肉などが）柔らかい",
     sentence: "a (   ) sirloin steak",
     jp: "柔らかいサーロインステーキ",
     jpBlank: "(   )サーロインステーキ",
@@ -29635,7 +29635,7 @@ const units = {
   {
     wordNo: 1845,
     word: "tender",
-    meaning: "優しい",
+    meaning: "（愛情があり）優しい",
     sentence: "his (   ) smile",
     jp: "彼の優しい微笑み",
     jpBlank: "彼の(   )微笑み",
@@ -29644,7 +29644,7 @@ const units = {
   {
     wordNo: 1845,
     word: "tender",
-    meaning: "弱い",
+    meaning: "（皮膚などが）弱い",
     sentence: "(   ) skin",
     jp: "弱い皮膚",
     jpBlank: "(   )皮膚",
@@ -29653,7 +29653,7 @@ const units = {
   {
     wordNo: 1846,
     word: "upright",
-    meaning: "直立",
+    meaning: "直立して",
     sentence: "walk (   )",
     jp: "直立歩行する",
     jpBlank: "(   )歩行する",
@@ -29671,7 +29671,7 @@ const units = {
   {
     wordNo: 1847,
     word: "ease",
-    meaning: "容易に",
+    meaning: "簡単さ",
     sentence: "pass the exam with (   )",
     jp: "その試験に容易に受かる",
     jpBlank: "その試験に(   )受かる",
@@ -29680,7 +29680,7 @@ const units = {
   {
     wordNo: 1847,
     word: "ease",
-    meaning: "和らげる",
+    meaning: "（痛み，心配など）を和らげる，楽にする",
     sentence: "(   ) the symptoms of a cold",
     jp: "かぜの症状を和らげる",
     jpBlank: "かぜの症状を(   )",
@@ -29698,7 +29698,7 @@ const units = {
   {
     wordNo: 1848,
     word: "rusted",
-    meaning: "さびていた",
+    meaning: "さびる",
     sentence: "The pipe (   ).",
     jp: "そのパイプはさびていた。",
     jpBlank: "そのパイプは(   )。",
@@ -29707,7 +29707,7 @@ const units = {
   {
     wordNo: 1849,
     word: "stains",
-    meaning: "汚れ",
+    meaning: "シミ，汚れ",
     sentence: "remove stubborn oil (   )",
     jp: "頑固な油汚れをとる",
     jpBlank: "頑固な油(   )をとる",
@@ -29716,7 +29716,7 @@ const units = {
   {
     wordNo: 1849,
     word: "stain",
-    meaning: "汚す",
+    meaning: "〜にシミをつける，〜を汚す",
     sentence: "(   ) my shirt",
     jp: "私のシャツを汚す",
     jpBlank: "私のシャツを(   )",
@@ -29734,7 +29734,7 @@ const units = {
   {
     wordNo: 1851,
     word: "texture",
-    meaning: "食感",
+    meaning: "感触，手触り",
     sentence: "This beef has a chewy (   ).",
     jp: "この肉は歯ごたえのある食感だ。",
     jpBlank: "この肉は歯ごたえのある(   )だ。",
@@ -29743,7 +29743,7 @@ const units = {
   {
     wordNo: 1852,
     word: "preliminary",
-    meaning: "事前の",
+    meaning: "予備的な，事前の",
     sentence: "(   ) market research",
     jp: "事前の市場調査",
     jpBlank: "(   )市場調査",
@@ -29752,7 +29752,7 @@ const units = {
   {
     wordNo: 1852,
     word: "preliminary",
-    meaning: "予選",
+    meaning: "予選の",
     sentence: "a (   ) round",
     jp: "予選",
     jpBlank: "(   )",
@@ -29770,7 +29770,7 @@ const units = {
   {
     wordNo: 1853,
     word: "mandatory",
-    meaning: "義務づけられている",
+    meaning: "義務的な",
     sentence: "Wearing helmets is (   ) for all cyclists.",
     jp: "ヘルメット着用が自転車に乗る人すべてに義務づけられている。",
     jpBlank: "ヘルメット着用が自転車に乗る人すべてに(   )。",
@@ -29779,7 +29779,7 @@ const units = {
   {
     wordNo: 1854,
     word: "indigenous",
-    meaning: "固有の",
+    meaning: "（動［植］物，民族が）固有の",
     sentence: "a people (   ) to Australia",
     jp: "オーストラリア固有の民族",
     jpBlank: "オーストラリア(   )民族",
@@ -29797,7 +29797,7 @@ const units = {
   {
     wordNo: 1856,
     word: "multiply",
-    meaning: "増やす",
+    meaning: "〜を増やす",
     sentence: "(   ) our profits",
     jp: "私たちの利益を増やす",
     jpBlank: "私たちの利益を(   )",
@@ -29806,7 +29806,7 @@ const units = {
   {
     wordNo: 1856,
     word: "multiplied",
-    meaning: "かける",
+    meaning: "（A by B）（A）に（Bを）掛ける",
     sentence: "8 (   ) by 6 is 48.",
     jp: "8かける6は48。",
     jpBlank: "8(   )6は48。",
@@ -29815,7 +29815,7 @@ const units = {
   {
     wordNo: 1856,
     word: "multiply",
-    meaning: "増殖する",
+    meaning: "増える",
     sentence: "Insects (   ) in summer.",
     jp: "昆虫は夏に増殖する。",
     jpBlank: "昆虫は夏に(   )。",
@@ -29824,7 +29824,7 @@ const units = {
   {
     wordNo: 1857,
     word: "soared",
-    meaning: "急騰した",
+    meaning: "（価格，温度が）急上昇する",
     sentence: "Land prices have (   ) in the last few years.",
     jp: "ここ数年で地価が急騰した。",
     jpBlank: "ここ数年で地価が(   )。",
@@ -29833,7 +29833,7 @@ const units = {
   {
     wordNo: 1857,
     word: "soared",
-    meaning: "舞い上がった",
+    meaning: "（鳥が）舞い上がる",
     sentence: "An eagle (   ) in the sky.",
     jp: "ワシが空高く舞い上がった。",
     jpBlank: "ワシが空高く(   )。",
@@ -29842,7 +29842,7 @@ const units = {
   {
     wordNo: 1858,
     word: "diminished",
-    meaning: "減少した",
+    meaning: "減少する",
     sentence: "His influence (   ) with time.",
     jp: "彼の影響力は時間と共に減少した。",
     jpBlank: "彼の影響力は時間と共に(   )。",
@@ -29851,7 +29851,7 @@ const units = {
   {
     wordNo: 1859,
     word: "accumulate",
-    meaning: "蓄積する",
+    meaning: "〜を蓄積する",
     sentence: "(   ) knowledge",
     jp: "知識を蓄積する",
     jpBlank: "知識を(   )",
@@ -29860,7 +29860,7 @@ const units = {
   {
     wordNo: 1859,
     word: "accumulate",
-    meaning: "蓄積し",
+    meaning: "蓄積する",
     sentence: "Fat tends to (   ) around the hips.",
     jp: "脂肪は腰回りに蓄積しがちだ。",
     jpBlank: "脂肪は腰回りに(   )がちだ。",
@@ -29869,7 +29869,7 @@ const units = {
   {
     wordNo: 1860,
     word: "exceed",
-    meaning: "上回る",
+    meaning: "〜を越える",
     sentence: "(   ) the speed limit",
     jp: "制限速度を上回る",
     jpBlank: "制限速度を(   )",
@@ -29878,7 +29878,7 @@ const units = {
   {
     wordNo: 1861,
     word: "abundant",
-    meaning: "豊富だ",
+    meaning: "豊富な",
     sentence: "Canada is (   ) in natural resources.",
     jp: "カナダは天然資源が豊富だ。",
     jpBlank: "カナダは天然資源が(   )。",
@@ -29887,7 +29887,7 @@ const units = {
   {
     wordNo: 1862,
     word: "ample",
-    meaning: "十分な",
+    meaning: "豊富な",
     sentence: "give him (   ) opportunity to succeed",
     jp: "成功する十分な機会を彼に与える",
     jpBlank: "成功する(   )機会を彼に与える",
@@ -29896,7 +29896,7 @@ const units = {
   {
     wordNo: 1863,
     word: "gross",
-    meaning: "総",
+    meaning: "総計の",
     sentence: "the (   ) national product",
     jp: "国民総生産",
     jpBlank: "国民(   )生産",
@@ -29905,7 +29905,7 @@ const units = {
   {
     wordNo: 1863,
     word: "gross",
-    meaning: "ひどかった",
+    meaning: "（食べ物，行動などが）ひどい",
     sentence: "His behavior was really (   ).",
     jp: "彼の行動は本当にひどかった。",
     jpBlank: "彼の行動は本当に(   )。",
@@ -29914,7 +29914,7 @@ const units = {
   {
     wordNo: 1864,
     word: "infinite",
-    meaning: "無数の",
+    meaning: "無限の",
     sentence: "an (   ) number of stars",
     jp: "無数の星",
     jpBlank: "(   )星",
@@ -29932,7 +29932,7 @@ const units = {
   {
     wordNo: 1865,
     word: "sole",
-    meaning: "底",
+    meaning: "足の裏，靴底",
     sentence: "a shoe with a rubber (   )",
     jp: "ゴム底の靴",
     jpBlank: "ゴム(   )の靴",
@@ -29941,7 +29941,7 @@ const units = {
   {
     wordNo: 1866,
     word: "heap",
-    meaning: "山",
+    meaning: "（積み重ねられたものの）山",
     sentence: "gather fallen leaves into a (   )",
     jp: "落ち葉を集めて山にする",
     jpBlank: "落ち葉を集めて(   )にする",
@@ -29950,7 +29950,7 @@ const units = {
   {
     wordNo: 1866,
     word: "heap",
-    meaning: "大盛りの",
+    meaning: "（a 〜 of 〜）たくさんの〜",
     sentence: "a (   ) of French fries",
     jp: "大盛りのフライドポテト",
     jpBlank: "(   )フライドポテト",
@@ -29959,7 +29959,7 @@ const units = {
   {
     wordNo: 1867,
     word: "fraction",
-    meaning: "ほんの一部",
+    meaning: "少量",
     sentence: "only a (   ) of the cost",
     jp: "その費用のほんの一部",
     jpBlank: "その費用の(   )",
@@ -29968,7 +29968,7 @@ const units = {
   {
     wordNo: 1867,
     word: "fraction",
-    meaning: "端数",
+    meaning: "分数，端数",
     sentence: "round off a (   )",
     jp: "端数を切り捨てる",
     jpBlank: "(   )を切り捨てる",
@@ -29977,7 +29977,7 @@ const units = {
   {
     wordNo: 1868,
     word: "simultaneous",
-    meaning: "同時",
+    meaning: "同時の",
     sentence: "work as a (   ) interpreter",
     jp: "同時通訳を務める",
     jpBlank: "(   )通訳を務める",
@@ -30004,7 +30004,7 @@ const units = {
   {
     wordNo: 1870,
     word: "dawn",
-    meaning: "夜が明け",
+    meaning: "夜が明ける",
     sentence: "The day began to (   ).",
     jp: "夜が明け始めた。",
     jpBlank: "(   )始めた。",
@@ -30013,7 +30013,7 @@ const units = {
   {
     wordNo: 1870,
     word: "dawned",
-    meaning: "わかり始めてきた",
+    meaning: "（on 〜）（〜に）わかり始める",
     sentence: "The truth (   ) on me.",
     jp: "真相が私にわかり始めてきた。",
     jpBlank: "真相が私に(   )。",
@@ -30022,7 +30022,7 @@ const units = {
   {
     wordNo: 1871,
     word: "span",
-    meaning: "期間",
+    meaning: "（継続した）期間",
     sentence: "over a (   ) of five years",
     jp: "5年という期間に",
     jpBlank: "5年という(   )に",
@@ -30031,7 +30031,7 @@ const units = {
   {
     wordNo: 1871,
     word: "span",
-    meaning: "期間",
+    meaning: "（継続した）期間",
     sentence: "the average life (   ) of elephants",
     jp: "ゾウの生きている期間である平均寿命",
     jpBlank: "ゾウの生きている(   )である平均寿命",
@@ -30058,7 +30058,7 @@ const units = {
   {
     wordNo: 1873,
     word: "millennia",
-    meaning: "何千年",
+    meaning: "1000年間",
     sentence: "for (   )",
     jp: "何千年もの間",
     jpBlank: "(   )もの間",
@@ -30067,7 +30067,7 @@ const units = {
   {
     wordNo: 1874,
     word: "expire",
-    meaning: "期限が切れます",
+    meaning: "期限が切れる",
     sentence: "When does this license (   )?",
     jp: "この免許はいつ期限が切れますか。",
     jpBlank: "この免許はいつ(   )か。",
@@ -30076,7 +30076,7 @@ const units = {
   {
     wordNo: 1875,
     word: "postpone",
-    meaning: "延期する",
+    meaning: "〜を延期する",
     sentence: "(   ) the meeting until tomorrow",
     jp: "明日まで会議を延期する",
     jpBlank: "明日まで会議を(   )",
@@ -30085,7 +30085,7 @@ const units = {
   {
     wordNo: 1876,
     word: "periodically",
-    meaning: "時折",
+    meaning: "定期的に，周期的に，時折",
     sentence: "This old elevator breaks down (   ).",
     jp: "この古いエレベーターは時折故障する。",
     jpBlank: "この古いエレベーターは(   )故障する。",
@@ -30094,7 +30094,7 @@ const units = {
   {
     wordNo: 1877,
     word: "array",
-    meaning: "さまざまな",
+    meaning: "（an 〜 of 〜）さまざまな，多彩な",
     sentence: "a wide (   ) of seafood delicacies",
     jp: "すらりと並んださまざまな魚介の珍味",
     jpBlank: "すらりと並んだ(   )魚介の珍味",
@@ -30103,7 +30103,7 @@ const units = {
   {
     wordNo: 1878,
     word: "realm",
-    meaning: "領域",
+    meaning: "領域，領土",
     sentence: "new discoveries in the (   ) of biochemistry",
     jp: "生化学の領域における新たな発見",
     jpBlank: "生化学の(   )における新たな発見",
@@ -30121,7 +30121,7 @@ const units = {
   {
     wordNo: 1880,
     word: "boundary",
-    meaning: "境界",
+    meaning: "境界（線）",
     sentence: "The Pyrenees mountains form a natural (   ) between France and Spain.",
     jp: "ピレネー山脈はフランスとスペインの自然な境界を形成している。",
     jpBlank: "ピレネー山脈はフランスとスペインの自然な(   )を形成している。",
@@ -30130,7 +30130,7 @@ const units = {
   {
     wordNo: 1881,
     word: "spectrum",
-    meaning: "範囲の",
+    meaning: "（思想・活動などの）範囲",
     sentence: "appeal to a wide (   ) of voters",
     jp: "幅広い範囲の有権者に訴える",
     jpBlank: "幅広い(   )有権者に訴える",
@@ -30139,7 +30139,7 @@ const units = {
   {
     wordNo: 1881,
     word: "spectrum",
-    meaning: "スペクトル",
+    meaning: "（光の）スペクトル",
     sentence: "the invisible (   ) of light",
     jp: "光の不可視スペクトル",
     jpBlank: "光の不可視(   )",
@@ -30148,7 +30148,7 @@ const units = {
   {
     wordNo: 1882,
     word: "equipped",
-    meaning: "搭載されている",
+    meaning: "〜を装備させる，備え付ける",
     sentence: "These LED lights are (   ) with artificial intelligence.",
     jp: "これらのLED照明には人工知能が搭載されている。",
     jpBlank: "これらのLED照明には人工知能が(   )。",
@@ -30157,7 +30157,7 @@ const units = {
   {
     wordNo: 1882,
     word: "equip",
-    meaning: "与える",
+    meaning: "（人）に（知識や能力などを）身につけさせる",
     sentence: "(   ) my son with good education",
     jp: "息子に十分な教育を与える",
     jpBlank: "息子に十分な教育を(   )",
@@ -30166,7 +30166,7 @@ const units = {
   {
     wordNo: 1883,
     word: "transmit",
-    meaning: "伝える",
+    meaning: "〜を送る，伝える",
     sentence: "(   ) news all around the world",
     jp: "世界中にニュースを伝える",
     jpBlank: "世界中にニュースを(   )",
@@ -30175,7 +30175,7 @@ const units = {
   {
     wordNo: 1883,
     word: "transmit",
-    meaning: "うつす",
+    meaning: "（病気など）をうつす",
     sentence: "(   ) a disease",
     jp: "病気をうつす",
     jpBlank: "病気を(   )",
@@ -30184,7 +30184,7 @@ const units = {
   {
     wordNo: 1884,
     word: "endowed",
-    meaning: "授けられている",
+    meaning: "〜を授ける",
     sentence: "He is (   ) with a sense of humor.",
     jp: "彼にはユーモアのセンスが授けられている。",
     jpBlank: "彼にはユーモアのセンスが(   )。",
@@ -30193,7 +30193,7 @@ const units = {
   {
     wordNo: 1885,
     word: "inherit",
-    meaning: "受け継ぐ",
+    meaning: "〜を受け継ぐ",
     sentence: "(   ) the land from my grandfather",
     jp: "祖父からその土地を受け継ぐ",
     jpBlank: "祖父からその土地を(   )",
@@ -30202,7 +30202,7 @@ const units = {
   {
     wordNo: 1886,
     word: "retrieve",
-    meaning: "回収する",
+    meaning: "〜を回収する，取り戻す",
     sentence: "(   ) the flight recorder",
     jp: "フライトレコーダーを回収する",
     jpBlank: "フライトレコーダーを(   )",
@@ -30211,7 +30211,7 @@ const units = {
   {
     wordNo: 1886,
     word: "retrieve",
-    meaning: "検索する",
+    meaning: "（ファイルなど）を検索する",
     sentence: "(   ) a file",
     jp: "ファイルを検索する",
     jpBlank: "ファイルを(   )",
@@ -30220,7 +30220,7 @@ const units = {
   {
     wordNo: 1887,
     word: "displaced",
-    meaning: "取って代わった",
+    meaning: "〜に取って代わる",
     sentence: "Natural gas has (   ) coal.",
     jp: "天然ガスが石炭に取って代わった。",
     jpBlank: "天然ガスが石炭に(   )。",
@@ -30229,7 +30229,7 @@ const units = {
   {
     wordNo: 1887,
     word: "displaced",
-    meaning: "追い出される",
+    meaning: "（戦争，災害などで）〜を（故郷などから）追い出す",
     sentence: "be (   ) by the civil war",
     jp: "内戦に追い出される",
     jpBlank: "内戦に(   )",
@@ -30247,7 +30247,7 @@ const units = {
   {
     wordNo: 1888,
     word: "bonds",
-    meaning: "債",
+    meaning: "公債，社債",
     sentence: "buy government (   )",
     jp: "国債を買う",
     jpBlank: "国(   )を買う",
@@ -30256,7 +30256,7 @@ const units = {
   {
     wordNo: 1889,
     word: "hospitality",
-    meaning: "おもてなし",
+    meaning: "もてなし，歓待",
     sentence: "Thank you for your kind (   ).",
     jp: "親切なおもてなしに感謝します。",
     jpBlank: "親切な(   )に感謝します。",
@@ -30265,7 +30265,7 @@ const units = {
   {
     wordNo: 1890,
     word: "certificate",
-    meaning: "証明書",
+    meaning: "証明書，免許状，鑑定書",
     sentence: "a birth certificate, a marriage (   )",
     jp: "出生証明書、結婚証明書",
     jpBlank: "出生証明書、結婚(   )",
@@ -30283,7 +30283,7 @@ const units = {
   {
     wordNo: 1892,
     word: "outlet",
-    meaning: "コンセント",
+    meaning: "（電気の）コンセント",
     sentence: "plug a vacuum cleaner into the (   )",
     jp: "掃除機をコンセントに差し込む",
     jpBlank: "掃除機を(   )に差し込む",
@@ -30292,7 +30292,7 @@ const units = {
   {
     wordNo: 1892,
     word: "outlet",
-    meaning: "店",
+    meaning: "（販売）店",
     sentence: "an (   ) for a famous brand",
     jp: "有名ブランドの直営店",
     jpBlank: "有名ブランドの直営(   )",
@@ -30301,7 +30301,7 @@ const units = {
   {
     wordNo: 1892,
     word: "outlet",
-    meaning: "はけ口",
+    meaning: "（感情などの）はけ口",
     sentence: "an (   ) for her frustration",
     jp: "彼女の欲求不満のはけ口",
     jpBlank: "彼女の欲求不満の(   )",
@@ -30310,7 +30310,7 @@ const units = {
   {
     wordNo: 1893,
     word: "accommodations",
-    meaning: "宿泊施設",
+    meaning: "（（米）-s）宿泊施設",
     sentence: "student (   )",
     jp: "学生用の宿泊施設",
     jpBlank: "学生用の(   )",
@@ -30319,7 +30319,7 @@ const units = {
   {
     wordNo: 1894,
     word: "haven",
-    meaning: "回避地",
+    meaning: "避難所，保護区",
     sentence: "The island is a popular tax (   ).",
     jp: "その島は人気のある税金回避地だ。",
     jpBlank: "その島は人気のある税金(   )だ。",
@@ -30328,7 +30328,7 @@ const units = {
   {
     wordNo: 1895,
     word: "venue",
-    meaning: "開催地",
+    meaning: "開催地，会場",
     sentence: "a (   ) for the World Cup",
     jp: "ワールドカップの開催地",
     jpBlank: "ワールドカップの(   )",
@@ -30346,7 +30346,7 @@ const units = {
   {
     wordNo: 1897,
     word: "pavement",
-    meaning: "歩道",
+    meaning: "（主に英）歩道",
     sentence: "bicycles left on the (   )",
     jp: "歩道上に放置された自転車",
     jpBlank: "(   )上に放置された自転車",
@@ -30355,7 +30355,7 @@ const units = {
   {
     wordNo: 1898,
     word: "pedestrian",
-    meaning: "歩行者用の",
+    meaning: "歩行者",
     sentence: "a (   ) bridge",
     jp: "歩行者用の橋",
     jpBlank: "(   )橋",
@@ -30364,7 +30364,7 @@ const units = {
   {
     wordNo: 1899,
     word: "excursion",
-    meaning: "遠足",
+    meaning: "小旅行，遠足",
     sentence: "a school (   ) to a zoo",
     jp: "動物園への遠足",
     jpBlank: "動物園への(   )",
@@ -30373,7 +30373,7 @@ const units = {
   {
     wordNo: 1900,
     word: "shipping",
-    meaning: "送料",
+    meaning: "（商品の）発送",
     sentence: "Free (   ) anywhere within Japan.",
     jp: "日本国内ならどこでも送料無料。",
     jpBlank: "日本国内ならどこでも(   )無料。",
@@ -30393,7 +30393,7 @@ const units = {
   {
     wordNo: 1901,
     word: "thread",
-    meaning: "糸を通す",
+    meaning: "〜に糸を通す",
     sentence: "(   ) a needle",
     jp: "針に糸を通す",
     jpBlank: "針に(   )",
@@ -30402,7 +30402,7 @@ const units = {
   {
     wordNo: 1902,
     word: "ornaments",
-    meaning: "飾り",
+    meaning: "（小さな）飾り，置物",
     sentence: "Christmas tree (   )",
     jp: "クリスマスツリーの飾り",
     jpBlank: "クリスマスツリーの(   )",
@@ -30411,7 +30411,7 @@ const units = {
   {
     wordNo: 1903,
     word: "cosmetics",
-    meaning: "化粧品",
+    meaning: "（-s）化粧品",
     sentence: "buy (   ) at a duty-free shop",
     jp: "免税店で化粧品を買う",
     jpBlank: "免税店で(   )を買う",
@@ -30420,7 +30420,7 @@ const units = {
   {
     wordNo: 1903,
     word: "cosmetic",
-    meaning: "美容",
+    meaning: "美容の，化粧（用）の",
     sentence: "undergo (   ) surgery on my eyelids",
     jp: "まぶたの美容整形手術を受ける",
     jpBlank: "まぶたの(   )整形手術を受ける",
@@ -30429,7 +30429,7 @@ const units = {
   {
     wordNo: 1904,
     word: "chamber",
-    meaning: "室",
+    meaning: "部屋",
     sentence: "a gas (   )",
     jp: "ガス室",
     jpBlank: "ガス(   )",
@@ -30438,7 +30438,7 @@ const units = {
   {
     wordNo: 1904,
     word: "chamber",
-    meaning: "会議所",
+    meaning: "（協会などの）会議所，議院",
     sentence: "a (   ) of commerce and industry",
     jp: "商工会議所",
     jpBlank: "商工(   )",
@@ -30456,7 +30456,7 @@ const units = {
   {
     wordNo: 1905,
     word: "commodities",
-    meaning: "必需品",
+    meaning: "有用なもの",
     sentence: "basic (   )",
     jp: "基本的な生活必需品",
     jpBlank: "基本的な生活(   )",
@@ -30474,7 +30474,7 @@ const units = {
   {
     wordNo: 1906,
     word: "dwell",
-    meaning: "くどくど考える",
+    meaning: "（on 〜）（〜をくどくど）考える",
     sentence: "(   ) on the past",
     jp: "過去についてくどくど考える",
     jpBlank: "過去について(   )",
@@ -30483,7 +30483,7 @@ const units = {
   {
     wordNo: 1907,
     word: "acoustic",
-    meaning: "音響",
+    meaning: "音響の",
     sentence: "great (   ) effects",
     jp: "すばらしい音響効果",
     jpBlank: "すばらしい(   )効果",
@@ -30492,7 +30492,7 @@ const units = {
   {
     wordNo: 1907,
     word: "acoustic",
-    meaning: "アコースティック",
+    meaning: "（アンプを用いない）アコースティックの",
     sentence: "an (   ) guitar",
     jp: "アコースティックギター",
     jpBlank: "(   )ギター",
@@ -30501,7 +30501,7 @@ const units = {
   {
     wordNo: 1908,
     word: "recipe",
-    meaning: "調理法",
+    meaning: "レシピ，調理法",
     sentence: "learn the (   ) for this stew",
     jp: "このシチューの調理法を学ぶ",
     jpBlank: "このシチューの(   )を学ぶ",
@@ -30510,7 +30510,7 @@ const units = {
   {
     wordNo: 1908,
     word: "recipe",
-    meaning: "引き起こすもの",
+    meaning: "秘訣，原因",
     sentence: "a (   ) for disaster",
     jp: "大惨事を引き起こすもの",
     jpBlank: "大惨事を(   )",
@@ -30519,7 +30519,7 @@ const units = {
   {
     wordNo: 1909,
     word: "intake",
-    meaning: "摂取",
+    meaning: "摂取（量）",
     sentence: "a high fat (   )",
     jp: "高脂肪摂取",
     jpBlank: "高脂肪(   )",
@@ -30528,7 +30528,7 @@ const units = {
   {
     wordNo: 1910,
     word: "precedes",
-    meaning: "前に来る",
+    meaning: "〜に先行する",
     sentence: "In English, the subject (   ) the verb.",
     jp: "英語では主語は動詞の前に来る。",
     jpBlank: "英語では主語は動詞の(   )。",
@@ -30537,7 +30537,7 @@ const units = {
   {
     wordNo: 1911,
     word: "phases",
-    meaning: "段階",
+    meaning: "段階，位相",
     sentence: "four (   ) in the lifecycle of a butterfly",
     jp: "チョウの一生の4つの段階",
     jpBlank: "チョウの一生の4つの(   )",
@@ -30546,7 +30546,7 @@ const units = {
   {
     wordNo: 1912,
     word: "priority",
-    meaning: "最優先",
+    meaning: "優先（事項）",
     sentence: "Safety is our highest (   ).",
     jp: "安全が最優先だ。",
     jpBlank: "安全が(   )だ。",
@@ -30564,7 +30564,7 @@ const units = {
   {
     wordNo: 1913,
     word: "premises",
-    meaning: "敷地",
+    meaning: "（-s）（建物を含めた）敷地",
     sentence: "Smoking is not allowed on the (   ).",
     jp: "敷地内は禁煙です。",
     jpBlank: "(   )内は禁煙です。",
@@ -30573,7 +30573,7 @@ const units = {
   {
     wordNo: 1914,
     word: "tomb",
-    meaning: "墓",
+    meaning: "墓，古墳",
     sentence: "offer flowers before my grandfather's (   )",
     jp: "祖父の墓の前に花を供える",
     jpBlank: "祖父の(   )の前に花を供える",
@@ -30582,7 +30582,7 @@ const units = {
   {
     wordNo: 1915,
     word: "legend",
-    meaning: "伝説",
+    meaning: "伝説，言い伝え",
     sentence: "according to (   )",
     jp: "伝説によると",
     jpBlank: "(   )によると",
@@ -30609,7 +30609,7 @@ const units = {
   {
     wordNo: 1917,
     word: "ritual",
-    meaning: "儀式",
+    meaning: "（宗教的）儀式",
     sentence: "perform a (   )",
     jp: "儀式を行う",
     jpBlank: "(   )を行う",
@@ -30627,7 +30627,7 @@ const units = {
   {
     wordNo: 1918,
     word: "worship",
-    meaning: "崇拝",
+    meaning: "崇拝，礼拝",
     sentence: "an object of (   )",
     jp: "崇拝の対象",
     jpBlank: "(   )の対象",
@@ -30636,7 +30636,7 @@ const units = {
   {
     wordNo: 1918,
     word: "worship",
-    meaning: "崇拝する",
+    meaning: "〜を崇拝する",
     sentence: "(   ) an idol",
     jp: "偶像を崇拝する",
     jpBlank: "偶像を(   )",
@@ -30645,7 +30645,7 @@ const units = {
   {
     wordNo: 1918,
     word: "worship",
-    meaning: "お参りする",
+    meaning: "（神社などに）お参りする",
     sentence: "(   ) at a shrine",
     jp: "神社でお参りする",
     jpBlank: "神社で(   )",
@@ -30654,7 +30654,7 @@ const units = {
   {
     wordNo: 1919,
     word: "doctrine",
-    meaning: "教義",
+    meaning: "（宗教上などの）教義",
     sentence: "follow Jewish (   )",
     jp: "ユダヤ教の教義に従う",
     jpBlank: "ユダヤ教の(   )に従う",
@@ -30672,7 +30672,7 @@ const units = {
   {
     wordNo: 1921,
     word: "sins",
-    meaning: "罪",
+    meaning: "（宗教上，道徳上の）罪",
     sentence: "confess my (   )",
     jp: "罪を認める",
     jpBlank: "(   )を認める",
@@ -30699,7 +30699,7 @@ const units = {
   {
     wordNo: 1923,
     word: "confess",
-    meaning: "自白する",
+    meaning: "（to 〜）（〜を）自白する",
     sentence: "(   ) to the crime",
     jp: "犯罪を自白する",
     jpBlank: "犯罪を(   )",
@@ -30708,7 +30708,7 @@ const units = {
   {
     wordNo: 1923,
     word: "confess",
-    meaning: "認める",
+    meaning: "〜を認める",
     sentence: "(   ) my ignorance",
     jp: "無知を認める",
     jpBlank: "無知を(   )",
@@ -30717,7 +30717,7 @@ const units = {
   {
     wordNo: 1924,
     word: "carve",
-    meaning: "刻む",
+    meaning: "〜を彫る，刻む",
     sentence: "(   ) her initials into a tree",
     jp: "木に彼女のイニシャルを刻む",
     jpBlank: "木に彼女のイニシャルを(   )",
@@ -30726,7 +30726,7 @@ const units = {
   {
     wordNo: 1925,
     word: "murmur",
-    meaning: "ささやく",
+    meaning: "つぶやく",
     sentence: "(   ) in her ear",
     jp: "彼女の耳元でささやく",
     jpBlank: "彼女の耳元で(   )",
@@ -30744,7 +30744,7 @@ const units = {
   {
     wordNo: 1927,
     word: "oral",
-    meaning: "口述",
+    meaning: "口述の",
     sentence: "a 15-minute (   ) exam",
     jp: "15分間の口述試験",
     jpBlank: "15分間の(   )試験",
@@ -30753,7 +30753,7 @@ const units = {
   {
     wordNo: 1927,
     word: "oral",
-    meaning: "口腔",
+    meaning: "口の",
     sentence: "(   ) surgery",
     jp: "口腔外科",
     jpBlank: "(   )外科",
@@ -30771,7 +30771,7 @@ const units = {
   {
     wordNo: 1929,
     word: "linguistic",
-    meaning: "言語",
+    meaning: "言語の，言語学の",
     sentence: "a child's (   ) ability",
     jp: "子どもの言語能力",
     jpBlank: "子どもの(   )能力",
@@ -30780,7 +30780,7 @@ const units = {
   {
     wordNo: 1930,
     word: "metaphor",
-    meaning: "比喩表現",
+    meaning: "隠喩，比喩",
     sentence: "The rose is a (   ) for love in the West.",
     jp: "西洋ではバラは愛の比喩表現だ。",
     jpBlank: "西洋ではバラは愛の(   )だ。",
@@ -30798,7 +30798,7 @@ const units = {
   {
     wordNo: 1932,
     word: "narrative",
-    meaning: "語り",
+    meaning: "語り，物語",
     sentence: "a first-person (   )",
     jp: "一人称の語り",
     jpBlank: "一人称の(   )",
@@ -30807,7 +30807,7 @@ const units = {
   {
     wordNo: 1933,
     word: "plot",
-    meaning: "筋",
+    meaning: "（小説，演劇などの）筋",
     sentence: "the (   ) of the movie",
     jp: "その映画の筋",
     jpBlank: "その映画の(   )",
@@ -30816,7 +30816,7 @@ const units = {
   {
     wordNo: 1933,
     word: "plot",
-    meaning: "陰謀",
+    meaning: "悪だくみ，陰謀",
     sentence: "He was involved in the (   ).",
     jp: "彼はその陰謀に荷担していた。",
     jpBlank: "彼はその(   )に荷担していた。",
@@ -30825,7 +30825,7 @@ const units = {
   {
     wordNo: 1934,
     word: "draft",
-    meaning: "原稿",
+    meaning: "下書き，草稿",
     sentence: "write a (   ) of my speech",
     jp: "スピーチの原稿を書く",
     jpBlank: "スピーチの(   )を書く",
@@ -30834,7 +30834,7 @@ const units = {
   {
     wordNo: 1934,
     word: "drafted",
-    meaning: "徴兵される",
+    meaning: "〜を徴兵する",
     sentence: "be (   ) into the army",
     jp: "陸軍に徴兵される",
     jpBlank: "陸軍に(   )",
@@ -30843,7 +30843,7 @@ const units = {
   {
     wordNo: 1934,
     word: "draft",
-    meaning: "生ビール",
+    meaning: "（〜 beer）生の（ビール）",
     sentence: "drink (   ) beer",
     jp: "生ビールを飲む",
     jpBlank: "(   )を飲む",
@@ -30852,7 +30852,7 @@ const units = {
   {
     wordNo: 1935,
     word: "manuscript",
-    meaning: "原稿",
+    meaning: "（手書きの）原稿，写本",
     sentence: "a finished (   )",
     jp: "完成原稿",
     jpBlank: "完成(   )",
@@ -30870,7 +30870,7 @@ const units = {
   {
     wordNo: 1937,
     word: "slang",
-    meaning: "俗語",
+    meaning: "（集合的に）俗語",
     sentence: "\"Cool\" is (   ) for \"nice.\"",
     jp: "「cool」は「nice」の俗語だ。",
     jpBlank: "「cool」は「nice」の(   )だ。",
@@ -30879,7 +30879,7 @@ const units = {
   {
     wordNo: 1938,
     word: "riddle",
-    meaning: "なぞなぞ",
+    meaning: "なぞなぞ，謎",
     sentence: "Can you solve this (   )?",
     jp: "このなぞなぞがわかるかな。",
     jpBlank: "この(   )がわかるかな。",
@@ -30888,7 +30888,7 @@ const units = {
   {
     wordNo: 1939,
     word: "exhibited",
-    meaning: "展示されている",
+    meaning: "〜を展示する",
     sentence: "posters (   ) in the hall",
     jp: "ホールに展示されているポスター",
     jpBlank: "ホールに(   )ポスター",
@@ -30897,7 +30897,7 @@ const units = {
   {
     wordNo: 1939,
     word: "exhibit",
-    meaning: "見せる",
+    meaning: "〜を示す",
     sentence: "(   ) a great talent for music",
     jp: "音楽の素晴らしい才能を見せる",
     jpBlank: "音楽の素晴らしい才能を(   )",
@@ -30906,7 +30906,7 @@ const units = {
   {
     wordNo: 1939,
     word: "exhibits",
-    meaning: "展示品",
+    meaning: "展示物，展覧会",
     sentence: "dinosaur (   )",
     jp: "恐竜の展示品",
     jpBlank: "恐竜の(   )",
@@ -30915,7 +30915,7 @@ const units = {
   {
     wordNo: 1940,
     word: "portray",
-    meaning: "描く",
+    meaning: "〜を描く",
     sentence: "(   ) the character as a selfish person",
     jp: "利己的な人間としてその人物を描く",
     jpBlank: "利己的な人間としてその人物を(   )",
@@ -30924,7 +30924,7 @@ const units = {
   {
     wordNo: 1941,
     word: "depicting",
-    meaning: "描いた",
+    meaning: "（主に文字や絵や彫刻などで）〜を描く",
     sentence: "a painting (   ) a hunting scene",
     jp: "狩猟の場面を描いた絵画",
     jpBlank: "狩猟の場面を(   )絵画",
@@ -30933,7 +30933,7 @@ const units = {
   {
     wordNo: 1942,
     word: "landmark",
-    meaning: "名所",
+    meaning: "目印，名所",
     sentence: "The Sagrada Familia is a (   ) in Barcelona.",
     jp: "サグラダ・ファミリアはバルセロナの名所だ。",
     jpBlank: "サグラダ・ファミリアはバルセロナの(   )だ。",
@@ -30951,7 +30951,7 @@ const units = {
   {
     wordNo: 1943,
     word: "teasing",
-    meaning: "からかう",
+    meaning: "〜をからかう，冷やかす",
     sentence: "Stop (   ) him!",
     jp: "彼をからかうのをやめて。",
     jpBlank: "彼を(   )のをやめて。",
@@ -30960,7 +30960,7 @@ const units = {
   {
     wordNo: 1944,
     word: "delighted",
-    meaning: "喜んだ",
+    meaning: "〜を喜ばせる",
     sentence: "I was (   ) to hear the news.",
     jp: "私はその知らせを聞いて喜んだ。",
     jpBlank: "私はその知らせを聞いて(   )。",
@@ -30969,7 +30969,7 @@ const units = {
   {
     wordNo: 1944,
     word: "delight",
-    meaning: "喜んだ",
+    meaning: "（大）喜び",
     sentence: "to his (   )",
     jp: "彼が喜んだことに",
     jpBlank: "彼が(   )ことに",
@@ -30978,7 +30978,7 @@ const units = {
   {
     wordNo: 1945,
     word: "astonished",
-    meaning: "仰天した",
+    meaning: "〜を（とても）驚かせる",
     sentence: "We were (   ) at the unexpected news.",
     jp: "私たちはその予期せぬ知らせに仰天した。",
     jpBlank: "私たちはその予期せぬ知らせに(   )。",
@@ -30987,7 +30987,7 @@ const units = {
   {
     wordNo: 1946,
     word: "dread",
-    meaning: "恐れる",
+    meaning: "〜を恐れる",
     sentence: "(   ) going to the dentist",
     jp: "歯医者に行くことを恐れる",
     jpBlank: "歯医者に行くことを(   )",
@@ -31005,7 +31005,7 @@ const units = {
   {
     wordNo: 1947,
     word: "attribute",
-    meaning: "おかげだと考える",
+    meaning: "（A to B）（A）を（B）のせいだとする",
     sentence: "(   ) his longevity to a glass of wine every day",
     jp: "彼の長生きは毎日1杯のワインのおかげだと考える",
     jpBlank: "彼の長生きは毎日1杯のワインの(   )",
@@ -31014,7 +31014,7 @@ const units = {
   {
     wordNo: 1947,
     word: "attributes",
-    meaning: "特性",
+    meaning: "特性，属性",
     sentence: "have the (   ) of a great leader",
     jp: "偉大な指導者の特性を備えている",
     jpBlank: "偉大な指導者の(   )を備えている",
@@ -31023,7 +31023,7 @@ const units = {
   {
     wordNo: 1948,
     word: "console",
-    meaning: "慰める",
+    meaning: "〜を慰める",
     sentence: "(   ) a grieving friend",
     jp: "嘆き悲しんでいる友だちを慰める",
     jpBlank: "嘆き悲しんでいる友だちを(   )",
@@ -31032,7 +31032,7 @@ const units = {
   {
     wordNo: 1949,
     word: "aroused",
-    meaning: "かき立てた",
+    meaning: "〜を呼び起こす",
     sentence: "The title (   ) our interest.",
     jp: "そのタイトルが私たちの興味をかき立てた。",
     jpBlank: "そのタイトルが私たちの興味を(   )。",
@@ -31041,7 +31041,7 @@ const units = {
   {
     wordNo: 1950,
     word: "distracted",
-    meaning: "気をそらされた",
+    meaning: "（注意，意識など）をそらす",
     sentence: "I was (   ) by someone calling my name.",
     jp: "誰かが私の名前を呼ぶ声に気をそらされた。",
     jpBlank: "誰かが私の名前を呼ぶ声に(   )。",
@@ -31050,7 +31050,7 @@ const units = {
   {
     wordNo: 1950,
     word: "distract",
-    meaning: "紛らす",
+    meaning: "〜の気を紛らす",
     sentence: "(   ) me from my worries",
     jp: "私の悩みを紛らす",
     jpBlank: "私の悩みを(   )",
@@ -31059,7 +31059,7 @@ const units = {
   {
     wordNo: 1951,
     word: "startled",
-    meaning: "驚いた",
+    meaning: "〜を驚かせる",
     sentence: "I was (   ) by his voice.",
     jp: "私は彼の声で驚いた。",
     jpBlank: "私は彼の声で(   )。",
@@ -31068,7 +31068,7 @@ const units = {
   {
     wordNo: 1952,
     word: "thrilled",
-    meaning: "ぞくぞくさせた",
+    meaning: "〜をぞくぞく［わくわく］させる",
     sentence: "Her performance (   ) me.",
     jp: "彼女の演奏は私をぞくぞくさせた。",
     jpBlank: "彼女の演奏は私を(   )。",
@@ -31077,7 +31077,7 @@ const units = {
   {
     wordNo: 1952,
     word: "thrill",
-    meaning: "わくわくした",
+    meaning: "スリル",
     sentence: "His birthday surprise gave him a (   ).",
     jp: "誕生日のサプライズに彼はわくわくした。",
     jpBlank: "誕生日のサプライズに彼は(   )。",
@@ -31086,7 +31086,7 @@ const units = {
   {
     wordNo: 1953,
     word: "humiliated",
-    meaning: "恥をかかせた",
+    meaning: "〜に恥をかかせる",
     sentence: "He (   ) me in front of my friends.",
     jp: "彼は友人の前で私に恥をかかせた。",
     jpBlank: "彼は友人の前で私に(   )。",
@@ -31095,7 +31095,7 @@ const units = {
   {
     wordNo: 1954,
     word: "adores",
-    meaning: "溺愛している",
+    meaning: "〜を熱愛している",
     sentence: "Matt (   ) his grandchildren.",
     jp: "マットは孫を溺愛している。",
     jpBlank: "マットは孫を(   )。",
@@ -31104,7 +31104,7 @@ const units = {
   {
     wordNo: 1955,
     word: "utter",
-    meaning: "発する",
+    meaning: "（叫び声など）を発する",
     sentence: "(   ) a cry of shock",
     jp: "びっくりして叫び声を発する",
     jpBlank: "びっくりして叫び声を(   )",
@@ -31122,7 +31122,7 @@ const units = {
   {
     wordNo: 1956,
     word: "exclaimed",
-    meaning: "叫んだ",
+    meaning: "（驚き，怒りなどで）叫ぶ",
     sentence: "\"Oh my God!\" she (   ).",
     jp: "「なんてことなの！」と彼女は叫んだ。",
     jpBlank: "「なんてことなの！」と彼女は(   )。",
@@ -31131,7 +31131,7 @@ const units = {
   {
     wordNo: 1957,
     word: "shed",
-    meaning: "流す",
+    meaning: "（涙など）を流す",
     sentence: "(   ) tears",
     jp: "涙を流す",
     jpBlank: "涙を(   )",
@@ -31140,7 +31140,7 @@ const units = {
   {
     wordNo: 1957,
     word: "shed",
-    meaning: "解明する",
+    meaning: "（光）を当てる",
     sentence: "(   ) light on the problem",
     jp: "問題を解明する",
     jpBlank: "問題を(   )",
@@ -31149,7 +31149,7 @@ const units = {
   {
     wordNo: 1957,
     word: "shed",
-    meaning: "払拭する",
+    meaning: "（不要なもの）を取り除く",
     sentence: "(   ) a bad image",
     jp: "悪い印象を払拭する",
     jpBlank: "悪い印象を(   )",
@@ -31158,7 +31158,7 @@ const units = {
   {
     wordNo: 1957,
     word: "sheds",
-    meaning: "脱皮する",
+    meaning: "（ヘビなどが）（皮）を脱ぐ，（木が葉っぱ）を落とす",
     sentence: "A snake regularly (   ) its skin.",
     jp: "ヘビは定期的に脱皮する。",
     jpBlank: "ヘビは定期的に(   )。",
@@ -31167,7 +31167,7 @@ const units = {
   {
     wordNo: 1958,
     word: "resent",
-    meaning: "憤慨する",
+    meaning: "〜に憤慨する",
     sentence: "(   ) my boss's rude behavior",
     jp: "上司の無礼なふるまいに憤慨する",
     jpBlank: "上司の無礼なふるまいに(   )",
@@ -31176,7 +31176,7 @@ const units = {
   {
     wordNo: 1959,
     word: "plead",
-    meaning: "懇願する",
+    meaning: "（with 〜）（〜に）懇願する",
     sentence: "(   ) with him to stay",
     jp: "彼に留まるように懇願する",
     jpBlank: "彼に留まるように(   )",
@@ -31185,7 +31185,7 @@ const units = {
   {
     wordNo: 1959,
     word: "plead",
-    meaning: "主張します",
+    meaning: "〜を申し立てる",
     sentence: "I (   ) not guilty.",
     jp: "無罪を主張します。",
     jpBlank: "無罪を(   )。",
@@ -31203,7 +31203,7 @@ const units = {
   {
     wordNo: 1960,
     word: "yearn",
-    meaning: "切望する",
+    meaning: "〜を切望する",
     sentence: "(   ) to be a pilot",
     jp: "パイロットになることを切望する",
     jpBlank: "パイロットになることを(   )",
@@ -31212,7 +31212,7 @@ const units = {
   {
     wordNo: 1961,
     word: "long",
-    meaning: "切望する",
+    meaning: "（for 〜）（〜を）切望する",
     sentence: "(   ) for peace",
     jp: "平和を切望する",
     jpBlank: "平和を(   )",
@@ -31221,7 +31221,7 @@ const units = {
   {
     wordNo: 1962,
     word: "immersed",
-    meaning: "没頭させられる",
+    meaning: "（A in B）（BにA）を没頭させる",
     sentence: "be (   ) in English",
     jp: "英語に没頭させられる",
     jpBlank: "英語に(   )",
@@ -31230,7 +31230,7 @@ const units = {
   {
     wordNo: 1963,
     word: "bewildered",
-    meaning: "当惑した",
+    meaning: "（通例，受け身）〜を当惑させる",
     sentence: "I was (   ) by endless paperwork.",
     jp: "終わりのない事務処理に当惑した。",
     jpBlank: "終わりのない事務処理に(   )。",
@@ -31239,7 +31239,7 @@ const units = {
   {
     wordNo: 1964,
     word: "despise",
-    meaning: "軽蔑する",
+    meaning: "〜を軽蔑する",
     sentence: "(   ) the neighbors because they are always gossiping",
     jp: "うわさ話ばかりしているため、近所の人たちを軽蔑する",
     jpBlank: "うわさ話ばかりしているため、近所の人たちを(   )",
@@ -31248,7 +31248,7 @@ const units = {
   {
     wordNo: 1965,
     word: "willing",
-    meaning: "嫌がらずに",
+    meaning: "（be 〜 to do）嫌がらずに〜する",
     sentence: "He was (   ) to help me.",
     jp: "彼は嫌がらずに私を助けてくれた。",
     jpBlank: "彼は(   )私を助けてくれた。",
@@ -31275,7 +31275,7 @@ const units = {
   {
     wordNo: 1967,
     word: "intimate",
-    meaning: "深い",
+    meaning: "（知識などが）深い",
     sentence: "his (   ) knowledge of Japan",
     jp: "彼の日本に関する深い知識",
     jpBlank: "彼の日本に関する(   )知識",
@@ -31293,7 +31293,7 @@ const units = {
   {
     wordNo: 1968,
     word: "aesthetic",
-    meaning: "美的な",
+    meaning: "審美眼がある",
     sentence: "develop an (   ) sense",
     jp: "美的な感覚を磨く",
     jpBlank: "(   )感覚を磨く",
@@ -31311,7 +31311,7 @@ const units = {
   {
     wordNo: 1970,
     word: "mercy",
-    meaning: "慈悲",
+    meaning: "慈悲，情け",
     sentence: "beg for (   )",
     jp: "慈悲を乞う",
     jpBlank: "(   )を乞う",
@@ -31320,7 +31320,7 @@ const units = {
   {
     wordNo: 1970,
     word: "mercy",
-    meaning: "幸い",
+    meaning: "幸運",
     sentence: "It was a (   ) that we had seat belts.",
     jp: "シートベルトをしていたのは幸いだった。",
     jpBlank: "シートベルトをしていたのは(   )だった。",
@@ -31329,7 +31329,7 @@ const units = {
   {
     wordNo: 1971,
     word: "compassion",
-    meaning: "同情する",
+    meaning: "同情，思いやり",
     sentence: "have (   ) for the victims of the crime",
     jp: "その犯罪の犠牲者たちに同情する",
     jpBlank: "その犯罪の犠牲者たちに(   )",
@@ -31338,7 +31338,7 @@ const units = {
   {
     wordNo: 1972,
     word: "impulse",
-    meaning: "衝動的に",
+    meaning: "衝動",
     sentence: "buy a ring on (   )",
     jp: "指輪を衝動的に買う",
     jpBlank: "指輪を(   )買う",
@@ -31347,7 +31347,7 @@ const units = {
   {
     wordNo: 1973,
     word: "aspirations",
-    meaning: "望み",
+    meaning: "熱望",
     sentence: "(   ) for peace",
     jp: "平和への望み",
     jpBlank: "平和への(   )",
@@ -31356,7 +31356,7 @@ const units = {
   {
     wordNo: 1974,
     word: "grief",
-    meaning: "悲しみ",
+    meaning: "（人の死などに対する）深い悲しみ",
     sentence: "Greg is in deep (   ) over her death.",
     jp: "グレッグは彼女の死に対して深い悲しみに暮れている。",
     jpBlank: "グレッグは彼女の死に対して深い(   )に暮れている。",
@@ -31365,7 +31365,7 @@ const units = {
   {
     wordNo: 1975,
     word: "contempt",
-    meaning: "軽蔑している",
+    meaning: "軽蔑",
     sentence: "feel (   ) for people obsessed with designer clothes",
     jp: "ブランドの服に夢中になっている人々を軽蔑している",
     jpBlank: "ブランドの服に夢中になっている人々を(   )",
@@ -31383,7 +31383,7 @@ const units = {
   {
     wordNo: 1976,
     word: "insulted",
-    meaning: "侮辱された",
+    meaning: "〜を侮辱する",
     sentence: "I felt (   ) when nobody agreed with me.",
     jp: "誰も賛同してくれなかったので侮辱されたと感じた。",
     jpBlank: "誰も賛同してくれなかったので(   )と感じた。",
@@ -31392,7 +31392,7 @@ const units = {
   {
     wordNo: 1977,
     word: "nuisance",
-    meaning: "迷惑なもの",
+    meaning: "迷惑（になるもの）",
     sentence: "a real (   )",
     jp: "本当に迷惑なもの",
     jpBlank: "本当に(   )",
@@ -31401,7 +31401,7 @@ const units = {
   {
     wordNo: 1978,
     word: "surge",
-    meaning: "高まり",
+    meaning: "（感情などの）高まり",
     sentence: "feel a (   ) of anger",
     jp: "怒りの高まりを感じる",
     jpBlank: "怒りの(   )を感じる",
@@ -31410,7 +31410,7 @@ const units = {
   {
     wordNo: 1978,
     word: "surge",
-    meaning: "急増",
+    meaning: "（数字など）急増",
     sentence: "a (   ) in blood sugar",
     jp: "血糖値の急増",
     jpBlank: "血糖値の(   )",
@@ -31446,7 +31446,7 @@ const units = {
   {
     wordNo: 1982,
     word: "liable",
-    meaning: "しやすい",
+    meaning: "（to do）〜しがちだ",
     sentence: "Meg is (   ) to make mistakes.",
     jp: "メグはミスをしやすい。",
     jpBlank: "メグはミスを(   )。",
@@ -31455,7 +31455,7 @@ const units = {
   {
     wordNo: 1982,
     word: "liable",
-    meaning: "しやすい",
+    meaning: "（to 〜）（病気などに）かかりやすい",
     sentence: "be (   ) to injury",
     jp: "けがをしやすい",
     jpBlank: "けがを(   )",
@@ -31464,7 +31464,7 @@ const units = {
   {
     wordNo: 1982,
     word: "liable",
-    meaning: "責任を負う",
+    meaning: "（for 〜）（〜に対して）（法的に）責任がある",
     sentence: "be (   ) for the accident",
     jp: "その事故の責任を負う",
     jpBlank: "その事故の(   )",
@@ -31473,7 +31473,7 @@ const units = {
   {
     wordNo: 1983,
     word: "thorough",
-    meaning: "徹底的な",
+    meaning: "完全な，徹底的な",
     sentence: "do a (   ) cleaning of our house",
     jp: "我が家の徹底的な掃除をする",
     jpBlank: "我が家の(   )掃除をする",
@@ -31482,7 +31482,7 @@ const units = {
   {
     wordNo: 1984,
     word: "adequate",
-    meaning: "十分だ",
+    meaning: "十分な，適切な",
     sentence: "His salary is (   ) to support his family.",
     jp: "彼の給料は家族を養うには十分だ。",
     jpBlank: "彼の給料は家族を養うには(   )。",
@@ -31491,7 +31491,7 @@ const units = {
   {
     wordNo: 1985,
     word: "overall",
-    meaning: "全体的な",
+    meaning: "全体的な，全面的な",
     sentence: "an (   ) estimate",
     jp: "全体的な見積もり",
     jpBlank: "(   )見積もり",
@@ -31500,7 +31500,7 @@ const units = {
   {
     wordNo: 1985,
     word: "Overall",
-    meaning: "全体的に見て",
+    meaning: "全体的に，全面的に",
     sentence: "(   ), prices are still high.",
     jp: "全体的に見て、物価はまだ高い。",
     jpBlank: "(   )、物価はまだ高い。",
@@ -31509,7 +31509,7 @@ const units = {
   {
     wordNo: 1986,
     word: "ultimate",
-    meaning: "最終的な",
+    meaning: "究極の，最終の",
     sentence: "our (   ) goal",
     jp: "私たちの最終的な目標",
     jpBlank: "私たちの(   )目標",
@@ -31518,7 +31518,7 @@ const units = {
   {
     wordNo: 1987,
     word: "genuine",
-    meaning: "心からの",
+    meaning: "（感情が）心からの",
     sentence: "a (   ) respect for Edison",
     jp: "エジソンに対する心からの敬意",
     jpBlank: "エジソンに対する(   )敬意",
@@ -31527,7 +31527,7 @@ const units = {
   {
     wordNo: 1987,
     word: "genuine",
-    meaning: "本物の",
+    meaning: "（絵画などが）本物の",
     sentence: "a (   ) Picasso",
     jp: "本物のピカソの作品",
     jpBlank: "(   )ピカソの作品",
@@ -31545,7 +31545,7 @@ const units = {
   {
     wordNo: 1989,
     word: "radical",
-    meaning: "抜本的な",
+    meaning: "根本的な，抜本的な",
     sentence: "the need for (   ) reform",
     jp: "抜本的な改革の必要性",
     jpBlank: "(   )改革の必要性",
@@ -31581,7 +31581,7 @@ const units = {
   {
     wordNo: 1992,
     word: "likewise",
-    meaning: "同様に",
+    meaning: "同様に，同じように",
     sentence: "I loved her, and she loved me (   ).",
     jp: "私は彼女を愛していたし、同様に彼女も私を愛していた。",
     jpBlank: "私は彼女を愛していたし、(   )彼女も私を愛していた。",
@@ -31590,7 +31590,7 @@ const units = {
   {
     wordNo: 1993,
     word: "virtually",
-    meaning: "事実上",
+    meaning: "事実上，ほとんど",
     sentence: "That is (   ) impossible.",
     jp: "それは事実上不可能だ。",
     jpBlank: "それは(   )不可能だ。",
@@ -31599,7 +31599,7 @@ const units = {
   {
     wordNo: 1994,
     word: "abruptly",
-    meaning: "不意に",
+    meaning: "不意に，突然",
     sentence: "The car in front stopped (   ).",
     jp: "前の車が不意に止まった。",
     jpBlank: "前の車が(   )止まった。",
@@ -31626,7 +31626,7 @@ const units = {
   {
     wordNo: 1996,
     word: "exclusively",
-    meaning: "専用",
+    meaning: "もっぱら，〜専用で",
     sentence: "This room is (   ) for our staff.",
     jp: "この部屋は従業員専用です。",
     jpBlank: "この部屋は従業員(   )です。",
@@ -31635,7 +31635,7 @@ const units = {
   {
     wordNo: 1997,
     word: "hence",
-    meaning: "それゆえ",
+    meaning: "だから，それゆえに",
     sentence: "The roads were icy; (   ) driving was not safe.",
     jp: "道路が凍っていた。それゆえ、車の運転は危険だった。",
     jpBlank: "道路が凍っていた。(   )、車の運転は危険だった。",
@@ -31653,7 +31653,7 @@ const units = {
   {
     wordNo: 1999,
     word: "allegedly",
-    meaning: "伝えられている",
+    meaning: "（本当かどうかはわからないが）伝えられるところによると",
     sentence: "They were (   ) involved in the murder.",
     jp: "彼らはその殺人事件に関与したと伝えられている。",
     jpBlank: "彼らはその殺人事件に関与したと(   )。",
@@ -31662,7 +31662,7 @@ const units = {
   {
     wordNo: 2000,
     word: "whereas",
-    meaning: "一方",
+    meaning: "〜だが一方",
     sentence: "Tom is quiet, (   ) his brother is rather talkative.",
     jp: "トムは無口だが、一方、彼の弟はかなりおしゃべりだ。",
     jpBlank: "トムは無口だが、(   )、彼の弟はかなりおしゃべりだ。",
@@ -31700,7 +31700,7 @@ const units = {
   {
     wordNo: 2003,
     word: "circulates",
-    meaning: "循環させる",
+    meaning: "〜を循環させる",
     sentence: "The pump (   ) hot water.",
     jp: "そのポンプは温水を循環させる。",
     jpBlank: "そのポンプは温水を(   )。",
@@ -31709,7 +31709,7 @@ const units = {
   {
     wordNo: 2004,
     word: "wane",
-    meaning: "衰え",
+    meaning: "（力・程度・色などが）衰える，（月が）欠ける",
     sentence: "His popularity began to (   ).",
     jp: "彼の人気は衰え始めた。",
     jpBlank: "彼の人気は(   )始めた。",
@@ -31718,7 +31718,7 @@ const units = {
   {
     wordNo: 2005,
     word: "deteriorate",
-    meaning: "悪化し",
+    meaning: "悪化する",
     sentence: "Water quality continues to (   ).",
     jp: "水質は悪化し続けている。",
     jpBlank: "水質は(   )続けている。",
@@ -31727,7 +31727,7 @@ const units = {
   {
     wordNo: 2006,
     word: "plunged",
-    meaning: "突っ込んだ",
+    meaning: "（into 〜）（〜に）突っ込む",
     sentence: "The car (   ) into the river.",
     jp: "車が川に突っ込んだ。",
     jpBlank: "車が川に(   )。",
@@ -31736,7 +31736,7 @@ const units = {
   {
     wordNo: 2006,
     word: "plunged",
-    meaning: "突っ込んだ",
+    meaning: "（A into B）（A）を（Bに）突っ込む",
     sentence: "She (   ) her hand into the water.",
     jp: "彼女は水に手を突っ込んだ。",
     jpBlank: "彼女は水に手を(   )。",
@@ -31745,7 +31745,7 @@ const units = {
   {
     wordNo: 2007,
     word: "backfired",
-    meaning: "裏目に出た",
+    meaning: "裏目に出る",
     sentence: "Our new policy (   ).",
     jp: "私たちの新しい方針は裏目に出た。",
     jpBlank: "私たちの新しい方針は(   )。",
@@ -31763,7 +31763,7 @@ const units = {
   {
     wordNo: 2008,
     word: "crammed",
-    meaning: "詰め込んだ",
+    meaning: "〜を詰め込む",
     sentence: "She (   ) books into her bag.",
     jp: "彼女はかばんに本を詰め込んだ。",
     jpBlank: "彼女はかばんに本を(   )。",
@@ -31781,7 +31781,7 @@ const units = {
   {
     wordNo: 2009,
     word: "speculates",
-    meaning: "投機する",
+    meaning: "（株，土地などに）投機をする",
     sentence: "He (   ) in stocks.",
     jp: "彼は株に投機する。",
     jpBlank: "彼は株に(   )。",
@@ -31799,7 +31799,7 @@ const units = {
   {
     wordNo: 2011,
     word: "vomited",
-    meaning: "吐いた",
+    meaning: "吐く",
     sentence: "I felt sick and (   ).",
     jp: "私は気分が悪くなって吐いた。",
     jpBlank: "私は気分が悪くなって(   )。",
@@ -31808,7 +31808,7 @@ const units = {
   {
     wordNo: 2011,
     word: "vomited",
-    meaning: "吐いた",
+    meaning: "〜を吐く",
     sentence: "He (   ) everything he had eaten.",
     jp: "彼は食べたものをすべて吐いた。",
     jpBlank: "彼は食べたものをすべて(   )。",
@@ -31817,7 +31817,7 @@ const units = {
   {
     wordNo: 2012,
     word: "frowned",
-    meaning: "眉をひそめた",
+    meaning: "（at 〜）（〜に）眉をひそめる，（on 〜）（〜に）難色を示す",
     sentence: "She (   ) at his behavior.",
     jp: "彼女は彼の振る舞いに眉をひそめた。",
     jpBlank: "彼女は彼の振る舞いに(   )。",
@@ -31826,7 +31826,7 @@ const units = {
   {
     wordNo: 2013,
     word: "hatched",
-    meaning: "かえった",
+    meaning: "（卵から）かえる，孵化する",
     sentence: "The chicks (   ) this morning.",
     jp: "ひなは今朝かえった。",
     jpBlank: "ひなは今朝(   )。",
@@ -31835,7 +31835,7 @@ const units = {
   {
     wordNo: 2013,
     word: "hatched",
-    meaning: "かえした",
+    meaning: "（卵から）〜をかえす",
     sentence: "The hen (   ) the eggs.",
     jp: "雌鶏が卵をかえした。",
     jpBlank: "雌鶏が卵を(   )。",
@@ -31844,7 +31844,7 @@ const units = {
   {
     wordNo: 2013,
     word: "hatched",
-    meaning: "立てた",
+    meaning: "（計画など）を企てる",
     sentence: "They (   ) a secret plan.",
     jp: "彼らは秘密の計画を立てた。",
     jpBlank: "彼らは秘密の計画を(   )。",
@@ -31853,7 +31853,7 @@ const units = {
   {
     wordNo: 2014,
     word: "clung",
-    meaning: "しがみついた",
+    meaning: "（to 〜）（〜に）固執する，しがみつく",
     sentence: "The child (   ) to his mother.",
     jp: "子どもは母親にしがみついた。",
     jpBlank: "子どもは母親に(   )。",
@@ -31862,7 +31862,7 @@ const units = {
   {
     wordNo: 2015,
     word: "adhere",
-    meaning: "忠実に従う",
+    meaning: "（to 〜）（規則，主義，法律などに）忠実に従う",
     sentence: "We (   ) to our principles.",
     jp: "私たちは自分たちの原則に忠実に従う。",
     jpBlank: "私たちは自分たちの原則に(   )。",
@@ -31871,7 +31871,7 @@ const units = {
   {
     wordNo: 2016,
     word: "collaborate",
-    meaning: "共同して働く",
+    meaning: "（to do）共同して働く",
     sentence: "Scientists (   ) to develop a vaccine.",
     jp: "科学者たちはワクチン開発のために共同して働く。",
     jpBlank: "科学者たちはワクチン開発のために(   )。",
@@ -31880,7 +31880,7 @@ const units = {
   {
     wordNo: 2017,
     word: "lag",
-    meaning: "遅れている",
+    meaning: "（behind 〜）（〜に）遅れる",
     sentence: "We (   ) behind other countries.",
     jp: "私たちはほかの国に遅れている。",
     jpBlank: "私たちはほかの国に(   )。",
@@ -31889,7 +31889,7 @@ const units = {
   {
     wordNo: 2018,
     word: "caters",
-    meaning: "要望に応える",
+    meaning: "（to 〜）（〜の要望などに）応える",
     sentence: "This hotel (   ) for tourists.",
     jp: "このホテルは旅行者の要望に応える。",
     jpBlank: "このホテルは旅行者の(   )。",
@@ -31907,7 +31907,7 @@ const units = {
   {
     wordNo: 2019,
     word: "flushed",
-    meaning: "紅潮した",
+    meaning: "（ほおなどが）紅潮する",
     sentence: "She (   ) with anger.",
     jp: "彼女は怒りで紅潮した。",
     jpBlank: "彼女は怒りで(   )。",
@@ -31916,7 +31916,7 @@ const units = {
   {
     wordNo: 2019,
     word: "flush",
-    meaning: "水を流して",
+    meaning: "〜を水で流す",
     sentence: "Please (   ) the toilet.",
     jp: "トイレの水を流してください。",
     jpBlank: "トイレの(   )ください。",
@@ -31925,7 +31925,7 @@ const units = {
   {
     wordNo: 2020,
     word: "ascribed",
-    meaning: "原因は不運にあると主張した",
+    meaning: "（A to B）（A）の原因は（Bにある）と主張する",
     sentence: "He (   ) his failure to bad luck.",
     jp: "彼は失敗の原因は不運にあると主張した。",
     jpBlank: "彼は失敗の(   )。",
@@ -31934,7 +31934,7 @@ const units = {
   {
     wordNo: 2021,
     word: "endorse",
-    meaning: "支持する",
+    meaning: "（計画，候補者など）を支持する",
     sentence: "We (   ) the proposal.",
     jp: "私たちはその提案を支持する。",
     jpBlank: "私たちはその提案を(   )。",
@@ -31943,7 +31943,7 @@ const units = {
   {
     wordNo: 2022,
     word: "disclose",
-    meaning: "明かす",
+    meaning: "〜を公表する，暴く",
     sentence: "He refused to (   ) his identity.",
     jp: "彼は正体を明かすことを拒んだ。",
     jpBlank: "彼は正体を(   )ことを拒んだ。",
@@ -31952,7 +31952,7 @@ const units = {
   {
     wordNo: 2023,
     word: "improvised",
-    meaning: "即興で作った",
+    meaning: "〜を即興で作る［歌う，演奏する］",
     sentence: "She (   ) a speech.",
     jp: "彼女はスピーチを即興で作った。",
     jpBlank: "彼女はスピーチを(   )。",
@@ -31961,7 +31961,7 @@ const units = {
   {
     wordNo: 2024,
     word: "transplanted",
-    meaning: "移植した",
+    meaning: "（花や木，器官など）を移植する",
     sentence: "Doctors (   ) a heart into the boy.",
     jp: "医師たちは少年に心臓を移植した。",
     jpBlank: "医師たちは少年に心臓を(   )。",
@@ -31979,7 +31979,7 @@ const units = {
   {
     wordNo: 2025,
     word: "encompasses",
-    meaning: "含む",
+    meaning: "〜を含む",
     sentence: "The course (   ) many disciplines.",
     jp: "その授業は多くの学問分野を含む。",
     jpBlank: "その授業は多くの学問分野を(   )。",
@@ -31988,7 +31988,7 @@ const units = {
   {
     wordNo: 2026,
     word: "forged",
-    meaning: "築いた",
+    meaning: "（関係など）を築く",
     sentence: "They (   ) a close bond.",
     jp: "彼らは緊密な絆を築いた。",
     jpBlank: "彼らは緊密な絆を(   )。",
@@ -31997,7 +31997,7 @@ const units = {
   {
     wordNo: 2026,
     word: "forged",
-    meaning: "偽造された",
+    meaning: "〜を偽造する",
     sentence: "He used a (   ) passport.",
     jp: "彼は偽造されたパスポートを使った。",
     jpBlank: "彼は(   )パスポートを使った。",
@@ -32006,7 +32006,7 @@ const units = {
   {
     wordNo: 2027,
     word: "entangled",
-    meaning: "絡まった",
+    meaning: "（be/get -ed in [with] 〜）〜に絡まる",
     sentence: "My foot got (   ) in a net.",
     jp: "私の足が網に絡まった。",
     jpBlank: "私の足が網に(   )。",
@@ -32015,7 +32015,7 @@ const units = {
   {
     wordNo: 2028,
     word: "entails",
-    meaning: "伴う",
+    meaning: "（必然的に）〜を伴う",
     sentence: "This job (   ) a lot of traveling.",
     jp: "この仕事は多くの出張を伴う。",
     jpBlank: "この仕事は多くの出張を(   )。",
@@ -32024,7 +32024,7 @@ const units = {
   {
     wordNo: 2029,
     word: "heralded",
-    meaning: "先触れとなった",
+    meaning: "〜の先触れをする",
     sentence: "The discovery (   ) a new era.",
     jp: "その発見は新しい時代の先触れとなった。",
     jpBlank: "その発見は新しい時代の(   )。",
@@ -32033,7 +32033,7 @@ const units = {
   {
     wordNo: 2030,
     word: "surpassed",
-    meaning: "上回った",
+    meaning: "〜を上回る",
     sentence: "The results (   ) our expectations.",
     jp: "結果は私たちの予想を上回った。",
     jpBlank: "結果は私たちの予想を(   )。",
@@ -32042,7 +32042,7 @@ const units = {
   {
     wordNo: 2031,
     word: "transcends",
-    meaning: "超える",
+    meaning: "（経験・理解などの限界）を超える",
     sentence: "The experience (   ) human understanding.",
     jp: "その経験は人間の理解を超える。",
     jpBlank: "その経験は人間の理解を(   )。",
@@ -32051,7 +32051,7 @@ const units = {
   {
     wordNo: 2032,
     word: "flattered",
-    meaning: "お世辞を言った",
+    meaning: "〜にお世辞を言う",
     sentence: "He (   ) her about her cooking.",
     jp: "彼は彼女の料理についてお世辞を言った。",
     jpBlank: "彼は彼女の料理について(   )。",
@@ -32060,7 +32060,7 @@ const units = {
   {
     wordNo: 2033,
     word: "enacted",
-    meaning: "制定した",
+    meaning: "（法律など）を制定する",
     sentence: "The government (   ) a new law.",
     jp: "政府は新しい法律を制定した。",
     jpBlank: "政府は新しい法律を(   )。",
@@ -32069,7 +32069,7 @@ const units = {
   {
     wordNo: 2034,
     word: "amended",
-    meaning: "修正した",
+    meaning: "（憲法・法律など）を修正する",
     sentence: "They (   ) the Constitution.",
     jp: "彼らは憲法を修正した。",
     jpBlank: "彼らは憲法を(   )。",
@@ -32078,7 +32078,7 @@ const units = {
   {
     wordNo: 2035,
     word: "kidnapped",
-    meaning: "誘拐された",
+    meaning: "〜を誘拐する",
     sentence: "The child was (   ).",
     jp: "その子は誘拐された。",
     jpBlank: "その子は(   )。",
@@ -32087,7 +32087,7 @@ const units = {
   {
     wordNo: 2036,
     word: "smuggled",
-    meaning: "密輸した",
+    meaning: "〜を密輸する",
     sentence: "They (   ) goods into the country.",
     jp: "彼らはその国へ品物を密輸した。",
     jpBlank: "彼らはその国へ品物を(   )。",
@@ -32096,7 +32096,7 @@ const units = {
   {
     wordNo: 2037,
     word: "convicted",
-    meaning: "有罪判決を受けた",
+    meaning: "〜に有罪判決を下す",
     sentence: "He was (   ) of theft.",
     jp: "彼は窃盗の有罪判決を受けた。",
     jpBlank: "彼は窃盗の(   )。",
@@ -32105,7 +32105,7 @@ const units = {
   {
     wordNo: 2037,
     word: "convict",
-    meaning: "有罪判決を受けた人",
+    meaning: "有罪判決を受けた者",
     sentence: "He is a former (   ).",
     jp: "彼は以前有罪判決を受けた人だ。",
     jpBlank: "彼は以前(   )だ。",
@@ -32114,7 +32114,7 @@ const units = {
   {
     wordNo: 2038,
     word: "hindered",
-    meaning: "妨げた",
+    meaning: "〜を妨げる",
     sentence: "The crisis (   ) economic growth.",
     jp: "危機は経済成長を妨げた。",
     jpBlank: "危機は経済成長を(   )。",
@@ -32123,7 +32123,7 @@ const units = {
   {
     wordNo: 2039,
     word: "inflicted",
-    meaning: "与えた",
+    meaning: "（A on B）（Bに A（痛み，打撃など））を与える",
     sentence: "The attack (   ) pain on innocent people.",
     jp: "攻撃は無実の人々に苦痛を与えた。",
     jpBlank: "攻撃は無実の人々に苦痛を(   )。",
@@ -32132,7 +32132,7 @@ const units = {
   {
     wordNo: 2040,
     word: "alleviated",
-    meaning: "軽減した",
+    meaning: "（苦痛・困難など）を軽減する",
     sentence: "The medicine (   ) the pain.",
     jp: "薬は痛みを軽減した。",
     jpBlank: "薬は痛みを(   )。",
@@ -32141,7 +32141,7 @@ const units = {
   {
     wordNo: 2041,
     word: "eradicate",
-    meaning: "根絶し",
+    meaning: "〜を根絶する",
     sentence: "We must (   ) the disease.",
     jp: "私たちはその病気を根絶しなければならない。",
     jpBlank: "私たちはその病気を(   )なければならない。",
@@ -32150,7 +32150,7 @@ const units = {
   {
     wordNo: 2042,
     word: "expelled",
-    meaning: "退学処分にされた",
+    meaning: "〜を追放する，〜を退学処分にする",
     sentence: "He was (   ) from school.",
     jp: "彼は学校から退学処分にされた。",
     jpBlank: "彼は学校から(   )。",
@@ -32159,7 +32159,7 @@ const units = {
   {
     wordNo: 2043,
     word: "omit",
-    meaning: "省かないで",
+    meaning: "〜を省く",
     sentence: "Do not (   ) this paragraph.",
     jp: "この段落を省かないでください。",
     jpBlank: "この段落を(   )ください。",
@@ -32168,7 +32168,7 @@ const units = {
   {
     wordNo: 2044,
     word: "discarded",
-    meaning: "捨てた",
+    meaning: "（不要品）を捨てる",
     sentence: "He (   ) an old coat.",
     jp: "彼は古いコートを捨てた。",
     jpBlank: "彼は古いコートを(   )。",
@@ -32177,7 +32177,7 @@ const units = {
   {
     wordNo: 2045,
     word: "curb",
-    meaning: "抑制し",
+    meaning: "〜を抑制する",
     sentence: "We must (   ) the spread of the disease.",
     jp: "私たちは病気の広がりを抑制しなければならない。",
     jpBlank: "私たちは病気の広がりを(   )なければならない。",
@@ -32195,7 +32195,7 @@ const units = {
   {
     wordNo: 2046,
     word: "restrained",
-    meaning: "抑制した",
+    meaning: "〜を抑制する",
     sentence: "He (   ) his anger.",
     jp: "彼は怒りを抑制した。",
     jpBlank: "彼は怒りを(   )。",
@@ -32204,7 +32204,7 @@ const units = {
   {
     wordNo: 2047,
     word: "inhibits",
-    meaning: "抑制する",
+    meaning: "〜を抑制する",
     sentence: "This drug (   ) tumor growth.",
     jp: "この薬は腫瘍の成長を抑制する。",
     jpBlank: "この薬は腫瘍の成長を(   )。",
@@ -32213,7 +32213,7 @@ const units = {
   {
     wordNo: 2048,
     word: "hampered",
-    meaning: "妨げた",
+    meaning: "（しばしば受身形で）〜を妨げる，邪魔をする",
     sentence: "Fog (   ) our search.",
     jp: "霧が私たちの捜索を妨げた。",
     jpBlank: "霧が私たちの捜索を(   )。",
@@ -32222,7 +32222,7 @@ const units = {
   {
     wordNo: 2049,
     word: "lured",
-    meaning: "誘い込んだ",
+    meaning: "〜を誘い込む",
     sentence: "The advertisement (   ) him into a trap.",
     jp: "広告は彼を罠に誘い込んだ。",
     jpBlank: "広告は彼を罠に(   )。",
@@ -32231,7 +32231,7 @@ const units = {
   {
     wordNo: 2049,
     word: "lure",
-    meaning: "魅力",
+    meaning: "魅力，誘惑",
     sentence: "The (   ) of easy money was strong.",
     jp: "楽に得られる金の魅力は強かった。",
     jpBlank: "楽に得られる金の(   )は強かった。",
@@ -32240,7 +32240,7 @@ const units = {
   {
     wordNo: 2050,
     word: "reassured",
-    meaning: "安心させた",
+    meaning: "〜を安心させる",
     sentence: "She (   ) the anxious child.",
     jp: "彼女は不安な子どもを安心させた。",
     jpBlank: "彼女は不安な子どもを(   )。",
@@ -32249,7 +32249,7 @@ const units = {
   {
     wordNo: 2051,
     word: "dictated",
-    meaning: "書き取らせた",
+    meaning: "〜を書き取らせる",
     sentence: "He (   ) a letter to his secretary.",
     jp: "彼は秘書に手紙を書き取らせた。",
     jpBlank: "彼は秘書に手紙を(   )。",
@@ -32258,7 +32258,7 @@ const units = {
   {
     wordNo: 2051,
     word: "dictate",
-    meaning: "規定する",
+    meaning: "〜を命令する，規定する",
     sentence: "The rules (   ) what we can do.",
     jp: "規則が私たちにできることを規定する。",
     jpBlank: "規則が私たちにできることを(   )。",
@@ -32267,7 +32267,7 @@ const units = {
   {
     wordNo: 2052,
     word: "provoked",
-    meaning: "引き起こした",
+    meaning: "（非難など）を引き起こす",
     sentence: "His remarks (   ) protests.",
     jp: "彼の発言は抗議を引き起こした。",
     jpBlank: "彼の発言は抗議を(   )。",
@@ -32276,7 +32276,7 @@ const units = {
   {
     wordNo: 2052,
     word: "provoke",
-    meaning: "怒らせないで",
+    meaning: "（意図的に）〜を怒らせる",
     sentence: "Do not (   ) him.",
     jp: "彼を怒らせないで。",
     jpBlank: "彼を(   )。",
@@ -32285,7 +32285,7 @@ const units = {
   {
     wordNo: 2053,
     word: "refined",
-    meaning: "洗練させた",
+    meaning: "〜を洗練させる",
     sentence: "She (   ) her writing skills.",
     jp: "彼女は文章を書く技術を洗練させた。",
     jpBlank: "彼女は文章を書く技術を(   )。",
@@ -32294,7 +32294,7 @@ const units = {
   {
     wordNo: 2054,
     word: "enlightened",
-    meaning: "啓蒙した",
+    meaning: "〜を啓蒙する",
     sentence: "The book (   ) us.",
     jp: "その本は私たちを啓蒙した。",
     jpBlank: "その本は私たちを(   )。",
@@ -32303,7 +32303,7 @@ const units = {
   {
     wordNo: 2055,
     word: "unleashed",
-    meaning: "爆発させた",
+    meaning: "（怒りなど）を爆発させる，〜の束縛を解く",
     sentence: "His words (   ) their anger.",
     jp: "彼の言葉が彼らの怒りを爆発させた。",
     jpBlank: "彼の言葉が彼らの怒りを(   )。",
@@ -32312,7 +32312,7 @@ const units = {
   {
     wordNo: 2056,
     word: "prolonged",
-    meaning: "長引かせた",
+    meaning: "（時間・期間・感情など）を長引かせる",
     sentence: "They (   ) their stay.",
     jp: "彼らは滞在を長引かせた。",
     jpBlank: "彼らは滞在を(   )。",
@@ -32321,7 +32321,7 @@ const units = {
   {
     wordNo: 2057,
     word: "mitigate",
-    meaning: "緩和し",
+    meaning: "（苦痛・影響・傷など）〜を緩和する",
     sentence: "We must (   ) the effects of climate change.",
     jp: "私たちは気候変動の影響を緩和しなければならない。",
     jpBlank: "私たちは気候変動の影響を(   )なければならない。",
@@ -32330,7 +32330,7 @@ const units = {
   {
     wordNo: 2058,
     word: "grind",
-    meaning: "ひいて",
+    meaning: "（穀物，肉など）を挽く",
     sentence: "They (   ) corn into flour.",
     jp: "彼らはトウモロコシをひいて粉にする。",
     jpBlank: "彼らはトウモロコシを(   )粉にする。",
@@ -32339,7 +32339,7 @@ const units = {
   {
     wordNo: 2059,
     word: "withstand",
-    meaning: "耐えられる",
+    meaning: "〜に耐える",
     sentence: "The building can (   ) earthquakes.",
     jp: "その建物は地震に耐えられる。",
     jpBlank: "その建物は地震に(   )。",
@@ -32348,7 +32348,7 @@ const units = {
   {
     wordNo: 2060,
     word: "exerts",
-    meaning: "働かせる",
+    meaning: "（力，影響力など）を働かせる",
     sentence: "She (   ) a strong influence on us.",
     jp: "彼女は私たちに強い影響力を働かせる。",
     jpBlank: "彼女は私たちに強い影響力を(   )。",
@@ -32357,7 +32357,7 @@ const units = {
   {
     wordNo: 2061,
     word: "summoned",
-    meaning: "召喚された",
+    meaning: "〜を呼ぶ，召喚する，喚問する",
     sentence: "The ambassador was (   ) home.",
     jp: "大使は本国に召喚された。",
     jpBlank: "大使は本国に(   )。",
@@ -32366,7 +32366,7 @@ const units = {
   {
     wordNo: 2061,
     word: "summoned",
-    meaning: "奮い立たせた",
+    meaning: "（勇気など）を奮い立たせる",
     sentence: "He (   ) all his courage.",
     jp: "彼は勇気をすべて奮い立たせた。",
     jpBlank: "彼は勇気をすべて(   )。",
@@ -32375,7 +32375,7 @@ const units = {
   {
     wordNo: 2062,
     word: "thrust",
-    meaning: "突き刺した",
+    meaning: "（刃物で）〜を突き刺す",
     sentence: "He (   ) a fork into the cheese.",
     jp: "彼はチーズにフォークを突き刺した。",
     jpBlank: "彼はチーズにフォークを(   )。",
@@ -32384,7 +32384,7 @@ const units = {
   {
     wordNo: 2062,
     word: "thrust",
-    meaning: "強く押して",
+    meaning: "〜を強く押しつける",
     sentence: "She (   ) the door shut.",
     jp: "彼女はドアを強く押して閉めた。",
     jpBlank: "彼女はドアを(   )閉めた。",
@@ -32393,7 +32393,7 @@ const units = {
   {
     wordNo: 2063,
     word: "pierced",
-    meaning: "穴を開けてもらった",
+    meaning: "〜を突き刺す，〜を突き通す",
     sentence: "She had her ears (   ).",
     jp: "彼女は耳に穴を開けてもらった。",
     jpBlank: "彼女は耳に(   )。",
@@ -32402,7 +32402,7 @@ const units = {
   {
     wordNo: 2064,
     word: "harness",
-    meaning: "利用する",
+    meaning: "（自然の力など）を利用する",
     sentence: "We (   ) the power of nature.",
     jp: "私たちは自然の力を利用する。",
     jpBlank: "私たちは自然の力を(   )。",
@@ -32411,7 +32411,7 @@ const units = {
   {
     wordNo: 2065,
     word: "excavated",
-    meaning: "発掘した",
+    meaning: "〜を発掘する",
     sentence: "They (   ) an ancient town.",
     jp: "彼らは古代の町を発掘した。",
     jpBlank: "彼らは古代の町を(   )。",
@@ -32420,7 +32420,7 @@ const units = {
   {
     wordNo: 2066,
     word: "evaded",
-    meaning: "逃れた",
+    meaning: "〜を逃れる",
     sentence: "He (   ) taxes.",
     jp: "彼は税金の支払いを逃れた。",
     jpBlank: "彼は税金の支払いを(   )。",
@@ -32429,7 +32429,7 @@ const units = {
   {
     wordNo: 2067,
     word: "embodies",
-    meaning: "具現化する",
+    meaning: "〜を具体化する",
     sentence: "The statue (   ) our ideals.",
     jp: "その像は私たちの理想を具現化する。",
     jpBlank: "その像は私たちの理想を(   )。",
@@ -32438,7 +32438,7 @@ const units = {
   {
     wordNo: 2068,
     word: "assimilated",
-    meaning: "吸収した",
+    meaning: "（食物，考えなど）を吸収する",
     sentence: "She (   ) new ideas.",
     jp: "彼女は新しい考えを吸収した。",
     jpBlank: "彼女は新しい考えを(   )。",
@@ -32447,7 +32447,7 @@ const units = {
   {
     wordNo: 2068,
     word: "assimilated",
-    meaning: "同化した",
+    meaning: "（言語，民族など）を同化する",
     sentence: "They were (   ) into society.",
     jp: "彼らは社会に同化した。",
     jpBlank: "彼らは社会に(   )。",
@@ -32456,7 +32456,7 @@ const units = {
   {
     wordNo: 2069,
     word: "discern",
-    meaning: "見分ける",
+    meaning: "〜を見分ける",
     sentence: "He could (   ) a slight difference.",
     jp: "彼はわずかな違いを見分けることができた。",
     jpBlank: "彼はわずかな違いを(   )ことができた。",
@@ -32465,7 +32465,7 @@ const units = {
   {
     wordNo: 2070,
     word: "scrutinized",
-    meaning: "詳細に調べた",
+    meaning: "〜を詳細に調べる，精査する",
     sentence: "We (   ) the document.",
     jp: "私たちは文書を詳細に調べた。",
     jpBlank: "私たちは文書を(   )。",
@@ -32474,7 +32474,7 @@ const units = {
   {
     wordNo: 2071,
     word: "streamlined",
-    meaning: "合理化した",
+    meaning: "（作業・組織など）〜を合理化する",
     sentence: "They (   ) the production process.",
     jp: "彼らは製造過程を合理化した。",
     jpBlank: "彼らは製造過程を(   )。",
@@ -32483,7 +32483,7 @@ const units = {
   {
     wordNo: 2072,
     word: "mentor",
-    meaning: "指導者",
+    meaning: "（会社，大学などでの）指導者",
     sentence: "My (   ) gave me advice.",
     jp: "私の指導者が助言をくれた。",
     jpBlank: "私の(   )が助言をくれた。",
@@ -32492,7 +32492,7 @@ const units = {
   {
     wordNo: 2072,
     word: "mentors",
-    meaning: "指導する",
+    meaning: "〜を指導する",
     sentence: "She (   ) young researchers.",
     jp: "彼女は若い研究者を指導する。",
     jpBlank: "彼女は若い研究者を(   )。",
@@ -32501,7 +32501,7 @@ const units = {
   {
     wordNo: 2073,
     word: "contemplates",
-    meaning: "熟考している",
+    meaning: "〜を熟考する",
     sentence: "She (   ) marrying him.",
     jp: "彼女は彼との結婚を熟考している。",
     jpBlank: "彼女は彼との結婚を(   )。",
@@ -32510,7 +32510,7 @@ const units = {
   {
     wordNo: 2074,
     word: "conjecture",
-    meaning: "推測する",
+    meaning: "〜を推測する",
     sentence: "We (   ) that he will win.",
     jp: "私たちは彼が勝つと推測する。",
     jpBlank: "私たちは彼が勝つと(   )。",
@@ -32519,7 +32519,7 @@ const units = {
   {
     wordNo: 2075,
     word: "presume",
-    meaning: "推定する",
+    meaning: "（人が主語）〜と推定する",
     sentence: "I (   ) that he is honest.",
     jp: "私は彼が正直だと推定する。",
     jpBlank: "私は彼が正直だと(   )。",
@@ -32528,7 +32528,7 @@ const units = {
   {
     wordNo: 2075,
     word: "presumes",
-    meaning: "前提とする",
+    meaning: "（計画などが主語）〜を前提とする",
     sentence: "This course (   ) some knowledge of Latin.",
     jp: "この授業はラテン語の知識をある程度前提とする。",
     jpBlank: "この授業はラテン語の知識をある程度(   )。",
@@ -32537,7 +32537,7 @@ const units = {
   {
     wordNo: 2076,
     word: "gauge",
-    meaning: "評価しないで",
+    meaning: "〜を（慎重に）判断する，評価する",
     sentence: "Do not (   ) others by your own standards.",
     jp: "自分の基準で他人を評価しないで。",
     jpBlank: "自分の基準で他人を(   )。",
@@ -32546,7 +32546,7 @@ const units = {
   {
     wordNo: 2077,
     word: "verify",
-    meaning: "確かめ",
+    meaning: "（事実かどうか）を確かめる，検証する",
     sentence: "We must (   ) the results.",
     jp: "私たちは結果を確かめなければならない。",
     jpBlank: "私たちは結果を(   )なければならない。",
@@ -32555,7 +32555,7 @@ const units = {
   {
     wordNo: 2078,
     word: "pledged",
-    meaning: "誓った",
+    meaning: "〜を誓う",
     sentence: "He (   ) to curb inflation.",
     jp: "彼はインフレを抑えると誓った。",
     jpBlank: "彼はインフレを抑えると(   )。",
@@ -32564,7 +32564,7 @@ const units = {
   {
     wordNo: 2079,
     word: "dismayed",
-    meaning: "狼狽させた",
+    meaning: "〜を狼狽させる",
     sentence: "The news (   ) her.",
     jp: "その知らせは彼女を狼狽させた。",
     jpBlank: "その知らせは彼女を(   )。",
@@ -32573,7 +32573,7 @@ const units = {
   {
     wordNo: 2080,
     word: "lamented",
-    meaning: "深く悲しんだ",
+    meaning: "〜を深く悲しむ，嘆く",
     sentence: "They (   ) the leader's death.",
     jp: "彼らは指導者の死を深く悲しんだ。",
     jpBlank: "彼らは指導者の死を(   )。",
@@ -32582,7 +32582,7 @@ const units = {
   {
     wordNo: 2081,
     word: "perplexed",
-    meaning: "困惑させた",
+    meaning: "〜を困惑させる",
     sentence: "The question (   ) me.",
     jp: "その質問は私を困惑させた。",
     jpBlank: "その質問は私を(   )。",
@@ -32591,7 +32591,7 @@ const units = {
   {
     wordNo: 2082,
     word: "disgusted",
-    meaning: "嫌悪を抱かせた",
+    meaning: "〜に嫌悪を抱かせる",
     sentence: "The smell (   ) me.",
     jp: "その臭いは私に嫌悪を抱かせた。",
     jpBlank: "その臭いは私に(   )。",
@@ -32609,7 +32609,7 @@ const units = {
   {
     wordNo: 2083,
     word: "evoked",
-    meaning: "呼び起こした",
+    meaning: "〜を呼び起こす",
     sentence: "The song (   ) childhood memories.",
     jp: "その歌は子どものころの記憶を呼び起こした。",
     jpBlank: "その歌は子どものころの記憶を(   )。",
@@ -32618,7 +32618,7 @@ const units = {
   {
     wordNo: 2084,
     word: "harbored",
-    meaning: "心に抱いていた",
+    meaning: "（悪意・疑いなど）を心に抱く",
     sentence: "He (   ) resentment against them.",
     jp: "彼は彼らへの恨みを心に抱いていた。",
     jpBlank: "彼は彼らへの恨みを(   )。",
@@ -32627,7 +32627,7 @@ const units = {
   {
     wordNo: 2084,
     word: "harbor",
-    meaning: "住みついている",
+    meaning: "（菌など）を住まわせる",
     sentence: "This towel may (   ) germs.",
     jp: "このタオルには細菌が住みついているかもしれない。",
     jpBlank: "このタオルには細菌が(   )かもしれない。",
@@ -32663,7 +32663,7 @@ const units = {
   {
     wordNo: 2088,
     word: "synthesis",
-    meaning: "合成",
+    meaning: "合成，統合",
     sentence: "The process involves the (   ) of proteins.",
     jp: "その過程にはタンパク質の合成が関わる。",
     jpBlank: "その過程にはタンパク質の(   )が関わる。",
@@ -32681,7 +32681,7 @@ const units = {
   {
     wordNo: 2090,
     word: "epidemic",
-    meaning: "流行病",
+    meaning: "（大）流行",
     sentence: "An (   ) spread through the town.",
     jp: "流行病が町中に広がった。",
     jpBlank: "(   )が町中に広がった。",
@@ -32690,7 +32690,7 @@ const units = {
   {
     wordNo: 2091,
     word: "obesity",
-    meaning: "肥満",
+    meaning: "（病的な）肥満",
     sentence: "Exercise helps prevent (   ).",
     jp: "運動は肥満の予防に役立つ。",
     jpBlank: "運動は(   )の予防に役立つ。",
@@ -32699,7 +32699,7 @@ const units = {
   {
     wordNo: 2092,
     word: "neuron",
-    meaning: "神経単位",
+    meaning: "ニューロン，神経単位",
     sentence: "A (   ) transmits signals.",
     jp: "神経単位が信号を伝える。",
     jpBlank: "(   )が信号を伝える。",
@@ -32726,7 +32726,7 @@ const units = {
   {
     wordNo: 2095,
     word: "placebo",
-    meaning: "偽薬",
+    meaning: "偽薬，プラシーボ",
     sentence: "Some patients received a (   ).",
     jp: "一部の患者は偽薬を投与された。",
     jpBlank: "一部の患者は(   )を投与された。",
@@ -32744,7 +32744,7 @@ const units = {
   {
     wordNo: 2097,
     word: "dehydration",
-    meaning: "脱水",
+    meaning: "脱水（症状）",
     sentence: "Drink water to avoid (   ).",
     jp: "脱水を避けるために水を飲みなさい。",
     jpBlank: "(   )を避けるために水を飲みなさい。",
@@ -32753,7 +32753,7 @@ const units = {
   {
     wordNo: 2098,
     word: "abortion",
-    meaning: "人工妊娠中絶",
+    meaning: "（妊娠）中絶（手術）",
     sentence: "They debated the issue of (   ).",
     jp: "彼らは人工妊娠中絶の問題について議論した。",
     jpBlank: "彼らは(   )の問題について議論した。",
@@ -32762,7 +32762,7 @@ const units = {
   {
     wordNo: 2099,
     word: "antibiotic",
-    meaning: "抗生物質",
+    meaning: "（通例 -s）抗生物質",
     sentence: "The doctor prescribed an (   ).",
     jp: "医師は抗生物質を処方した。",
     jpBlank: "医師は(   )を処方した。",
@@ -32771,7 +32771,7 @@ const units = {
   {
     wordNo: 2100,
     word: "psychiatry",
-    meaning: "精神医学",
+    meaning: "精神科，精神医学",
     sentence: "She specializes in (   ).",
     jp: "彼女は精神医学を専門としている。",
     jpBlank: "彼女は(   )を専門としている。",
@@ -32809,7 +32809,7 @@ const units = {
   {
     wordNo: 2104,
     word: "metabolism",
-    meaning: "新陳代謝",
+    meaning: "（新陳）代謝，代謝作用",
     sentence: "Exercise can raise your (   ).",
     jp: "運動は新陳代謝を高めることがある。",
     jpBlank: "運動は(   )を高めることがある。",
@@ -32845,7 +32845,7 @@ const units = {
   {
     wordNo: 2108,
     word: "workforce",
-    meaning: "労働力",
+    meaning: "労働人口，総労働力",
     sentence: "The company reduced its (   ).",
     jp: "その会社は労働力を削減した。",
     jpBlank: "その会社は(   )を削減した。",
@@ -32854,7 +32854,7 @@ const units = {
   {
     wordNo: 2109,
     word: "prefecture",
-    meaning: "県",
+    meaning: "県，府",
     sentence: "He lives in a northern (   ).",
     jp: "彼は北部の県に住んでいる。",
     jpBlank: "彼は北部の(   )に住んでいる。",
@@ -32872,7 +32872,7 @@ const units = {
   {
     wordNo: 2111,
     word: "autonomy",
-    meaning: "自治権",
+    meaning: "自治（権），自主性",
     sentence: "The region demanded greater (   ).",
     jp: "その地域はさらに大きな自治権を求めた。",
     jpBlank: "その地域はさらに大きな(   )を求めた。",
@@ -32881,7 +32881,7 @@ const units = {
   {
     wordNo: 2112,
     word: "delegation",
-    meaning: "代表団",
+    meaning: "代表団，使節団",
     sentence: "A (   ) visited the country.",
     jp: "代表団がその国を訪れた。",
     jpBlank: "(   )がその国を訪れた。",
@@ -32890,7 +32890,7 @@ const units = {
   {
     wordNo: 2113,
     word: "Congress",
-    meaning: "議会",
+    meaning: "（米国などの）議会，会議",
     sentence: "The bill passed through (   ).",
     jp: "法案は議会を通過した。",
     jpBlank: "法案は(   )を通過した。",
@@ -32899,7 +32899,7 @@ const units = {
   {
     wordNo: 2114,
     word: "census",
-    meaning: "国勢調査",
+    meaning: "国勢［公的］調査",
     sentence: "A (   ) is taken every ten years.",
     jp: "10年ごとに国勢調査が行われる。",
     jpBlank: "10年ごとに(   )が行われる。",
@@ -32917,7 +32917,7 @@ const units = {
   {
     wordNo: 2116,
     word: "monopoly",
-    meaning: "独占",
+    meaning: "独占（権，品），独占企業",
     sentence: "The company has a (   ) on the market.",
     jp: "その会社は市場を独占している。",
     jpBlank: "その会社は市場を(   )している。",
@@ -32926,7 +32926,7 @@ const units = {
   {
     wordNo: 2117,
     word: "surplus",
-    meaning: "黒字",
+    meaning: "（会計・財政）剰余金，黒字",
     sentence: "The company reported a (   ).",
     jp: "その会社は黒字を報告した。",
     jpBlank: "その会社は(   )を報告した。",
@@ -32944,7 +32944,7 @@ const units = {
   {
     wordNo: 2118,
     word: "expertise",
-    meaning: "専門的知識",
+    meaning: "専門的知識，専門的技術",
     sentence: "She has (   ) in this field.",
     jp: "彼女はこの分野の専門的知識を持っている。",
     jpBlank: "彼女はこの分野の(   )を持っている。",
@@ -32953,7 +32953,7 @@ const units = {
   {
     wordNo: 2119,
     word: "quota",
-    meaning: "割り当て",
+    meaning: "ノルマ，割り当て",
     sentence: "We met our monthly (   ).",
     jp: "私たちは月間の割り当てを達成した。",
     jpBlank: "私たちは月間の(   )を達成した。",
@@ -32980,7 +32980,7 @@ const units = {
   {
     wordNo: 2121,
     word: "warehouse",
-    meaning: "倉庫",
+    meaning: "倉庫，（英）問屋",
     sentence: "The goods are stored in a (   ).",
     jp: "商品は倉庫に保管されている。",
     jpBlank: "商品は(   )に保管されている。",
@@ -32989,7 +32989,7 @@ const units = {
   {
     wordNo: 2122,
     word: "peasants",
-    meaning: "小作農",
+    meaning: "（個々の）小作農",
     sentence: "The land was cultivated by (   ).",
     jp: "土地は小作農によって耕作されていた。",
     jpBlank: "土地は(   )によって耕作されていた。",
@@ -32998,7 +32998,7 @@ const units = {
   {
     wordNo: 2123,
     word: "correlation",
-    meaning: "相関関係",
+    meaning: "相関（関係）",
     sentence: "There is a (   ) between the two factors.",
     jp: "2つの要因の間には相関関係がある。",
     jpBlank: "2つの要因の間には(   )がある。",
@@ -33007,7 +33007,7 @@ const units = {
   {
     wordNo: 2124,
     word: "asymmetry",
-    meaning: "非対称",
+    meaning: "非対称，不釣り合い",
     sentence: "The design is characterized by (   ).",
     jp: "そのデザインは非対称を特徴としている。",
     jpBlank: "そのデザインは(   )を特徴としている。",
@@ -33016,7 +33016,7 @@ const units = {
   {
     wordNo: 2125,
     word: "disparity",
-    meaning: "格差",
+    meaning: "相違，不均衡",
     sentence: "We must reduce the (   ) between rich and poor.",
     jp: "私たちは貧富の格差を減らさなければならない。",
     jpBlank: "私たちは貧富の(   )を減らさなければならない。",
@@ -33025,7 +33025,7 @@ const units = {
   {
     wordNo: 2126,
     word: "divergence",
-    meaning: "乖離",
+    meaning: "乖離，相違，（数学）発散",
     sentence: "There is a (   ) between ideal and reality.",
     jp: "理想と現実の間には乖離がある。",
     jpBlank: "理想と現実の間には(   )がある。",
@@ -33034,7 +33034,7 @@ const units = {
   {
     wordNo: 2127,
     word: "clash",
-    meaning: "衝突",
+    meaning: "衝突，対立",
     sentence: "There was a (   ) between the two groups.",
     jp: "2つの集団の間に衝突があった。",
     jpBlank: "2つの集団の間に(   )があった。",
@@ -33043,7 +33043,7 @@ const units = {
   {
     wordNo: 2127,
     word: "clash",
-    meaning: "衝突する",
+    meaning: "（with 〜）衝突する",
     sentence: "Their opinions (   ) with ours.",
     jp: "彼らの意見は私たちの意見と衝突する。",
     jpBlank: "彼らの意見は私たちの意見と(   )。",
@@ -33088,7 +33088,7 @@ const units = {
   {
     wordNo: 2132,
     word: "culprit",
-    meaning: "犯人",
+    meaning: "（具体的な犯罪の）犯人",
     sentence: "The police found the real (   ).",
     jp: "警察は本当の犯人を見つけた。",
     jpBlank: "警察は本当の(   )を見つけた。",
@@ -33097,7 +33097,7 @@ const units = {
   {
     wordNo: 2132,
     word: "culprit",
-    meaning: "元凶",
+    meaning: "（何かの問題の）元凶",
     sentence: "Stress may be the (   ).",
     jp: "ストレスが元凶かもしれない。",
     jpBlank: "ストレスが(   )かもしれない。",
@@ -33124,7 +33124,7 @@ const units = {
   {
     wordNo: 2135,
     word: "peril",
-    meaning: "危機",
+    meaning: "（大きな）危機",
     sentence: "The travelers were in great (   ).",
     jp: "旅行者たちは大きな危機にあった。",
     jpBlank: "旅行者たちは大きな(   )にあった。",
@@ -33133,7 +33133,7 @@ const units = {
   {
     wordNo: 2136,
     word: "pitfall",
-    meaning: "落とし穴",
+    meaning: "（通例 -s）落とし穴，隠れた危険",
     sentence: "We must avoid this (   ).",
     jp: "私たちはこの落とし穴を避けなければならない。",
     jpBlank: "私たちはこの(   )を避けなければならない。",
@@ -33142,7 +33142,7 @@ const units = {
   {
     wordNo: 2137,
     word: "itinerary",
-    meaning: "旅程",
+    meaning: "旅程（表）",
     sentence: "Please check the travel (   ).",
     jp: "旅行の旅程を確認してください。",
     jpBlank: "旅行の(   )を確認してください。",
@@ -33169,7 +33169,7 @@ const units = {
   {
     wordNo: 2139,
     word: "commencement",
-    meaning: "卒業式",
+    meaning: "〈米〉（高校・大学の）卒業式，学位授与式",
     sentence: "She attended her son's (   ).",
     jp: "彼女は息子の卒業式に出席した。",
     jpBlank: "彼女は息子の(   )に出席した。",
@@ -33178,7 +33178,7 @@ const units = {
   {
     wordNo: 2140,
     word: "threshold",
-    meaning: "始まり",
+    meaning: "（新しいものの）始まり",
     sentence: "We are at the (   ) of a new era.",
     jp: "私たちは新時代の始まりにいる。",
     jpBlank: "私たちは新時代の(   )にいる。",
@@ -33187,7 +33187,7 @@ const units = {
   {
     wordNo: 2141,
     word: "onset",
-    meaning: "始まり",
+    meaning: "（通例良くないことの）始まり",
     sentence: "The (   ) of the disease was sudden.",
     jp: "病気の始まりは突然だった。",
     jpBlank: "病気の(   )は突然だった。",
@@ -33196,7 +33196,7 @@ const units = {
   {
     wordNo: 2142,
     word: "momentum",
-    meaning: "勢い",
+    meaning: "勢い，はずみ",
     sentence: "The movement is gaining (   ).",
     jp: "その運動は勢いを増している。",
     jpBlank: "その運動は(   )を増している。",
@@ -33205,7 +33205,7 @@ const units = {
   {
     wordNo: 2143,
     word: "deterrent",
-    meaning: "抑止力となるもの",
+    meaning: "抑止するもの",
     sentence: "The law acts as a (   ) to crime.",
     jp: "その法律は犯罪の抑止力となるものとして働く。",
     jpBlank: "その法律は犯罪の(   )として働く。",
@@ -33223,7 +33223,7 @@ const units = {
   {
     wordNo: 2145,
     word: "anthropologist",
-    meaning: "人類学者",
+    meaning: "（文化）人類学者",
     sentence: "An (   ) studied their culture.",
     jp: "人類学者が彼らの文化を研究した。",
     jpBlank: "(   )が彼らの文化を研究した。",
@@ -33232,7 +33232,7 @@ const units = {
   {
     wordNo: 2146,
     word: "internship",
-    meaning: "実務研修",
+    meaning: "実務研修，医学研修",
     sentence: "He completed a six-month (   ).",
     jp: "彼は半年間の実務研修を終えた。",
     jpBlank: "彼は半年間の(   )を終えた。",
@@ -33241,7 +33241,7 @@ const units = {
   {
     wordNo: 2147,
     word: "paradigm",
-    meaning: "理論的枠組み",
+    meaning: "理論的枠組，パラダイム",
     sentence: "The discovery changed the scientific (   ).",
     jp: "その発見は科学の理論的枠組みを変えた。",
     jpBlank: "その発見は科学の(   )を変えた。",
@@ -33268,7 +33268,7 @@ const units = {
   {
     wordNo: 2150,
     word: "Antarctic",
-    meaning: "南極地方",
+    meaning: "（the-）南極（地方）",
     sentence: "They explored the (   ).",
     jp: "彼らは南極地方を探検した。",
     jpBlank: "彼らは(   )を探検した。",
@@ -33277,7 +33277,7 @@ const units = {
   {
     wordNo: 2151,
     word: "latitude",
-    meaning: "緯度",
+    meaning: "緯度（省略形 lat.）",
     sentence: "The city lies at a high (   ).",
     jp: "その都市は高い緯度に位置する。",
     jpBlank: "その都市は高い(   )に位置する。",
@@ -33286,7 +33286,7 @@ const units = {
   {
     wordNo: 2152,
     word: "odor",
-    meaning: "臭い",
+    meaning: "（不快な）臭い",
     sentence: "There was an unpleasant (   ).",
     jp: "不快な臭いがした。",
     jpBlank: "不快な(   )がした。",
@@ -33295,7 +33295,7 @@ const units = {
   {
     wordNo: 2153,
     word: "meadow",
-    meaning: "牧草地",
+    meaning: "草地，牧草地",
     sentence: "Cows grazed in the (   ).",
     jp: "牛が牧草地で草を食べていた。",
     jpBlank: "牛が(   )で草を食べていた。",
@@ -33304,7 +33304,7 @@ const units = {
   {
     wordNo: 2154,
     word: "calamity",
-    meaning: "大きな災害",
+    meaning: "（大きな）災害",
     sentence: "The war was a (   ).",
     jp: "戦争は大きな災害だった。",
     jpBlank: "戦争は(   )だった。",
@@ -33313,7 +33313,7 @@ const units = {
   {
     wordNo: 2155,
     word: "precipitation",
-    meaning: "降水量",
+    meaning: "降水（量），（化学）沈殿",
     sentence: "Annual (   ) is increasing.",
     jp: "年間降水量が増えている。",
     jpBlank: "年間(   )が増えている。",
@@ -33322,7 +33322,7 @@ const units = {
   {
     wordNo: 2156,
     word: "meteor",
-    meaning: "流星",
+    meaning: "流星，隕石",
     sentence: "A (   ) crossed the night sky.",
     jp: "流星が夜空を横切った。",
     jpBlank: "(   )が夜空を横切った。",
@@ -33340,7 +33340,7 @@ const units = {
   {
     wordNo: 2158,
     word: "eclipse",
-    meaning: "食",
+    meaning: "（日食，月食などの）食",
     sentence: "We observed a solar (   ).",
     jp: "私たちは日食を観測した。",
     jpBlank: "私たちは日(   )を観測した。",
@@ -33376,7 +33376,7 @@ const units = {
   {
     wordNo: 2162,
     word: "lump",
-    meaning: "塊",
+    meaning: "塊，しこり",
     sentence: "He found a (   ) of coal.",
     jp: "彼は石炭の塊を見つけた。",
     jpBlank: "彼は石炭の(   )を見つけた。",
@@ -33385,7 +33385,7 @@ const units = {
   {
     wordNo: 2162,
     word: "lump",
-    meaning: "しこり",
+    meaning: "塊，しこり",
     sentence: "She discovered a (   ) in her neck.",
     jp: "彼女は首にしこりを見つけた。",
     jpBlank: "彼女は首に(   )を見つけた。",
@@ -33394,7 +33394,7 @@ const units = {
   {
     wordNo: 2162,
     word: "lumped",
-    meaning: "ひとまとめにした",
+    meaning: "（together）〜をひとかたまりにする",
     sentence: "They (   ) the costs together.",
     jp: "彼らは費用をひとまとめにした。",
     jpBlank: "彼らは費用を(   )。",
@@ -33403,7 +33403,7 @@ const units = {
   {
     wordNo: 2163,
     word: "cluster",
-    meaning: "集団",
+    meaning: "（同種の）集団，（植物の）房",
     sentence: "A (   ) of stars was visible.",
     jp: "星の集団が見えた。",
     jpBlank: "星の(   )が見えた。",
@@ -33412,7 +33412,7 @@ const units = {
   {
     wordNo: 2164,
     word: "offspring",
-    meaning: "子",
+    meaning: "（集合的に）（人間・動物の）子，子孫",
     sentence: "The bird feeds its (   ).",
     jp: "その鳥は子に餌を与える。",
     jpBlank: "その鳥は(   )に餌を与える。",
@@ -33466,7 +33466,7 @@ const units = {
   {
     wordNo: 2169,
     word: "parasite",
-    meaning: "寄生虫",
+    meaning: "寄生虫［動物，植物］",
     sentence: "The fish was infected with a (   ).",
     jp: "その魚には寄生虫が寄生していた。",
     jpBlank: "その魚には(   )が寄生していた。",
@@ -33493,7 +33493,7 @@ const units = {
   {
     wordNo: 2172,
     word: "extrovert",
-    meaning: "外向的な人",
+    meaning: "外交的な人",
     sentence: "She is an (   ).",
     jp: "彼女は外向的な人だ。",
     jpBlank: "彼女は(   )だ。",
@@ -33511,7 +33511,7 @@ const units = {
   {
     wordNo: 2174,
     word: "plight",
-    meaning: "窮状",
+    meaning: "窮状，苦境",
     sentence: "We must help children in this (   ).",
     jp: "この窮状にある子どもたちを助けなければならない。",
     jpBlank: "この(   )にある子どもたちを助けなければならない。",
@@ -33547,7 +33547,7 @@ const units = {
   {
     wordNo: 2178,
     word: "congestion",
-    meaning: "渋滞",
+    meaning: "混雑，充血",
     sentence: "Traffic (   ) is a serious problem.",
     jp: "交通渋滞は深刻な問題だ。",
     jpBlank: "交通(   )は深刻な問題だ。",
@@ -33556,7 +33556,7 @@ const units = {
   {
     wordNo: 2179,
     word: "vacuum",
-    meaning: "空白",
+    meaning: "真空（状態），（政治などの）空白",
     sentence: "There was a political (   ).",
     jp: "政治的な空白があった。",
     jpBlank: "政治的な(   )があった。",
@@ -33565,7 +33565,7 @@ const units = {
   {
     wordNo: 2179,
     word: "vacuum",
-    meaning: "掃除機をかけて",
+    meaning: "〜に掃除機をかける",
     sentence: "Please (   ) the carpet.",
     jp: "カーペットに掃除機をかけてください。",
     jpBlank: "カーペットに(   )ください。",
@@ -33583,7 +33583,7 @@ const units = {
   {
     wordNo: 2181,
     word: "bulk",
-    meaning: "大半",
+    meaning: "（the - of 〜）（〜の）大半",
     sentence: "The (   ) of the work is finished.",
     jp: "仕事の大半は終わっている。",
     jpBlank: "仕事の(   )は終わっている。",
@@ -33592,7 +33592,7 @@ const units = {
   {
     wordNo: 2182,
     word: "longevity",
-    meaning: "長寿",
+    meaning: "長寿，（在職期間などが）長いこと",
     sentence: "Her family is known for its (   ).",
     jp: "彼女の家族は長寿で知られている。",
     jpBlank: "彼女の家族は(   )で知られている。",
@@ -33610,7 +33610,7 @@ const units = {
   {
     wordNo: 2184,
     word: "sewage",
-    meaning: "下水",
+    meaning: "下水，（下水の）汚物，汚水",
     sentence: "The river was polluted by (   ).",
     jp: "川は下水によって汚染された。",
     jpBlank: "川は(   )によって汚染された。",
@@ -33619,7 +33619,7 @@ const units = {
   {
     wordNo: 2185,
     word: "landfill",
-    meaning: "埋め立て地",
+    meaning: "埋め立て，埋め立て地",
     sentence: "The waste was sent to (   ).",
     jp: "廃棄物は埋め立て地に送られた。",
     jpBlank: "廃棄物は(   )に送られた。",
@@ -33628,7 +33628,7 @@ const units = {
   {
     wordNo: 2186,
     word: "appliances",
-    meaning: "器具",
+    meaning: "（家庭用）器具",
     sentence: "The shop sells household (   ).",
     jp: "その店は家庭用器具を売っている。",
     jpBlank: "その店は家庭用(   )を売っている。",
@@ -33637,7 +33637,7 @@ const units = {
   {
     wordNo: 2187,
     word: "cuisine",
-    meaning: "料理",
+    meaning: "（独特の）料理（法）",
     sentence: "I enjoy Spanish (   ).",
     jp: "私はスペイン料理を楽しむ。",
     jpBlank: "私はスペイン(   )を楽しむ。",
@@ -33646,7 +33646,7 @@ const units = {
   {
     wordNo: 2188,
     word: "beverage",
-    meaning: "飲料",
+    meaning: "（通例 -s）飲料",
     sentence: "Tea is a popular (   ).",
     jp: "茶は人気のある飲料だ。",
     jpBlank: "茶は人気のある(   )だ。",
@@ -33655,7 +33655,7 @@ const units = {
   {
     wordNo: 2189,
     word: "staple",
-    meaning: "主要産物",
+    meaning: "必需食料品，主要産物",
     sentence: "Rice is a (   ) in Japan.",
     jp: "米は日本の主要産物だ。",
     jpBlank: "米は日本の(   )だ。",
@@ -33673,7 +33673,7 @@ const units = {
   {
     wordNo: 2190,
     word: "scenarios",
-    meaning: "筋書き",
+    meaning: "（予想される）筋書き，事態，科学的モデル",
     sentence: "We considered several possible (   ).",
     jp: "私たちはいくつかの考えられる筋書きを検討した。",
     jpBlank: "私たちはいくつかの考えられる(   )を検討した。",
@@ -33682,7 +33682,7 @@ const units = {
   {
     wordNo: 2191,
     word: "autograph",
-    meaning: "サイン",
+    meaning: "（有名人などの）サイン",
     sentence: "She asked for his (   ).",
     jp: "彼女は彼のサインを求めた。",
     jpBlank: "彼女は彼の(   )を求めた。",
@@ -33691,7 +33691,7 @@ const units = {
   {
     wordNo: 2192,
     word: "archives",
-    meaning: "公文書保管所",
+    meaning: "公文書保管庫",
     sentence: "We searched the national (   ).",
     jp: "私たちは国立の公文書保管所を調べた。",
     jpBlank: "私たちは国立の(   )を調べた。",
@@ -33700,7 +33700,7 @@ const units = {
   {
     wordNo: 2192,
     word: "archive",
-    meaning: "記録文書",
+    meaning: "（-s）（集合的に）記録文書，公文書",
     sentence: "The (   ) contains old letters.",
     jp: "その記録文書には古い手紙が含まれている。",
     jpBlank: "その(   )には古い手紙が含まれている。",
@@ -33709,7 +33709,7 @@ const units = {
   {
     wordNo: 2193,
     word: "rhetoric",
-    meaning: "修辞法",
+    meaning: "美辞麗句，修辞（法）",
     sentence: "He studied classical (   ).",
     jp: "彼は古典の修辞法を学んだ。",
     jpBlank: "彼は古典の(   )を学んだ。",
@@ -33727,7 +33727,7 @@ const units = {
   {
     wordNo: 2194,
     word: "connotation",
-    meaning: "含意",
+    meaning: "言外の意味，含意",
     sentence: "The word has a negative (   ).",
     jp: "その単語には否定的な含意がある。",
     jpBlank: "その単語には否定的な(   )がある。",
@@ -33736,7 +33736,7 @@ const units = {
   {
     wordNo: 2195,
     word: "anecdote",
-    meaning: "逸話",
+    meaning: "逸話，秘話",
     sentence: "He told an amusing (   ).",
     jp: "彼は面白い逸話を語った。",
     jpBlank: "彼は面白い(   )を語った。",
@@ -33745,7 +33745,7 @@ const units = {
   {
     wordNo: 2196,
     word: "Lord",
-    meaning: "神",
+    meaning: "（通例 the Lord）神",
     sentence: "They prayed to the (   ).",
     jp: "彼らは神に祈った。",
     jpBlank: "彼らは(   )に祈った。",
@@ -33754,7 +33754,7 @@ const units = {
   {
     wordNo: 2196,
     word: "lord",
-    meaning: "領主",
+    meaning: "高位の貴族，支配者",
     sentence: "The castle belonged to a (   ).",
     jp: "その城は領主のものだった。",
     jpBlank: "その城は(   )のものだった。",
@@ -33772,7 +33772,7 @@ const units = {
   {
     wordNo: 2197,
     word: "saint",
-    meaning: "高徳の人",
+    meaning: "聖人",
     sentence: "She is a (   ) to help so patiently.",
     jp: "あれほど辛抱強く助けてくれるとは、彼女は高徳の人だ。",
     jpBlank: "あれほど辛抱強く助けてくれるとは、彼女は(   )だ。",
@@ -33781,7 +33781,7 @@ const units = {
   {
     wordNo: 2198,
     word: "prophet",
-    meaning: "預言者",
+    meaning: "預言者，予言者",
     sentence: "The (   ) spoke to the people.",
     jp: "預言者は人々に語りかけた。",
     jpBlank: "(   )は人々に語りかけた。",
@@ -33810,7 +33810,7 @@ const units = {
   {
     wordNo: 2201,
     word: "artifacts",
-    meaning: "人工遺物",
+    meaning: "（考古学的価値のある）人工遺物，出土品",
     sentence: "The museum displays ancient (   ).",
     jp: "その博物館は古代の人工遺物を展示している。",
     jpBlank: "その博物館は古代の(   )を展示している。",
@@ -33819,7 +33819,7 @@ const units = {
   {
     wordNo: 2202,
     word: "token",
-    meaning: "しるし",
+    meaning: "（as a - of）（〜の）しるし（として）",
     sentence: "Please accept this as a (   ) of gratitude.",
     jp: "これを感謝のしるしとして受け取ってください。",
     jpBlank: "これを感謝の(   )として受け取ってください。",
@@ -33828,7 +33828,7 @@ const units = {
   {
     wordNo: 2202,
     word: "token",
-    meaning: "代用硬貨",
+    meaning: "（バスなどで使われる）代用硬貨，トークン",
     sentence: "You need a (   ) for the bus.",
     jp: "バスには代用硬貨が必要だ。",
     jpBlank: "バスには(   )が必要だ。",
@@ -33837,7 +33837,7 @@ const units = {
   {
     wordNo: 2203,
     word: "cue",
-    meaning: "合図",
+    meaning: "合図，キュー",
     sentence: "We waited for a (   ) from the director.",
     jp: "私たちは監督からの合図を待った。",
     jpBlank: "私たちは監督からの(   )を待った。",
@@ -33855,7 +33855,7 @@ const units = {
   {
     wordNo: 2205,
     word: "melancholy",
-    meaning: "憂うつ",
+    meaning: "憂うつ，ふさぎ込み",
     sentence: "A feeling of (   ) came over her.",
     jp: "憂うつな気分が彼女を襲った。",
     jpBlank: "(   )な気分が彼女を襲った。",
@@ -33873,7 +33873,7 @@ const units = {
   {
     wordNo: 2207,
     word: "empathy",
-    meaning: "共感",
+    meaning: "共感（能力），感情移入",
     sentence: "She showed (   ) for the victims.",
     jp: "彼女は犠牲者に共感を示した。",
     jpBlank: "彼女は犠牲者に(   )を示した。",
@@ -33882,7 +33882,7 @@ const units = {
   {
     wordNo: 2208,
     word: "precaution",
-    meaning: "用心",
+    meaning: "用心，予防策",
     sentence: "We took every (   ).",
     jp: "私たちはあらゆる用心をした。",
     jpBlank: "私たちはあらゆる(   )をした。",
@@ -33891,7 +33891,7 @@ const units = {
   {
     wordNo: 2209,
     word: "distress",
-    meaning: "苦しみ",
+    meaning: "苦しみ，苦難",
     sentence: "She was in great (   ).",
     jp: "彼女は大きな苦しみの中にいた。",
     jpBlank: "彼女は大きな(   )の中にいた。",
@@ -33900,7 +33900,7 @@ const units = {
   {
     wordNo: 2209,
     word: "distressed",
-    meaning: "苦しめた",
+    meaning: "〜を苦しめる",
     sentence: "The news (   ) him.",
     jp: "その知らせは彼を苦しめた。",
     jpBlank: "その知らせは彼を(   )。",
@@ -33936,7 +33936,7 @@ const units = {
   {
     wordNo: 2212,
     word: "menace",
-    meaning: "脅威",
+    meaning: "（to 〜）（〜にとっての）厄介なもの［人］，脅威",
     sentence: "The violent man was a (   ) to society.",
     jp: "その暴力的な男は社会への脅威だった。",
     jpBlank: "その暴力的な男は社会への(   )だった。",
@@ -33954,7 +33954,7 @@ const units = {
   {
     wordNo: 2214,
     word: "verge",
-    meaning: "寸前",
+    meaning: "瀬戸際，寸前",
     sentence: "They were on the (   ) of tears.",
     jp: "彼らは泣き出す寸前だった。",
     jpBlank: "彼らは泣き出す(   )だった。",
@@ -33963,7 +33963,7 @@ const units = {
   {
     wordNo: 2214,
     word: "verge",
-    meaning: "縁",
+    meaning: "道路べり，（場所の）縁",
     sentence: "She stood at the (   ) of the road.",
     jp: "彼女は道路の縁に立った。",
     jpBlank: "彼女は道路の(   )に立った。",
@@ -33972,7 +33972,7 @@ const units = {
   {
     wordNo: 2215,
     word: "plausible",
-    meaning: "もっともらしい",
+    meaning: "（説明，言い訳などが）もっともらしい",
     sentence: "He gave a (   ) explanation.",
     jp: "彼はもっともらしい説明をした。",
     jpBlank: "彼は(   )説明をした。",
@@ -33981,7 +33981,7 @@ const units = {
   {
     wordNo: 2216,
     word: "holistic",
-    meaning: "全体論的な",
+    meaning: "全体（論）的な",
     sentence: "We need a (   ) approach.",
     jp: "私たちには全体論的な取り組みが必要だ。",
     jpBlank: "私たちには(   )取り組みが必要だ。",
@@ -33990,7 +33990,7 @@ const units = {
   {
     wordNo: 2217,
     word: "contagious",
-    meaning: "感染性の",
+    meaning: "感染（性）の",
     sentence: "The disease is highly (   ).",
     jp: "その病気は非常に感染性の強いものだ。",
     jpBlank: "その病気は非常に(   )強いものだ。",
@@ -34008,7 +34008,7 @@ const units = {
   {
     wordNo: 2218,
     word: "vocal",
-    meaning: "遠慮なく意見を述べた",
+    meaning: "（about 〜）（〜について）遠慮なく意見を述べる",
     sentence: "He was (   ) about his rights.",
     jp: "彼は自分の権利について遠慮なく意見を述べた。",
     jpBlank: "彼は自分の権利について(   )。",
@@ -34026,7 +34026,7 @@ const units = {
   {
     wordNo: 2220,
     word: "numb",
-    meaning: "麻痺している",
+    meaning: "（寒さや麻酔などで）麻痺している，感覚を失った",
     sentence: "My fingers are (   ) with cold.",
     jp: "私の指は寒さで麻痺している。",
     jpBlank: "私の指は寒さで(   )。",
@@ -34044,7 +34044,7 @@ const units = {
   {
     wordNo: 2222,
     word: "bilateral",
-    meaning: "二国間の",
+    meaning: "二国間の，双方の",
     sentence: "The countries held (   ) talks.",
     jp: "両国は二国間の協議を行った。",
     jpBlank: "両国は(   )協議を行った。",
@@ -34053,7 +34053,7 @@ const units = {
   {
     wordNo: 2223,
     word: "feudal",
-    meaning: "封建制度の",
+    meaning: "（主に欧州の）封建制の",
     sentence: "They studied the (   ) system.",
     jp: "彼らは封建制度の仕組みを学んだ。",
     jpBlank: "彼らは(   )仕組みを学んだ。",
@@ -34071,7 +34071,7 @@ const units = {
   {
     wordNo: 2225,
     word: "complementary",
-    meaning: "相補的だ",
+    meaning: "相補的な",
     sentence: "The two colors are (   ).",
     jp: "その2色は相補的だ。",
     jpBlank: "その2色は(   )。",
@@ -34080,7 +34080,7 @@ const units = {
   {
     wordNo: 2226,
     word: "pertinent",
-    meaning: "関連のある",
+    meaning: "（直接）関連のある",
     sentence: "Please provide (   ) information.",
     jp: "関連のある情報を提供してください。",
     jpBlank: "(   )情報を提供してください。",
@@ -34098,7 +34098,7 @@ const units = {
   {
     wordNo: 2227,
     word: "intrinsic",
-    meaning: "本来備わっている",
+    meaning: "固有の，本来備わっている",
     sentence: "We discussed the (   ) value of art.",
     jp: "私たちは芸術の本来備わっている価値を議論した。",
     jpBlank: "私たちは芸術の(   )価値を議論した。",
@@ -34107,7 +34107,7 @@ const units = {
   {
     wordNo: 2228,
     word: "unprecedented",
-    meaning: "前例のない",
+    meaning: "前例のない，空前の",
     sentence: "The country faces an (   ) crisis.",
     jp: "その国は前例のない危機に直面している。",
     jpBlank: "その国は(   )危機に直面している。",
@@ -34116,7 +34116,7 @@ const units = {
   {
     wordNo: 2229,
     word: "tentative",
-    meaning: "仮の",
+    meaning: "仮の，試験的な",
     sentence: "They reached a (   ) agreement.",
     jp: "彼らは仮の合意に達した。",
     jpBlank: "彼らは(   )合意に達した。",
@@ -34125,7 +34125,7 @@ const units = {
   {
     wordNo: 2230,
     word: "drastic",
-    meaning: "抜本的な",
+    meaning: "抜本的な，思い切った",
     sentence: "We must take (   ) measures.",
     jp: "私たちは抜本的な対策を取らなければならない。",
     jpBlank: "私たちは(   )対策を取らなければならない。",
@@ -34134,7 +34134,7 @@ const units = {
   {
     wordNo: 2231,
     word: "ubiquitous",
-    meaning: "至る所にある",
+    meaning: "遍在している，至る所にある",
     sentence: "Smartphones are (   ).",
     jp: "スマートフォンは至る所にある。",
     jpBlank: "スマートフォンは(   )。",
@@ -34143,7 +34143,7 @@ const units = {
   {
     wordNo: 2232,
     word: "pervasive",
-    meaning: "広く行き渡っている",
+    meaning: "広く行き渡った",
     sentence: "There is a (   ) feeling of anxiety.",
     jp: "不安な気持ちが広く行き渡っている。",
     jpBlank: "不安な気持ちが(   )。",
@@ -34152,7 +34152,7 @@ const units = {
   {
     wordNo: 2233,
     word: "exponential",
-    meaning: "指数関数的な",
+    meaning: "（増加が）指数関数的な，急激な",
     sentence: "The population showed (   ) growth.",
     jp: "人口は指数関数的な増加を示した。",
     jpBlank: "人口は(   )増加を示した。",
@@ -34161,7 +34161,7 @@ const units = {
   {
     wordNo: 2234,
     word: "perpetual",
-    meaning: "絶え間ない",
+    meaning: "絶え間ない，永続する",
     sentence: "They lived in (   ) fear.",
     jp: "彼らは絶え間ない恐怖の中で暮らしていた。",
     jpBlank: "彼らは(   )恐怖の中で暮らしていた。",
@@ -34179,7 +34179,7 @@ const units = {
   {
     wordNo: 2236,
     word: "intact",
-    meaning: "無傷のまま",
+    meaning: "無傷の",
     sentence: "The building remained (   ).",
     jp: "その建物は無傷のままだった。",
     jpBlank: "その建物は(   )だった。",
@@ -34188,7 +34188,7 @@ const units = {
   {
     wordNo: 2237,
     word: "maternal",
-    meaning: "母親らしい",
+    meaning: "母の，母親らしい",
     sentence: "The baby needs (   ) care.",
     jp: "赤ちゃんは母親らしい世話を必要としている。",
     jpBlank: "赤ちゃんは(   )世話を必要としている。",
@@ -34224,7 +34224,7 @@ const units = {
   {
     wordNo: 2241,
     word: "dairy",
-    meaning: "酪農の",
+    meaning: "酪農（業）の",
     sentence: "The shop sells (   ) products.",
     jp: "その店は酪農の製品である乳製品を売っている。",
     jpBlank: "その店は(   )製品である乳製品を売っている。",
@@ -34233,7 +34233,7 @@ const units = {
   {
     wordNo: 2242,
     word: "stray",
-    meaning: "家のない",
+    meaning: "（動物などが）家のない，道に迷った",
     sentence: "They rescued a (   ) cat.",
     jp: "彼らは家のない猫を助けた。",
     jpBlank: "彼らは(   )猫を助けた。",
@@ -34242,7 +34242,7 @@ const units = {
   {
     wordNo: 2243,
     word: "dormant",
-    meaning: "休止状態だ",
+    meaning: "（火山などが）休止状態の，眠っている",
     sentence: "The volcano has been (   ) for years.",
     jp: "その火山は長年休止状態だ。",
     jpBlank: "その火山は長年(   )。",
@@ -34260,7 +34260,7 @@ const units = {
   {
     wordNo: 2245,
     word: "edible",
-    meaning: "食用に適している",
+    meaning: "食用の",
     sentence: "Are these mushrooms (   )?",
     jp: "これらのキノコは食用に適しているのですか。",
     jpBlank: "これらのキノコは(   )のですか。",
@@ -34269,7 +34269,7 @@ const units = {
   {
     wordNo: 2246,
     word: "perishable",
-    meaning: "腐りやすい",
+    meaning: "（食べ物などが）腐りやすい",
     sentence: "Keep (   ) food cool.",
     jp: "腐りやすい食べ物は冷やしておきなさい。",
     jpBlank: "(   )食べ物は冷やしておきなさい。",
@@ -34278,7 +34278,7 @@ const units = {
   {
     wordNo: 2247,
     word: "naive",
-    meaning: "世間知らずだった",
+    meaning: "世間知らずの，愚直な",
     sentence: "It was (   ) of me to trust him.",
     jp: "彼を信じるとは私は世間知らずだった。",
     jpBlank: "彼を信じるとは私は(   )。",
@@ -34314,7 +34314,7 @@ const units = {
   {
     wordNo: 2251,
     word: "sober",
-    meaning: "酒に酔っていなかった",
+    meaning: "（酒に）酔っていない",
     sentence: "He stayed (   ) all evening.",
     jp: "彼は一晩中酒に酔っていなかった。",
     jpBlank: "彼は一晩中(   )。",
@@ -34323,7 +34323,7 @@ const units = {
   {
     wordNo: 2251,
     word: "sober",
-    meaning: "真面目に",
+    meaning: "（人，習慣などが）真面目な",
     sentence: "She took a (   ) view of the situation.",
     jp: "彼女は状況を真面目に捉えた。",
     jpBlank: "彼女は状況を(   )捉えた。",
@@ -34332,7 +34332,7 @@ const units = {
   {
     wordNo: 2252,
     word: "obstinate",
-    meaning: "頑固だ",
+    meaning: "頑固な，強情な",
     sentence: "He is (   ) about his opinions.",
     jp: "彼は自分の意見について頑固だ。",
     jpBlank: "彼は自分の意見について(   )。",
@@ -34341,7 +34341,7 @@ const units = {
   {
     wordNo: 2253,
     word: "solitary",
-    meaning: "孤高の",
+    meaning: "（人が）孤高の",
     sentence: "She lives a (   ) life.",
     jp: "彼女は孤高の生活を送っている。",
     jpBlank: "彼女は(   )生活を送っている。",
@@ -34350,7 +34350,7 @@ const units = {
   {
     wordNo: 2253,
     word: "solitary",
-    meaning: "ただ一つの",
+    meaning: "ただひとつの",
     sentence: "There was a (   ) tree on the hill.",
     jp: "丘にはただ一つの木があった。",
     jpBlank: "丘には(   )木があった。",
@@ -34359,7 +34359,7 @@ const units = {
   {
     wordNo: 2254,
     word: "vulgar",
-    meaning: "品のない",
+    meaning: "（人，行動が）品がない",
     sentence: "He made a (   ) remark.",
     jp: "彼は品のない発言をした。",
     jpBlank: "彼は(   )発言をした。",
@@ -34368,16 +34368,16 @@ const units = {
   {
     wordNo: 2254,
     word: "vulgar",
-    meaning: "世俗的な",
-    sentence: "The word was used in the (   ) tongue.",
-    jp: "その単語は世俗的な言葉で使われていた。",
-    jpBlank: "その単語は(   )言葉で使われていた。",
-    jpAnswer: "世俗的な"
+    meaning: "（冗談などが）卑わいな",
+    sentence: "He told a (   ) joke.",
+    jp: "彼は卑わいな冗談を言った。",
+    jpBlank: "彼は(   )冗談を言った。",
+    jpAnswer: "卑わいな"
   },
   {
     wordNo: 2255,
     word: "skeptical",
-    meaning: "懐疑的だ",
+    meaning: "懐疑的な",
     sentence: "I am (   ) about his claim.",
     jp: "私は彼の主張に懐疑的だ。",
     jpBlank: "私は彼の主張に(   )。",
@@ -34386,7 +34386,7 @@ const units = {
   {
     wordNo: 2256,
     word: "accustomed",
-    meaning: "慣れている",
+    meaning: "（to 〜）（〜に）慣れている",
     sentence: "She is (   ) to cold weather.",
     jp: "彼女は寒い天気に慣れている。",
     jpBlank: "彼女は寒い天気に(   )。",
@@ -34395,7 +34395,7 @@ const units = {
   {
     wordNo: 2257,
     word: "obsessed",
-    meaning: "取りつかれている",
+    meaning: "（with [by] 〜）（〜に）取りつかれて，頭が一杯で",
     sentence: "He is (   ) with his weight.",
     jp: "彼は体重のことに取りつかれている。",
     jpBlank: "彼は体重のことに(   )。",
@@ -34404,7 +34404,7 @@ const units = {
   {
     wordNo: 2258,
     word: "preoccupied",
-    meaning: "頭がいっぱいだ",
+    meaning: "（with 〜）（〜に）夢中になった，（〜で）頭がいっぱいで",
     sentence: "She is (   ) with work.",
     jp: "彼女は仕事のことで頭がいっぱいだ。",
     jpBlank: "彼女は仕事のことで(   )。",
@@ -34413,7 +34413,7 @@ const units = {
   {
     wordNo: 2259,
     word: "prone",
-    meaning: "ひきがちだ",
+    meaning: "（be - to do）（好ましくないことを）〜しがちである",
     sentence: "He is (   ) to catch colds.",
     jp: "彼は風邪をひきがちだ。",
     jpBlank: "彼は風邪を(   )。",
@@ -34422,7 +34422,7 @@ const units = {
   {
     wordNo: 2260,
     word: "apt",
-    meaning: "傾向がある",
+    meaning: "（be - to do）（本来的に）〜する傾向がある",
     sentence: "This river is (   ) to dry up in summer.",
     jp: "この川は夏に干上がる傾向がある。",
     jpBlank: "この川は夏に干上がる(   )。",
@@ -34431,7 +34431,7 @@ const units = {
   {
     wordNo: 2261,
     word: "empirical",
-    meaning: "経験による",
+    meaning: "経験［実験］による",
     sentence: "The conclusion is based on (   ) evidence.",
     jp: "結論は経験による証拠に基づいている。",
     jpBlank: "結論は(   )証拠に基づいている。",
@@ -34440,7 +34440,7 @@ const units = {
   {
     wordNo: 2262,
     word: "susceptible",
-    meaning: "影響を受けやすい",
+    meaning: "（to 〜）（〜の）影響を受けやすい",
     sentence: "Older people are (   ) to infection.",
     jp: "高齢者は感染症の影響を受けやすい。",
     jpBlank: "高齢者は感染症の(   )。",
@@ -34512,7 +34512,7 @@ const units = {
   {
     wordNo: 2269,
     word: "renowned",
-    meaning: "有名だ",
+    meaning: "有名な",
     sentence: "The town is (   ) for its cuisine.",
     jp: "その町は料理で有名だ。",
     jpBlank: "その町は料理で(   )。",
@@ -34521,7 +34521,7 @@ const units = {
   {
     wordNo: 2270,
     word: "eminent",
-    meaning: "著名な",
+    meaning: "著名な，地位が高い",
     sentence: "An (   ) scientist gave the lecture.",
     jp: "著名な科学者が講義をした。",
     jpBlank: "(   )科学者が講義をした。",
@@ -34530,7 +34530,7 @@ const units = {
   {
     wordNo: 2271,
     word: "conspicuous",
-    meaning: "目立った",
+    meaning: "目立つ",
     sentence: "His red coat was (   ).",
     jp: "彼の赤いコートは目立った。",
     jpBlank: "彼の赤いコートは(   )。",
@@ -34539,7 +34539,7 @@ const units = {
   {
     wordNo: 2272,
     word: "adept",
-    meaning: "熟練している",
+    meaning: "（at 〜）（〜に）熟練した",
     sentence: "She is (   ) at solving problems.",
     jp: "彼女は問題の解決に熟練している。",
     jpBlank: "彼女は問題の解決に(   )。",
@@ -34548,7 +34548,7 @@ const units = {
   {
     wordNo: 2273,
     word: "proficient",
-    meaning: "熟達している",
+    meaning: "熟達した",
     sentence: "He is (   ) in English.",
     jp: "彼は英語に熟達している。",
     jpBlank: "彼は英語に(   )。",
@@ -34557,7 +34557,7 @@ const units = {
   {
     wordNo: 2274,
     word: "immense",
-    meaning: "広大な",
+    meaning: "莫大な，膨大な",
     sentence: "They crossed an (   ) desert.",
     jp: "彼らは広大な砂漠を横断した。",
     jpBlank: "彼らは(   )砂漠を横断した。",
@@ -34593,7 +34593,7 @@ const units = {
   {
     wordNo: 2278,
     word: "brutal",
-    meaning: "残忍だった",
+    meaning: "残忍な",
     sentence: "The attack was (   ).",
     jp: "攻撃は残忍だった。",
     jpBlank: "攻撃は(   )。",
@@ -34611,7 +34611,7 @@ const units = {
   {
     wordNo: 2280,
     word: "detrimental",
-    meaning: "有害な",
+    meaning: "（to 〜）（〜に）有害な",
     sentence: "UV light can be (   ) to your eyesight.",
     jp: "紫外線は視力に有害なことがある。",
     jpBlank: "紫外線は視力に(   )ことがある。",
@@ -34638,7 +34638,7 @@ const units = {
   {
     wordNo: 2283,
     word: "savage",
-    meaning: "容赦ない",
+    meaning: "（とても）容赦ない，どう猛な",
     sentence: "They suffered a (   ) attack.",
     jp: "彼らは容赦ない攻撃を受けた。",
     jpBlank: "彼らは(   )攻撃を受けた。",
@@ -34647,7 +34647,7 @@ const units = {
   {
     wordNo: 2284,
     word: "arbitrary",
-    meaning: "独断的な",
+    meaning: "独断的な，勝手な",
     sentence: "It was an (   ) decision.",
     jp: "それは独断的な決定だった。",
     jpBlank: "それは(   )決定だった。",
@@ -34656,7 +34656,7 @@ const units = {
   {
     wordNo: 2285,
     word: "monotonous",
-    meaning: "単調だった",
+    meaning: "単調な",
     sentence: "The work was (   ).",
     jp: "その仕事は単調だった。",
     jpBlank: "その仕事は(   )。",
@@ -34665,7 +34665,7 @@ const units = {
   {
     wordNo: 2286,
     word: "crude",
-    meaning: "粗末な",
+    meaning: "粗末な，粗野な",
     sentence: "They built a (   ) rope bridge.",
     jp: "彼らは粗末なつり橋を作った。",
     jpBlank: "彼らは(   )つり橋を作った。",
@@ -34683,7 +34683,7 @@ const units = {
   {
     wordNo: 2287,
     word: "extravagant",
-    meaning: "法外な",
+    meaning: "法外な，金遣いが荒い",
     sentence: "He made an (   ) demand.",
     jp: "彼は法外な要求をした。",
     jpBlank: "彼は(   )要求をした。",
@@ -34692,7 +34692,7 @@ const units = {
   {
     wordNo: 2288,
     word: "obsolete",
-    meaning: "廃れている",
+    meaning: "廃れた",
     sentence: "The machine is now (   ).",
     jp: "その機械は今では廃れている。",
     jpBlank: "その機械は今では(   )。",
@@ -34701,7 +34701,7 @@ const units = {
   {
     wordNo: 2289,
     word: "devoid",
-    meaning: "全く欠けていた",
+    meaning: "（of 〜）（〜を完全に）欠いている",
     sentence: "His speech was (   ) of humor.",
     jp: "彼の話にはユーモアが全く欠けていた。",
     jpBlank: "彼の話にはユーモアが(   )。",
@@ -34719,7 +34719,7 @@ const units = {
   {
     wordNo: 2291,
     word: "solemn",
-    meaning: "厳粛な",
+    meaning: "（場所，祝祭が）厳粛な，（音楽が）荘厳な",
     sentence: "They held a (   ) ceremony.",
     jp: "彼らは厳粛な儀式を行った。",
     jpBlank: "彼らは(   )儀式を行った。",
@@ -34728,7 +34728,7 @@ const units = {
   {
     wordNo: 2291,
     word: "solemn",
-    meaning: "真面目な",
+    meaning: "（態度が）真面目な",
     sentence: "He looked (   ).",
     jp: "彼は真面目な様子だった。",
     jpBlank: "彼は(   )様子だった。",
@@ -34746,7 +34746,7 @@ const units = {
   {
     wordNo: 2292,
     word: "rigid",
-    meaning: "厳格な",
+    meaning: "（規則・行為・人などが）厳格な",
     sentence: "The school has (   ) rules.",
     jp: "学校には厳格な規則がある。",
     jpBlank: "学校には(   )規則がある。",
@@ -34755,7 +34755,7 @@ const units = {
   {
     wordNo: 2293,
     word: "robust",
-    meaning: "がっしりした",
+    meaning: "がっしりした，（経済が）活発な",
     sentence: "The bicycle has a (   ) frame.",
     jp: "その自転車はがっしりしたフレームを持つ。",
     jpBlank: "その自転車は(   )フレームを持つ。",
@@ -34764,7 +34764,7 @@ const units = {
   {
     wordNo: 2294,
     word: "tangible",
-    meaning: "明確な",
+    meaning: "触れられる，明確な",
     sentence: "We need (   ) evidence.",
     jp: "私たちは明確な証拠を必要としている。",
     jpBlank: "私たちは(   )証拠を必要としている。",
@@ -34800,7 +34800,7 @@ const units = {
   {
     wordNo: 2297,
     word: "hollow",
-    meaning: "くぼんだ",
+    meaning: "（物の表面が）くぼんだ",
     sentence: "He had (   ) cheeks.",
     jp: "彼はくぼんだ頬をしていた。",
     jpBlank: "彼は(   )頬をしていた。",
@@ -34818,7 +34818,7 @@ const units = {
   {
     wordNo: 2298,
     word: "homogeneous",
-    meaning: "均質だ",
+    meaning: "均質の，同種の",
     sentence: "The group is culturally (   ).",
     jp: "その集団は文化的に均質だ。",
     jpBlank: "その集団は文化的に(   )。",
@@ -34827,7 +34827,7 @@ const units = {
   {
     wordNo: 2299,
     word: "feasible",
-    meaning: "実行可能だ",
+    meaning: "（計画・方法などが）実現［実行］可能な",
     sentence: "The plan is technically (   ).",
     jp: "その計画は技術的に実行可能だ。",
     jpBlank: "その計画は技術的に(   )。",
@@ -34836,7 +34836,7 @@ const units = {
   {
     wordNo: 2300,
     word: "viable",
-    meaning: "実行可能な",
+    meaning: "（計画などが）実行可能な",
     sentence: "They offered a (   ) alternative.",
     jp: "彼らは実行可能な代替案を提示した。",
     jpBlank: "彼らは(   )代替案を提示した。",
@@ -34878,6 +34878,8 @@ const units = {
   const reviewBtn = document.getElementById("reviewBtn");
   const backHomeBtn = document.getElementById("backHome");
   const meaningEl = document.getElementById("meaning");
+  const etymologyEl = document.getElementById("etymology");
+  const pronunciationEl = document.getElementById("pronunciation");
   const rangeStartInput = document.getElementById("rangeStart");
   const rangeEndInput = document.getElementById("rangeEnd");
   const rangeCountSelect = document.getElementById("rangeCount");
@@ -34986,6 +34988,16 @@ const units = {
 
   // ====== 設定 ======
   const randomToggleEl = document.getElementById("randomToggle");
+  const etymologyToggle = document.getElementById("etymologyToggle");
+  etymologyToggle.checked = localStorage.getItem("quizEtymology") === "1";
+  etymologyToggle.addEventListener("change", () => {
+    localStorage.setItem("quizEtymology", etymologyToggle.checked ? "1" : "0");
+  });
+  const pronunciationToggle = document.getElementById("pronunciationToggle");
+  pronunciationToggle.checked = localStorage.getItem("quizPronunciation") === "1";
+  pronunciationToggle.addEventListener("change", () => {
+    localStorage.setItem("quizPronunciation", pronunciationToggle.checked ? "1" : "0");
+  });
   const savedRandom = localStorage.getItem("quizRandom") === "1";
   isRandom = savedRandom;
   if (randomToggleEl) randomToggleEl.checked = savedRandom;
@@ -35260,6 +35272,9 @@ homeBtn.onclick = async () => {
 
     meaningEl.textContent = "";
     meaningEl.classList.add("hidden");
+    etymologyEl.textContent = "";
+    etymologyEl.classList.add("hidden");
+    showPronunciation(q, quizDirection === "enToJa" && pronunciationToggle.checked);
 
     matchRateEl?.classList.add("hidden");
 
@@ -35307,9 +35322,21 @@ homeBtn.onclick = async () => {
   // ====== Word Animation helpers ======
   function normalizeWord(str) {
     return (str || "")
+      .normalize("NFKC")
       .trim()
       .toLowerCase()
       .replace(/\s+/g, " ");
+  }
+
+  function getPronunciation(q) {
+    return contextualPronunciations[q.wordNo + "|" + q.sentence] ||
+      pronunciations[q.word.toLowerCase()] || "";
+  }
+
+  function showPronunciation(q, show) {
+    const reading = show ? getPronunciation(q) : "";
+    pronunciationEl.textContent = reading ? `読み方：${q.word}（${reading}）` : "";
+    pronunciationEl.classList.toggle("hidden", !reading);
   }
 
   function normalizeJapanese(str) {
@@ -35328,21 +35355,28 @@ homeBtn.onclick = async () => {
     return quizDirection === "enToJa" ? q.jpAnswer : q.word;
   }
 
-  // 文字位置ベースの一致率（完全一致なら100%）
+  // 挿入・削除・置換・隣接文字の入れ替えを各1文字の誤りとして数える。
   function calcMatchRate(userStr, targetStr, direction = quizDirection) {
-    const u = normalizeAnswer(userStr, direction);
-    const t = normalizeAnswer(targetStr, direction);
-
+    const u = Array.from(normalizeAnswer(userStr, direction));
+    const t = Array.from(normalizeAnswer(targetStr, direction));
     const maxLen = Math.max(u.length, t.length);
     if (maxLen === 0) return 100;
-
-    const minLen = Math.min(u.length, t.length);
-    let match = 0;
-    for (let i = 0; i < minLen; i++) {
-      if (u[i] === t[i]) match++;
+    let previous = Array.from({length: t.length + 1}, (_, i) => i);
+    let beforePrevious = previous;
+    for (let i = 1; i <= u.length; i++) {
+      const row = [i];
+      for (let j = 1; j <= t.length; j++) {
+        row[j] = Math.min(previous[j] + 1, row[j - 1] + 1,
+          previous[j - 1] + (u[i - 1] === t[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && u[i - 1] === t[j - 2] && u[i - 2] === t[j - 1]) {
+          row[j] = Math.min(row[j], beforePrevious[j - 2] + 1);
+        }
+      }
+      beforePrevious = previous;
+      previous = row;
     }
-
-    return Math.max(0, Math.min(100, Math.round((match / maxLen) * 100)));
+    const distance = previous[t.length];
+    return distance === 0 ? 100 : Math.min(99, Math.round((1 - distance / maxLen) * 100));
   }
 
   function getComboTier(count) {
@@ -35884,6 +35918,13 @@ homeBtn.onclick = async () => {
     // 意味表示
     meaningEl.textContent = `意味：${q.meaning}`;
     meaningEl.classList.remove("hidden");
+    const showEtymology = quizDirection === "jaToEn" && etymologyToggle.checked;
+    const showReading = pronunciationToggle.checked;
+    showPronunciation(q, showReading);
+    if (showEtymology) {
+      etymologyEl.textContent = `語源：${etymologies[q.wordNo] || "語源未収録"}`;
+      etymologyEl.classList.remove("hidden");
+    }
 
     matchRateEl && (matchRateEl.textContent = `${matchRate}% match`);
     matchRateEl?.classList.remove("hidden");
@@ -35935,7 +35976,15 @@ homeBtn.onclick = async () => {
       }, 36);
 
       setTimeout(() => {
-        next();
+        if (currentUnit[currentIndex] !== q) return;
+        if (showEtymology || (showReading && quizDirection === "jaToEn")) {
+          speakBtn.disabled = false;
+          nextBtn.disabled = false;
+          speakBtn.classList.remove("hidden");
+          nextBtn.classList.remove("hidden");
+        } else {
+          next();
+        }
       }, fallDuration + 120);
     } else {
       consecutiveCorrect = 0;
@@ -35956,7 +36005,7 @@ homeBtn.onclick = async () => {
       speechNextIsWord = false;
 
       setTimeout(() => {
-        if (input.disabled === false) return;
+        if (currentUnit[currentIndex] !== q || input.disabled === false) return;
         speakBtn.disabled = false;
         nextBtn.disabled = false;
         speakBtn.classList.remove("hidden");

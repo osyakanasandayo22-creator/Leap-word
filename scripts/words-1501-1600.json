@@ -2,7 +2,7 @@
   {
     "wordNo": 1501,
     "word": "legislation",
-    "meaning": "法律",
+    "meaning": "（集合的に）法律",
     "sentence": "new (   ) on the sale of guns",
     "jp": "銃販売の新たな法律",
     "jpBlank": "銃販売の新たな(   )",
@@ -11,7 +11,7 @@
   {
     "wordNo": 1502,
     "word": "testimony",
-    "meaning": "証言",
+    "meaning": "（法廷などでの）証言",
     "sentence": "the witness's (   )",
     "jp": "目撃者の証言",
     "jpBlank": "目撃者の(   )",
@@ -20,7 +20,7 @@
   {
     "wordNo": 1503,
     "word": "jury",
-    "meaning": "陪審",
+    "meaning": "陪審（員団）",
     "sentence": "a trial by (   )",
     "jp": "陪審裁判",
     "jpBlank": "(   )裁判",
@@ -47,7 +47,7 @@
   {
     "wordNo": 1505,
     "word": "enforce",
-    "meaning": "施行する",
+    "meaning": "〜を施行する",
     "sentence": "(   ) the law",
     "jp": "その法律を施行する",
     "jpBlank": "その法律を(   )",
@@ -56,7 +56,7 @@
   {
     "wordNo": 1505,
     "word": "enforce",
-    "meaning": "強要する",
+    "meaning": "〜を強制する",
     "sentence": "(   ) his views on us",
     "jp": "私たちに彼の見解を強要する",
     "jpBlank": "私たちに彼の見解を(   )",
@@ -65,7 +65,7 @@
   {
     "wordNo": 1506,
     "word": "regime",
-    "meaning": "政権",
+    "meaning": "政権，政治体制",
     "sentence": "the Nazi (   ) in Germany",
     "jp": "ドイツのナチス政権",
     "jpBlank": "ドイツのナチス(   )",
@@ -74,7 +74,7 @@
   {
     "wordNo": 1507,
     "word": "bureaucracy",
-    "meaning": "官僚制度",
+    "meaning": "官僚制度，官僚主義",
     "sentence": "the government (   )",
     "jp": "政府の官僚制度",
     "jpBlank": "政府の(   )",
@@ -83,7 +83,7 @@
   {
     "wordNo": 1507,
     "word": "bureaucracy",
-    "meaning": "官僚",
+    "meaning": "（集合的に）官僚",
     "sentence": "government run by the (   )",
     "jp": "官僚主導の政治",
     "jpBlank": "(   )主導の政治",
@@ -92,7 +92,7 @@
   {
     "wordNo": 1508,
     "word": "corruption",
-    "meaning": "腐敗",
+    "meaning": "腐敗，汚職",
     "sentence": "(   ) of politicians",
     "jp": "政治家の腐敗",
     "jpBlank": "政治家の(   )",
@@ -101,7 +101,7 @@
   {
     "wordNo": 1509,
     "word": "tyranny",
-    "meaning": "圧政",
+    "meaning": "圧政，専制政治",
     "sentence": "the (   ) of the government",
     "jp": "政府の圧政",
     "jpBlank": "政府の(   )",
@@ -110,7 +110,7 @@
   {
     "wordNo": 1509,
     "word": "tyranny",
-    "meaning": "横暴",
+    "meaning": "暴虐（な行為）",
     "sentence": "the victim of his father's (   )",
     "jp": "彼の父の横暴の犠牲者",
     "jpBlank": "彼の父の(   )の犠牲者",
@@ -119,7 +119,7 @@
   {
     "wordNo": 1510,
     "word": "sanctions",
-    "meaning": "制裁",
+    "meaning": "（-s）制裁",
     "sentence": "impose (   ) on that country",
     "jp": "その国に制裁を加える",
     "jpBlank": "その国に(   )を加える",
@@ -128,7 +128,7 @@
   {
     "wordNo": 1510,
     "word": "sanction",
-    "meaning": "認可",
+    "meaning": "（公的な）認可",
     "sentence": "without White House (   )",
     "jp": "ホワイトハウスの認可を得ないで",
     "jpBlank": "ホワイトハウスの(   )を得ないで",
@@ -137,7 +137,7 @@
   {
     "wordNo": 1511,
     "word": "candidate",
-    "meaning": "候補者",
+    "meaning": "（for 〜）（〜の）候補（者），（〜に）なりそうな人［物］",
     "sentence": "a (   ) for the Nobel Prize",
     "jp": "ノーベル賞の候補者",
     "jpBlank": "ノーベル賞の(   )",
@@ -146,7 +146,7 @@
   {
     "wordNo": 1512,
     "word": "Senator",
-    "meaning": "上院議員",
+    "meaning": "（米）上院議員",
     "sentence": "(   ) Kennedy",
     "jp": "ケネディ上院議員",
     "jpBlank": "ケネディ(   )",
@@ -182,7 +182,7 @@
   {
     "wordNo": 1516,
     "word": "ally",
-    "meaning": "同盟国",
+    "meaning": "同盟国，協力者",
     "sentence": "an important (   )",
     "jp": "重要な同盟国",
     "jpBlank": "重要な(   )",
@@ -191,7 +191,7 @@
   {
     "wordNo": 1516,
     "word": "ally",
-    "meaning": "提携する",
+    "meaning": "（with 〜）（〜と）提携する",
     "sentence": "(   ) with a Taiwanese company",
     "jp": "台湾の企業と提携する",
     "jpBlank": "台湾の企業と(   )",
@@ -200,7 +200,7 @@
   {
     "wordNo": 1517,
     "word": "reign",
-    "meaning": "統治",
+    "meaning": "（君主などの）統治（期間）",
     "sentence": "under the (   ) of Queen Elizabeth II",
     "jp": "エリザベス2世女王の統治の下で",
     "jpBlank": "エリザベス2世女王の(   )の下で",
@@ -209,7 +209,7 @@
   {
     "wordNo": 1517,
     "word": "reigned",
-    "meaning": "統治した",
+    "meaning": "君臨する",
     "sentence": "Elizabeth II (   ) over the U.K. from 1952 to 2022.",
     "jp": "エリザベス2世は1952年から2022年までイギリスを統治した。",
     "jpBlank": "エリザベス2世は1952年から2022年までイギリスを(   )。",
@@ -218,7 +218,7 @@
   {
     "wordNo": 1518,
     "word": "Federal",
-    "meaning": "連邦",
+    "meaning": "連邦の",
     "sentence": "the (   ) Bureau of Investigation",
     "jp": "米国連邦捜査局",
     "jpBlank": "米国(   )捜査局",
@@ -227,7 +227,7 @@
   {
     "wordNo": 1519,
     "word": "Communist",
-    "meaning": "共産",
+    "meaning": "共産主義（者）の",
     "sentence": "the Chinese (   ) Party",
     "jp": "中国共産党",
     "jpBlank": "中国(   )党",
@@ -245,7 +245,7 @@
   {
     "wordNo": 1520,
     "word": "municipal",
-    "meaning": "市営",
+    "meaning": "市（営）の，地方自治の",
     "sentence": "a (   ) parking lot",
     "jp": "市営駐車場",
     "jpBlank": "(   )駐車場",
@@ -254,7 +254,7 @@
   {
     "wordNo": 1521,
     "word": "estate",
-    "meaning": "産",
+    "meaning": "（全）財産",
     "sentence": "real (   )",
     "jp": "不動産",
     "jpBlank": "不動(   )",
@@ -263,7 +263,7 @@
   {
     "wordNo": 1521,
     "word": "estate",
-    "meaning": "屋敷",
+    "meaning": "地所",
     "sentence": "own a large (   )",
     "jp": "広大な屋敷を所有している",
     "jpBlank": "広大な(   )を所有している",
@@ -272,7 +272,7 @@
   {
     "wordNo": 1522,
     "word": "asset",
-    "meaning": "財産",
+    "meaning": "財産，資産",
     "sentence": "She is a great (   ) to the company.",
     "jp": "彼女は会社にとって大きな財産だ。",
     "jpBlank": "彼女は会社にとって大きな(   )だ。",
@@ -281,7 +281,7 @@
   {
     "wordNo": 1523,
     "word": "revenues",
-    "meaning": "税収",
+    "meaning": "（国などの）歳入，（事業などの）収益",
     "sentence": "an increase in tax (   )",
     "jp": "税収の増加",
     "jpBlank": "(   )の増加",
@@ -290,7 +290,7 @@
   {
     "wordNo": 1524,
     "word": "deficit",
-    "meaning": "赤字",
+    "meaning": "（会社，国の）赤字",
     "sentence": "the USA trade (   ) with Japan",
     "jp": "アメリカの対日貿易赤字",
     "jpBlank": "アメリカの対日貿易(   )",
@@ -299,7 +299,7 @@
   {
     "wordNo": 1525,
     "word": "commerce",
-    "meaning": "商",
+    "meaning": "商業",
     "sentence": "(   ) and industry",
     "jp": "商工業",
     "jpBlank": "(   )工業",
@@ -317,7 +317,7 @@
   {
     "wordNo": 1526,
     "word": "output",
-    "meaning": "出力",
+    "meaning": "（エンジン，発電機などの）出力",
     "sentence": "an (   ) of 100 kilowatts",
     "jp": "100キロワットの出力",
     "jpBlank": "100キロワットの(   )",
@@ -344,7 +344,7 @@
   {
     "wordNo": 1529,
     "word": "bankrupt",
-    "meaning": "倒産する",
+    "meaning": "倒産した，破産した",
     "sentence": "go (   ) owing one billion yen",
     "jp": "10億円の負債を抱えて倒産する",
     "jpBlank": "10億円の負債を抱えて(   )",
@@ -353,7 +353,7 @@
   {
     "wordNo": 1530,
     "word": "monetary",
-    "meaning": "貨幣",
+    "meaning": "貨幣の",
     "sentence": "the (   ) system",
     "jp": "貨幣制度",
     "jpBlank": "(   )制度",
@@ -371,7 +371,7 @@
   {
     "wordNo": 1531,
     "word": "corporation",
-    "meaning": "企業",
+    "meaning": "企業，法人",
     "sentence": "a (   ) with 2,000 employees",
     "jp": "従業員2000人を抱える企業",
     "jpBlank": "従業員2000人を抱える(   )",
@@ -389,7 +389,7 @@
   {
     "wordNo": 1532,
     "word": "enterprise",
-    "meaning": "事業",
+    "meaning": "（冒険的な）事業",
     "sentence": "a joint (   ) between Japanese and Thai companies",
     "jp": "日本とタイの会社の共同事業",
     "jpBlank": "日本とタイの会社の共同(   )",
@@ -398,7 +398,7 @@
   {
     "wordNo": 1533,
     "word": "venture",
-    "meaning": "事業",
+    "meaning": "（ベンチャー）事業",
     "sentence": "embark on a joint (   )",
     "jp": "合弁事業に乗り出す",
     "jpBlank": "合弁(   )に乗り出す",
@@ -407,7 +407,7 @@
   {
     "wordNo": 1533,
     "word": "venture",
-    "meaning": "踏みこむ",
+    "meaning": "危険を冒して行く",
     "sentence": "(   ) into the unknown",
     "jp": "未知の世界へ踏みこむ",
     "jpBlank": "未知の世界へ(   )",
@@ -416,7 +416,7 @@
   {
     "wordNo": 1534,
     "word": "Headquarters",
-    "meaning": "本部",
+    "meaning": "本社，本部",
     "sentence": "the United Nations (   )",
     "jp": "国連本部",
     "jpBlank": "国連(   )",
@@ -425,7 +425,7 @@
   {
     "wordNo": 1535,
     "word": "personnel",
-    "meaning": "職員",
+    "meaning": "（官庁，会社などの）全職員",
     "sentence": "medical (   )",
     "jp": "医療関係職員",
     "jpBlank": "医療関係(   )",
@@ -452,7 +452,7 @@
   {
     "wordNo": 1537,
     "word": "predecessor",
-    "meaning": "前任者",
+    "meaning": "前任者，以前あったもの",
     "sentence": "my (   ) as manager",
     "jp": "私の前の支配人としての前任者",
     "jpBlank": "私の前の支配人としての(   )",
@@ -461,7 +461,7 @@
   {
     "wordNo": 1538,
     "word": "toil",
-    "meaning": "骨折って働く",
+    "meaning": "（長時間）骨折って働く",
     "sentence": "(   ) in the fields",
     "jp": "畑で骨折って働く",
     "jpBlank": "畑で(   )",
@@ -470,7 +470,7 @@
   {
     "wordNo": 1538,
     "word": "toil",
-    "meaning": "働きづくめの",
+    "meaning": "骨の折れる仕事",
     "sentence": "a life of (   )",
     "jp": "働きづくめの人生",
     "jpBlank": "(   )人生",
@@ -479,7 +479,7 @@
   {
     "wordNo": 1539,
     "word": "undertake",
-    "meaning": "引き受ける",
+    "meaning": "（仕事など）を引き受ける，始める",
     "sentence": "(   ) a big project",
     "jp": "大きな事業を引き受ける",
     "jpBlank": "大きな事業を(   )",
@@ -488,7 +488,7 @@
   {
     "wordNo": 1540,
     "word": "merged",
-    "meaning": "合併した",
+    "meaning": "合併する",
     "sentence": "The two departments have (   ).",
     "jp": "その2つの部署が合併した。",
     "jpBlank": "その2つの部署が(   )。",
@@ -497,7 +497,7 @@
   {
     "wordNo": 1540,
     "word": "merge",
-    "meaning": "合併させる",
+    "meaning": "〜を合併させる",
     "sentence": "(   ) one company with another",
     "jp": "ある会社をほかの会社と合併させる",
     "jpBlank": "ある会社をほかの会社と(   )",
@@ -506,7 +506,7 @@
   {
     "wordNo": 1541,
     "word": "comprises",
-    "meaning": "から成っている",
+    "meaning": "〜から成る",
     "sentence": "The USA (   ) 50 states.",
     "jp": "アメリカは50の州から成っている。",
     "jpBlank": "アメリカは50の州(   )。",
@@ -515,7 +515,7 @@
   {
     "wordNo": 1541,
     "word": "comprise",
-    "meaning": "占めている",
+    "meaning": "（割合）を占める",
     "sentence": "Men still (   ) the majority of smokers.",
     "jp": "男性はいまだに喫煙者の大半を占めている。",
     "jpBlank": "男性はいまだに喫煙者の大半を(   )。",
@@ -524,7 +524,7 @@
   {
     "wordNo": 1542,
     "word": "components",
-    "meaning": "部品",
+    "meaning": "構成要素，成分，（車などの）部品",
     "sentence": "aircraft engine (   )",
     "jp": "飛行機のエンジン部品",
     "jpBlank": "飛行機のエンジン(   )",
@@ -551,7 +551,7 @@
   {
     "wordNo": 1544,
     "word": "prototype",
-    "meaning": "原型",
+    "meaning": "（of［for］〜）（〜の）原型",
     "sentence": "a (   ) of the device",
     "jp": "その装置の原型",
     "jpBlank": "その装置の(   )",
@@ -569,7 +569,7 @@
   {
     "wordNo": 1544,
     "word": "prototype",
-    "meaning": "典型的な",
+    "meaning": "典型",
     "sentence": "He is the very (   ) of a politician.",
     "jp": "彼はまさに典型的な政治家だ。",
     "jpBlank": "彼はまさに(   )政治家だ。",
@@ -578,7 +578,7 @@
   {
     "wordNo": 1545,
     "word": "dimensions",
-    "meaning": "側面",
+    "meaning": "（問題などの）側面，要因，次元",
     "sentence": "the political (   ) of the meeting",
     "jp": "その会議の政治的な側面",
     "jpBlank": "その会議の政治的な(   )",
@@ -587,7 +587,7 @@
   {
     "wordNo": 1545,
     "word": "dimensions",
-    "meaning": "寸法",
+    "meaning": "（-s）寸法，大きさ",
     "sentence": "the (   ) of the table",
     "jp": "テーブルの寸法",
     "jpBlank": "テーブルの(   )",
@@ -596,7 +596,7 @@
   {
     "wordNo": 1546,
     "word": "margins",
-    "meaning": "余白",
+    "meaning": "余白，欄外",
     "sentence": "write in the (   )",
     "jp": "余白に書き込む",
     "jpBlank": "(   )に書き込む",
@@ -605,7 +605,7 @@
   {
     "wordNo": 1546,
     "word": "margin",
-    "meaning": "差",
+    "meaning": "（票などの）差",
     "sentence": "win by a narrow (   )",
     "jp": "僅差という小さな差で勝つ",
     "jpBlank": "僅差という小さな(   )で勝つ",
@@ -623,7 +623,7 @@
   {
     "wordNo": 1547,
     "word": "excels",
-    "meaning": "優れている",
+    "meaning": "（in［at］〜）（〜において）優れている",
     "sentence": "Jim (   ) at tennis.",
     "jp": "ジムはテニスが優れている。",
     "jpBlank": "ジムはテニスが(   )。",
@@ -632,7 +632,7 @@
   {
     "wordNo": 1548,
     "word": "contradict",
-    "meaning": "矛盾している",
+    "meaning": "〜と矛盾する",
     "sentence": "The two statements (   ) each other.",
     "jp": "その2つの供述は互いに矛盾している。",
     "jpBlank": "その2つの供述は互いに(   )。",
@@ -641,7 +641,7 @@
   {
     "wordNo": 1548,
     "word": "contradicted",
-    "meaning": "反論される",
+    "meaning": "〜に反論する",
     "sentence": "Ted hates to be (   ).",
     "jp": "テッドは反論されるのが嫌いだ。",
     "jpBlank": "テッドは(   )のが嫌いだ。",
@@ -650,7 +650,7 @@
   {
     "wordNo": 1549,
     "word": "consensus",
-    "meaning": "合意",
+    "meaning": "（意見や証言などの）合意，総意",
     "sentence": "reach a (   )",
     "jp": "合意に達する",
     "jpBlank": "(   )に達する",
@@ -659,7 +659,7 @@
   {
     "wordNo": 1550,
     "word": "converse",
-    "meaning": "逆",
+    "meaning": "正反対",
     "sentence": "The (   ) is also true.",
     "jp": "逆もまた真なり。",
     "jpBlank": "(   )もまた真なり。",
@@ -668,7 +668,7 @@
   {
     "wordNo": 1550,
     "word": "converse",
-    "meaning": "逆の",
+    "meaning": "正反対の",
     "sentence": "the (   ) point of view",
     "jp": "逆の見方",
     "jpBlank": "(   )見方",
@@ -677,7 +677,7 @@
   {
     "wordNo": 1550,
     "word": "converse",
-    "meaning": "会話する",
+    "meaning": "（with 〜）（〜と）会話する",
     "sentence": "(   ) with a Spanish person",
     "jp": "スペイン人と会話する",
     "jpBlank": "スペイン人と(   )",
@@ -704,7 +704,7 @@
   {
     "wordNo": 1552,
     "word": "equivalent",
-    "meaning": "相当するもの",
+    "meaning": "同等のもの",
     "sentence": "What is the English (   ) of \"wakame\"?",
     "jp": "英語では「ワカメ」に相当するものは何ですか。",
     "jpBlank": "英語では「ワカメ」に(   )は何ですか。",
@@ -713,7 +713,7 @@
   {
     "wordNo": 1553,
     "word": "compatible",
-    "meaning": "適合しない",
+    "meaning": "（with 〜）（〜と）適合する，互換性がある",
     "sentence": "His blood type is not (   ) with hers.",
     "jp": "彼の血液型は彼女の血液型と適合しない。",
     "jpBlank": "彼の血液型は彼女の血液型と(   )。",
@@ -722,7 +722,7 @@
   {
     "wordNo": 1554,
     "word": "identical",
-    "meaning": "うり二つの",
+    "meaning": "同一の，うり二つの",
     "sentence": "(   ) twins",
     "jp": "うり二つの双子",
     "jpBlank": "(   )双子",
@@ -731,7 +731,7 @@
   {
     "wordNo": 1555,
     "word": "correspond",
-    "meaning": "一致していない",
+    "meaning": "（to［with］〜）（〜と）一致する",
     "sentence": "The letters of the alphabet do not (   ) exactly to their sounds.",
     "jp": "アルファベットの文字は厳密には音に一致していない。",
     "jpBlank": "アルファベットの文字は厳密には音に(   )。",
@@ -740,7 +740,7 @@
   {
     "wordNo": 1555,
     "word": "correspond",
-    "meaning": "やりとりする",
+    "meaning": "（with 〜）（〜と）（メールや手紙で）やりとりをする",
     "sentence": "(   ) with her by email",
     "jp": "彼女とEメールでやりとりする",
     "jpBlank": "彼女とEメールで(   )",
@@ -749,7 +749,7 @@
   {
     "wordNo": 1556,
     "word": "random",
-    "meaning": "無作為な",
+    "meaning": "無作為の，でたらめの",
     "sentence": "a (   ) choice",
     "jp": "無作為な選択",
     "jpBlank": "(   )選択",
@@ -767,7 +767,7 @@
   {
     "wordNo": 1558,
     "word": "assaults",
-    "meaning": "暴行する",
+    "meaning": "襲撃，暴行",
     "sentence": "make (   ) on station staff",
     "jp": "駅員たちに対して暴行する",
     "jpBlank": "駅員たちに対して(   )",
@@ -776,7 +776,7 @@
   {
     "wordNo": 1559,
     "word": "troops",
-    "meaning": "軍",
+    "meaning": "（-s）軍隊",
     "sentence": "send (   ) to the disaster-affected area",
     "jp": "被災地に軍を派遣する",
     "jpBlank": "被災地に(   )を派遣する",
@@ -785,7 +785,7 @@
   {
     "wordNo": 1560,
     "word": "shield",
-    "meaning": "盾",
+    "meaning": "（against 〜）（〜に対する）盾，防御物",
     "sentence": "The ozone layer forms a (   ) against harmful solar rays.",
     "jp": "オゾン層は有害な太陽光線を遮蔽する盾を形成する。",
     "jpBlank": "オゾン層は有害な太陽光線を遮蔽する(   )を形成する。",
@@ -803,7 +803,7 @@
   {
     "wordNo": 1561,
     "word": "torture",
-    "meaning": "辛い",
+    "meaning": "辛いこと",
     "sentence": "This job is mental (   ).",
     "jp": "この仕事は精神的に辛い。",
     "jpBlank": "この仕事は精神的に(   )。",
@@ -812,7 +812,7 @@
   {
     "wordNo": 1561,
     "word": "torture",
-    "meaning": "拷問する",
+    "meaning": "〜を拷問にかける",
     "sentence": "(   ) an enemy with water",
     "jp": "敵を水責めにして拷問する",
     "jpBlank": "敵を水責めにして(   )",
@@ -821,7 +821,7 @@
   {
     "wordNo": 1562,
     "word": "dispute",
-    "meaning": "紛争",
+    "meaning": "論争，紛争",
     "sentence": "settle the border (   )",
     "jp": "国境問題の紛争を解決する",
     "jpBlank": "国境問題の(   )を解決する",
@@ -830,7 +830,7 @@
   {
     "wordNo": 1562,
     "word": "dispute",
-    "meaning": "異議を唱える",
+    "meaning": "〜に異議を唱える",
     "sentence": "(   ) the election results",
     "jp": "選挙結果に異議を唱える",
     "jpBlank": "選挙結果に(   )",
@@ -848,7 +848,7 @@
   {
     "wordNo": 1563,
     "word": "combat",
-    "meaning": "戦う",
+    "meaning": "〜と戦う",
     "sentence": "(   ) crime",
     "jp": "犯罪と戦う",
     "jpBlank": "犯罪と(   )",
@@ -866,7 +866,7 @@
   {
     "wordNo": 1565,
     "word": "quarrel",
-    "meaning": "口論する",
+    "meaning": "（with 〜）（〜と）口論する",
     "sentence": "(   ) with a neighbor",
     "jp": "近所の人と口論する",
     "jpBlank": "近所の人と(   )",
@@ -884,7 +884,7 @@
   {
     "wordNo": 1566,
     "word": "contend",
-    "meaning": "戦わ",
+    "meaning": "（with 〜）（〜と）戦う",
     "sentence": "have to (   ) with difficulties",
     "jp": "困難と戦わなくてはならない",
     "jpBlank": "困難と(   )なくてはならない",
@@ -893,7 +893,7 @@
   {
     "wordNo": 1566,
     "word": "contend",
-    "meaning": "主張する",
+    "meaning": "（that SV）（〜と）（強く）主張する",
     "sentence": "(   ) that she is innocent",
     "jp": "彼女は無実だと主張する",
     "jpBlank": "彼女は無実だと(   )",
@@ -902,7 +902,7 @@
   {
     "wordNo": 1567,
     "word": "slaughtered",
-    "meaning": "殺されている",
+    "meaning": "〜を虐殺する，（食用肉に）殺す",
     "sentence": "Thousands of seals are (   ) there every year.",
     "jp": "そこでは毎年何千頭ものアザラシが殺されている。",
     "jpBlank": "そこでは毎年何千頭ものアザラシが(   )。",
@@ -911,7 +911,7 @@
   {
     "wordNo": 1568,
     "word": "suppress",
-    "meaning": "鎮圧する",
+    "meaning": "（反乱，暴動）を鎮圧する",
     "sentence": "(   ) a rebellion",
     "jp": "反乱を鎮圧する",
     "jpBlank": "反乱を(   )",
@@ -920,7 +920,7 @@
   {
     "wordNo": 1568,
     "word": "suppress",
-    "meaning": "抑える",
+    "meaning": "（笑い，怒り）を抑える",
     "sentence": "(   ) my anger",
     "jp": "怒りを抑える",
     "jpBlank": "怒りを(   )",
@@ -929,7 +929,7 @@
   {
     "wordNo": 1569,
     "word": "surrender",
-    "meaning": "降伏する",
+    "meaning": "（to 〜）（〜に）降伏する",
     "sentence": "(   ) to the enemy",
     "jp": "敵に降伏する",
     "jpBlank": "敵に(   )",
@@ -938,7 +938,7 @@
   {
     "wordNo": 1569,
     "word": "surrender",
-    "meaning": "明け渡す",
+    "meaning": "〜を引き渡す",
     "sentence": "(   ) our castle to the enemy",
     "jp": "敵に城を明け渡す",
     "jpBlank": "敵に城を(   )",
@@ -947,7 +947,7 @@
   {
     "wordNo": 1570,
     "word": "hostile",
-    "meaning": "敵対的だ",
+    "meaning": "敵意のある",
     "sentence": "She is (   ) to me.",
     "jp": "彼女は私に対して敵対的だ。",
     "jpBlank": "彼女は私に対して(   )。",
@@ -965,7 +965,7 @@
   {
     "wordNo": 1570,
     "word": "hostile",
-    "meaning": "厳しい",
+    "meaning": "（環境などが）厳しい",
     "sentence": "the (   ) environment of space",
     "jp": "宇宙の厳しい環境",
     "jpBlank": "宇宙の(   )環境",
@@ -974,7 +974,7 @@
   {
     "wordNo": 1571,
     "word": "wreck",
-    "meaning": "残骸",
+    "meaning": "（乗り物，家の）残骸",
     "sentence": "the (   ) of the Titanic",
     "jp": "タイタニック号の残骸",
     "jpBlank": "タイタニック号の(   )",
@@ -983,7 +983,7 @@
   {
     "wordNo": 1571,
     "word": "wreck",
-    "meaning": "参った人",
+    "meaning": "（健康を損ね）ボロボロの人",
     "sentence": "a nervous (   )",
     "jp": "神経の参った人",
     "jpBlank": "神経の(   )",
@@ -992,7 +992,7 @@
   {
     "wordNo": 1572,
     "word": "toll",
-    "meaning": "死亡者数",
+    "meaning": "犠牲［死傷］者（数），被害",
     "sentence": "the death (   ) from the earthquake",
     "jp": "その地震の死亡者数",
     "jpBlank": "その地震の(   )",
@@ -1001,7 +1001,7 @@
   {
     "wordNo": 1572,
     "word": "toll",
-    "meaning": "通行料",
+    "meaning": "（高速道路などの）通行料",
     "sentence": "pay a (   ) to use the expressway",
     "jp": "高速道路を使うために通行料を払う",
     "jpBlank": "高速道路を使うために(   )を払う",
@@ -1019,7 +1019,7 @@
   {
     "wordNo": 1573,
     "word": "disrupt",
-    "meaning": "乱す",
+    "meaning": "（活動の進行など）をかき乱す",
     "sentence": "(   ) the train schedule",
     "jp": "鉄道のダイヤを乱す",
     "jpBlank": "鉄道のダイヤを(   )",
@@ -1028,7 +1028,7 @@
   {
     "wordNo": 1574,
     "word": "interfered",
-    "meaning": "邪魔になった",
+    "meaning": "（with 〜）（〜を）邪魔する，干渉する",
     "sentence": "The music (   ) with my studies.",
     "jp": "その音楽は私の勉強の邪魔になった。",
     "jpBlank": "その音楽は私の勉強の(   )。",
@@ -1037,7 +1037,7 @@
   {
     "wordNo": 1575,
     "word": "confronted",
-    "meaning": "直面した",
+    "meaning": "（困難などが人）に立ちはだかる",
     "sentence": "We were (   ) with hardships.",
     "jp": "私たちは試練に直面した。",
     "jpBlank": "私たちは試練に(   )。",
@@ -1046,7 +1046,7 @@
   {
     "wordNo": 1575,
     "word": "confronted",
-    "meaning": "直面した",
+    "meaning": "（人が困難など）に直面する，立ち向かう",
     "sentence": "We (   ) the problems.",
     "jp": "私たちはその問題に直面した。",
     "jpBlank": "私たちはその問題に(   )。",
@@ -1055,7 +1055,7 @@
   {
     "wordNo": 1576,
     "word": "exploded",
-    "meaning": "爆発した",
+    "meaning": "爆発する",
     "sentence": "A bomb (   ) in the warehouse.",
     "jp": "倉庫で爆弾が爆発した。",
     "jpBlank": "倉庫で爆弾が(   )。",
@@ -1064,7 +1064,7 @@
   {
     "wordNo": 1576,
     "word": "exploded",
-    "meaning": "爆発的に増えた",
+    "meaning": "爆発的に増加する",
     "sentence": "This town's population (   ).",
     "jp": "この都市の人口は爆発的に増えた。",
     "jpBlank": "この都市の人口は(   )。",
@@ -1073,7 +1073,7 @@
   {
     "wordNo": 1577,
     "word": "collided",
-    "meaning": "衝突した",
+    "meaning": "（with 〜）（〜と）衝突する",
     "sentence": "A bus (   ) head-on with a truck.",
     "jp": "バスがトラックと正面衝突した。",
     "jpBlank": "バスがトラックと正面(   )。",
@@ -1091,7 +1091,7 @@
   {
     "wordNo": 1579,
     "word": "infant",
-    "meaning": "幼児",
+    "meaning": "（主に歩く前の）幼児",
     "sentence": "a breast-fed (   )",
     "jp": "母乳で育てられた幼児",
     "jpBlank": "母乳で育てられた(   )",
@@ -1100,7 +1100,7 @@
   {
     "wordNo": 1579,
     "word": "infant",
-    "meaning": "幼児",
+    "meaning": "（主に歩く前の）幼児",
     "sentence": "a bottle-fed (   )",
     "jp": "ミルクで育てられた幼児",
     "jpBlank": "ミルクで育てられた(   )",
@@ -1118,7 +1118,7 @@
   {
     "wordNo": 1581,
     "word": "heir",
-    "meaning": "継承者",
+    "meaning": "相続人，後継者",
     "sentence": "the (   ) to the throne",
     "jp": "王位の継承者",
     "jpBlank": "王位の(   )",
@@ -1136,7 +1136,7 @@
   {
     "wordNo": 1582,
     "word": "folk",
-    "meaning": "民間",
+    "meaning": "民間（起源）の",
     "sentence": "(   ) medicine",
     "jp": "民間療法",
     "jpBlank": "(   )療法",
@@ -1145,7 +1145,7 @@
   {
     "wordNo": 1583,
     "word": "peers",
-    "meaning": "同等の者",
+    "meaning": "（-s）同等の人，同輩",
     "sentence": "It is easy to relax among your (   ).",
     "jp": "同等の者同士で集まると気が楽だ。",
     "jpBlank": "(   )同士で集まると気が楽だ。",
@@ -1154,7 +1154,7 @@
   {
     "wordNo": 1583,
     "word": "peer",
-    "meaning": "目を凝らす",
+    "meaning": "（よく見えなくて）じっと見る",
     "sentence": "(   ) into the darkness",
     "jp": "暗闇に目を凝らす",
     "jpBlank": "暗闇に(   )",
@@ -1163,7 +1163,7 @@
   {
     "wordNo": 1584,
     "word": "recipient",
-    "meaning": "受給者",
+    "meaning": "受け取る人，被移植者",
     "sentence": "a welfare (   )",
     "jp": "生活保護受給者",
     "jpBlank": "生活保護(   )",
@@ -1172,7 +1172,7 @@
   {
     "wordNo": 1585,
     "word": "navigate",
-    "meaning": "進路を決める",
+    "meaning": "（旅などで）進路を決める",
     "sentence": "(   ) by the stars",
     "jp": "星によって進路を決める",
     "jpBlank": "星によって(   )",
@@ -1181,7 +1181,7 @@
   {
     "wordNo": 1585,
     "word": "navigate",
-    "meaning": "航行する",
+    "meaning": "〜を克服して進む，〜を航行する",
     "sentence": "(   ) the Pacific Ocean",
     "jp": "太平洋を航行する",
     "jpBlank": "太平洋を(   )",
@@ -1199,7 +1199,7 @@
   {
     "wordNo": 1587,
     "word": "retreated",
-    "meaning": "退いた",
+    "meaning": "退く",
     "sentence": "When he saw me, he (   ) into the room.",
     "jp": "彼は私を見ると部屋の中に退いた。",
     "jpBlank": "彼は私を見ると部屋の中に(   )。",
@@ -1208,7 +1208,7 @@
   {
     "wordNo": 1587,
     "word": "retreat",
-    "meaning": "撤退",
+    "meaning": "撤退，退却",
     "sentence": "Napoleon's (   ) from Moscow",
     "jp": "ナポレオンのモスクワからの撤退",
     "jpBlank": "ナポレオンのモスクワからの(   )",
@@ -1217,7 +1217,7 @@
   {
     "wordNo": 1588,
     "word": "crawl",
-    "meaning": "這うように入る",
+    "meaning": "這って進む，（渋滞などで）這うように進む",
     "sentence": "(   ) into bed at four in the morning",
     "jp": "朝4時にベッドに這うように入る",
     "jpBlank": "朝4時にベッドに(   )",
@@ -1226,7 +1226,7 @@
   {
     "wordNo": 1589,
     "word": "hover",
-    "meaning": "空中にとどまる",
+    "meaning": "（鳥などが）空中にとどまる",
     "sentence": "Helicopters can (   ).",
     "jp": "ヘリコプターは空中にとどまることができる。",
     "jpBlank": "ヘリコプターは(   )ことができる。",
@@ -1235,7 +1235,7 @@
   {
     "wordNo": 1589,
     "word": "hover",
-    "meaning": "さまよう",
+    "meaning": "うろつく，さまよう",
     "sentence": "(   ) between life and death",
     "jp": "生死の境をさまよう",
     "jpBlank": "生死の境を(   )",
@@ -1253,7 +1253,7 @@
   {
     "wordNo": 1591,
     "word": "alter",
-    "meaning": "変わる",
+    "meaning": "〜を変える",
     "sentence": "This does not (   ) the fact.",
     "jp": "これによって事実が変わるわけではない。",
     "jpBlank": "これによって事実が(   )わけではない。",
@@ -1262,7 +1262,7 @@
   {
     "wordNo": 1592,
     "word": "convert",
-    "meaning": "転換する",
+    "meaning": "（A into B）（A）を（Bに）転換する",
     "sentence": "(   ) the basement into an office",
     "jp": "地下室を事務所に転換する",
     "jpBlank": "地下室を事務所に(   )",
@@ -1271,7 +1271,7 @@
   {
     "wordNo": 1592,
     "word": "converted",
-    "meaning": "改宗させられる",
+    "meaning": "〜を改宗させる",
     "sentence": "be (   ) to Christianity",
     "jp": "キリスト教へ改宗させられる",
     "jpBlank": "キリスト教へ(   )",
@@ -1280,7 +1280,7 @@
   {
     "wordNo": 1593,
     "word": "overtake",
-    "meaning": "追い越す",
+    "meaning": "〜を追い越す",
     "sentence": "(   ) the truck ahead of us",
     "jp": "前のトラックを追い越す",
     "jpBlank": "前のトラックを(   )",
@@ -1289,7 +1289,7 @@
   {
     "wordNo": 1594,
     "word": "dispatch",
-    "meaning": "派遣する",
+    "meaning": "（使者・軍隊など）を派遣する，（物資など）を送る",
     "sentence": "(   ) troops to the border",
     "jp": "国境に軍隊を派遣する",
     "jpBlank": "国境に軍隊を(   )",
@@ -1298,7 +1298,7 @@
   {
     "wordNo": 1595,
     "word": "shrunk",
-    "meaning": "縮んだ",
+    "meaning": "縮む",
     "sentence": "This shirt has (   ).",
     "jp": "このシャツは縮んだ。",
     "jpBlank": "このシャツは(   )。",
@@ -1307,7 +1307,7 @@
   {
     "wordNo": 1595,
     "word": "shrinking",
-    "meaning": "低下している",
+    "meaning": "（数量が）減る",
     "sentence": "the (   ) birthrate",
     "jp": "低下している出生率",
     "jpBlank": "(   )出生率",
@@ -1316,7 +1316,7 @@
   {
     "wordNo": 1595,
     "word": "shrink",
-    "meaning": "減少させる",
+    "meaning": "〜を縮ませる，減らす",
     "sentence": "(   ) the deficit",
     "jp": "赤字を減少させる",
     "jpBlank": "赤字を(   )",
@@ -1325,7 +1325,7 @@
   {
     "wordNo": 1596,
     "word": "withered",
-    "meaning": "しおれた",
+    "meaning": "しおれる，しぼむ",
     "sentence": "The flower (   ) in the heat.",
     "jp": "暑さで花がしおれた。",
     "jpBlank": "暑さで花が(   )。",
@@ -1334,7 +1334,7 @@
   {
     "wordNo": 1597,
     "word": "descend",
-    "meaning": "下降",
+    "meaning": "降下する",
     "sentence": "Our plane started to (   ).",
     "jp": "飛行機が下降を開始した。",
     "jpBlank": "飛行機が(   )を開始した。",
@@ -1343,7 +1343,7 @@
   {
     "wordNo": 1598,
     "word": "accelerate",
-    "meaning": "早める",
+    "meaning": "〜を加速する",
     "sentence": "(   ) the aging process",
     "jp": "老化を早める",
     "jpBlank": "老化を(   )",
@@ -1352,7 +1352,7 @@
   {
     "wordNo": 1599,
     "word": "fluctuating",
-    "meaning": "変動している",
+    "meaning": "（数値，物価が）変動する",
     "sentence": "Stock prices are (   ) wildly.",
     "jp": "株価は乱高下している（激しく変動している）。",
     "jpBlank": "株価は乱高下している（激しく(   )）。",
@@ -1361,7 +1361,7 @@
   {
     "wordNo": 1600,
     "word": "distort",
-    "meaning": "歪める",
+    "meaning": "〜を歪める",
     "sentence": "(   ) a historical fact",
     "jp": "史実を歪める",
     "jpBlank": "史実を(   )",

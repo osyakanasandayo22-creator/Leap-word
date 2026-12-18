@@ -17,6 +17,8 @@ const context=vm.createContext({console,performance:{now:()=>1000},setTimeout:()
  localStorage:{getItem:k=>saved.get(k)??null,setItem:(k,v)=>saved.set(k,String(v))},
  window:{innerWidth:1000,innerHeight:800,speechSynthesis:{getVoices:()=>[],cancel(){},speak(){},addEventListener(){},removeEventListener(){}},matchMedia:()=>({matches:false}),addEventListener(){}},
  Audio:function(){this.play=()=>Promise.resolve();this.pause=()=>{}},SpeechSynthesisUtterance:function(){},getComputedStyle:()=>({getPropertyValue:()=>''})});
+vm.runInContext(fs.readFileSync('etymology.js','utf8'),context);
+vm.runInContext(fs.readFileSync('pronunciations.js','utf8'),context);
 vm.runInContext(source,context);
 const all=vm.runInContext('getAllWords()',context);
 assert.equal(new Set(all.filter(e=>e.wordNo>=1401).map(e=>e.wordNo)).size,900);
@@ -48,6 +50,76 @@ for(const n of [1401,1600,1808,2000,2001,2300]){
 }
 assert.equal(vm.runInContext('normalizeAnswer(" ＶＩＡＢＬＥ ", "enToJa")',context),'VIABLE');
 assert.equal(vm.runInContext('normalizeAnswer(" Viable ", "jaToEn")',context),'viable');
+assert.equal(vm.runInContext('normalizeAnswer(" ＡＧＲＥＥ ", "jaToEn")',context),'agree');
+for (const [input, correct, expected] of [
+ ['agree', 'agree', 100], ['agreex', 'agree', 83], ['agxree', 'agree', 83],
+ ['gree', 'agree', 80], ['argee', 'agree', 80], ['zzzzz', 'agree', 0],
+ ['', 'agree', 0], ['ＡＧＲＥＥ', 'agree', 100], ['one  day', 'one day', 100],
+ ['😀a', '😀b', 50]
+]) {
+ context.matchInput=input;context.matchCorrect=correct;
+ assert.equal(vm.runInContext('calcMatchRate(matchInput, matchCorrect, "jaToEn")',context),expected);
+}
+const etymologies=vm.runInContext('etymologies',context);
+for (const n of new Set(all.map(q=>q.wordNo))) assert(etymologies[n]?.trim(), `Missing etymology ${n}`);
+for (const q of all) {
+ context.question=q;
+ const reading=vm.runInContext('getPronunciation(question)',context);
+ assert.match(reading,/^[\p{Script=Katakana}ー・／]+$/u,`Invalid reading: ${q.word}: ${reading}`);
+}
+const meanings = new Map(fs.readFileSync('scripts/headword-meanings.txt','utf8').trim().split(/\r?\n/).map(line => [+line.slice(0,4),line.slice(5).split('|')]));
+for (const [n,senses] of meanings) {
+ const group=all.filter(q=>q.wordNo===n);
+ assert.deepEqual(Array.from(group,q=>q.meaning),senses.length===1?Array.from(group,()=>senses[0]):senses);
+}
+// Exercise post-judgment behavior without external audio or animation timing.
+vm.runInContext('triggerScene = () => {}; runWordAnimation = () => 0; primeAudio = () => {}; playJudgeSound = () => {}; speakWord = () => {}; speakJapanese = () => {};',context);
+const pending=[];
+context.setTimeout=(callback, delay)=>{pending.push({callback,delay});return pending.length};
+for (const mode of ['jaToEn','enToJa']) {
+ for (const enabled of [false,true]) {
+  direction=mode;
+  el('etymologyToggle').checked=enabled;
+  el('etymologyToggle').listeners.change();
+  assert.equal(saved.get('quizEtymology'),enabled?'1':'0');
+  vm.runInContext('startQuizWithWords(getAllWords().filter(e=>e.wordNo===1))',context);
+  assert(el('etymology').classList.contains('hidden'));
+  el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
+  el('judgeBtn').onclick();
+  const visible=enabled&&mode==='jaToEn';
+  assert.equal(!el('etymology').classList.contains('hidden'),visible);
+  assert.equal(el('meaning').textContent,'意味：賛成する');
+  for (const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
+  assert.equal(vm.runInContext('currentIndex',context),visible?0:1);
+  if (visible) {
+   assert.match(el('etymology').textContent,/gré/);
+   assert.equal(el('nextBtn').disabled,false);
+   el('nextBtn').onclick();
+   assert(el('etymology').classList.contains('hidden'));
+  }
+ }
+}
+for (const mode of ['jaToEn','enToJa']) {
+ for (const enabled of [false,true]) {
+  direction=mode;
+  el('etymologyToggle').checked=false;
+  el('pronunciationToggle').checked=enabled;
+  el('pronunciationToggle').listeners.change();
+  assert.equal(saved.get('quizPronunciation'),enabled?'1':'0');
+  vm.runInContext('startQuizWithWords(getAllWords().filter(e=>e.wordNo===1))',context);
+  assert.equal(!el('pronunciation').classList.contains('hidden'),enabled&&mode==='enToJa');
+  el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
+  el('judgeBtn').onclick();
+  assert.equal(!el('pronunciation').classList.contains('hidden'),enabled);
+  if (enabled) assert.equal(el('pronunciation').textContent,'読み方：agree（アグリー）');
+  for (const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
+  assert.equal(vm.runInContext('currentIndex',context),enabled&&mode==='jaToEn'?0:1);
+ }
+}
+for (const [n,meaning,expected] of [[581,'鉛','レッド'],[581,'生活を送る','リード'],[292,'小さな','マイニュート']]) {
+ context.question=all.find(q=>q.wordNo===n&&q.meaning===meaning);
+ assert.equal(vm.runInContext('getPronunciation(question)',context),expected);
+}
 // Cache paths must resolve beneath a nested deployment directory and exist locally.
 const sw=fs.readFileSync('serviceworker.js','utf8'),swContext={self:{addEventListener(){}}};
 vm.runInNewContext(sw+';self.paths=urlsToCache;',swContext);

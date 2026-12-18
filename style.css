@@ -684,6 +684,15 @@ body.dark .card {
   background: var(--surface);
 }
 
+#pronunciation {
+  margin: 8px 0 0;
+  color: var(--text-sub);
+  font-size: 14px;
+  line-height: 1.55;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
 #answerInput {
   width: 100%;
   margin-top: 18px;
@@ -756,7 +765,7 @@ body.dark #answerInput:focus {
   letter-spacing: 0.04em;
 }
 
-#meaning {
+#meaning, #etymology {
   margin-top: 12px;
   padding: 12px 14px;
   background: var(--surface-alt);
@@ -767,10 +776,15 @@ body.dark #answerInput:focus {
   text-align: left;
 }
 
-body.dark #meaning {
+body.dark #meaning, body.dark #etymology {
   background: var(--surface-alt);
   color: var(--text-sub);
   border-color: var(--border);
+}
+
+#etymology {
+  line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
 .correct {
