@@ -18,6 +18,7 @@ const context=vm.createContext({console,performance:{now:()=>1000},setTimeout:()
  window:{innerWidth:1000,innerHeight:800,speechSynthesis:{getVoices:()=>[],cancel(){},speak(){},addEventListener(){},removeEventListener(){}},matchMedia:()=>({matches:false}),addEventListener(){}},
  Audio:function(){this.play=()=>Promise.resolve();this.pause=()=>{}},SpeechSynthesisUtterance:function(){},getComputedStyle:()=>({getPropertyValue:()=>''})});
 vm.runInContext(fs.readFileSync('etymology.js','utf8'),context);
+vm.runInContext(fs.readFileSync('etymology-details.js','utf8'),context);
 vm.runInContext(fs.readFileSync('pronunciations.js','utf8'),context);
 vm.runInContext(source,context);
 const all=vm.runInContext('getAllWords()',context);
@@ -62,6 +63,16 @@ for (const [input, correct, expected] of [
 }
 const etymologies=vm.runInContext('etymologies',context);
 for (const n of new Set(all.map(q=>q.wordNo))) assert(etymologies[n]?.trim(), `Missing etymology ${n}`);
+const details=vm.runInContext('etymologyDetails',context);
+const images=vm.runInContext('etymologyImages',context);
+for (const n of new Set(all.map(q=>q.wordNo))) {
+ const detail=details[n];
+ assert(detail?.story?.length>20,`Missing explanation ${n}`);
+ assert.match(detail.source,/^https:\/\//,`Missing origin source ${n}`);
+ const picture=images[detail.image];
+ assert(picture?.license&&picture?.page&&picture?.url,`Missing credited image ${n}`);
+ assert.match(picture.url,/^https:\/\/(?:upload|thumb)\.wikimedia\.org\//);
+}
 for (const q of all) {
  context.question=q;
  const reading=vm.runInContext('getPronunciation(question)',context);
@@ -92,7 +103,14 @@ for (const mode of ['jaToEn','enToJa']) {
   for (const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
   assert.equal(vm.runInContext('currentIndex',context),visible?0:1);
   if (visible) {
-   assert.match(el('etymology').textContent,/gré/);
+   assert.match(el('etymologyStory').textContent,/gré/);
+   assert.match(el('etymologyTitle').textContent,/agree/);
+   assert.match(el('etymologyImage').src,/wikimedia\.org/);
+   assert.match(el('etymologyImageSource').href,/commons\.wikimedia\.org/);
+   assert(!el('etymologyFigure').classList.contains('hidden'));
+   el('etymologyImage').onerror();
+   assert(el('etymologyImage').classList.contains('hidden'));
+   assert.match(el('etymologyCaption').textContent,/出典リンク/);
    assert.equal(el('nextBtn').disabled,false);
    el('nextBtn').onclick();
    assert(el('etymology').classList.contains('hidden'));

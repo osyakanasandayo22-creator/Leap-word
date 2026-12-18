@@ -132,7 +132,18 @@
         <div id="result"></div>
         <div id="matchRate" class="hidden match-rate"></div>
         <div id="meaning" class="hidden"></div>
-        <div id="etymology" class="hidden"></div>
+        <section id="etymology" class="hidden" aria-label="語源と覚え方">
+          <h3 id="etymologyTitle"></h3>
+          <p id="etymologyStory"></p>
+          <figure id="etymologyFigure" class="hidden">
+            <img id="etymologyImage" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption id="etymologyCaption"></figcaption>
+            <a id="etymologyImageSource" target="_blank" rel="noopener noreferrer"></a>
+            <a id="etymologyImageLicense" target="_blank" rel="noopener noreferrer"></a>
+          </figure>
+          <p id="etymologyMemory"></p>
+          <a id="etymologySource" target="_blank" rel="noopener noreferrer">語源の原典</a>
+        </section>
       </div>
 
     <div class="controls">
@@ -173,6 +184,7 @@
 </div>
     </div>
   <script src="etymology.js"></script>
+  <script src="etymology-details.js"></script>
   <script src="pronunciations.js"></script>
   <script src="script.js"></script>
   

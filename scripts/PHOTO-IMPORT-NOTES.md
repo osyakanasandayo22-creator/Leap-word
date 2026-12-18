@@ -51,6 +51,23 @@ node scripts/verify-questions.mjs
 語源が不明な場合は不詳と記載。個別補足は `etymology-overrides.txt`。自動生成したメモには英語の語根や短い英語の語釈が含まれる。
 `build-etymologies.mjs` で再生成する際は、上記データの `etymology_records.jsonl` と `etymologies.json` をそれぞれ `scripts/.wiktionary-source.jsonl`、`scripts/.etymology-source.json` に置く。
 
+### 語源・覚え方の拡充と学習画像
+
+収録済み2226見出し語に日本語の詳しい語源メモと学習画像を割り当てた。`etymology-details.js` はウェブアプリが使用する生成済みデータ。語源の手動説明は `etymology-stories.tsv`、語源以外の画像は現代の意味や例文をもとにした学習用イメージとして表示する。語源の意味が明確に分からない場合はその旨を記載している。画像は Wikimedia Commons の実在画像で、作者・出典・ライセンスを保存する。関連する単語は同じ画像を共有する。外部画像の取得にはネット接続が必要。
+
+再生成する場合は上記の語源データと [EJDict](https://github.com/kujirahand/EJDict) の CC0 辞書の src ディレクトリを `scripts/.ejdict-src/EJDict-master/src` に置き、以下を順に実行する。
+
+1. `node scripts/build-etymology-details.mjs`
+2. `pwsh -File scripts/fetch-etymology-images.ps1`
+3. `pwsh -File scripts/fetch-etymology-commons.ps1`
+4. `node scripts/assemble-etymology-images.mjs`
+5. `pwsh -File scripts/fetch-etymology-image-credits.ps1`
+6. `pwsh -File scripts/fetch-etymology-photo-topics.ps1`
+7. `node scripts/select-etymology-photos.mjs`
+8. `node scripts/publish-etymology-details.mjs`
+
+追加写真の指定は `etymology-photo-picks.tsv`、見出し語別の画像テーマは `etymology-image-overrides.tsv`。取得元の検索結果は変動しうるので、写真の指定と利用条件を確認してから再生成する。
+
 ## カタカナ読み
 
 収録問題の英語解答（活用形・複数形・熟語を含む）の読みを `pronunciations.js` に保存。

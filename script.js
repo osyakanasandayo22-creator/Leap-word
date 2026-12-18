@@ -34879,6 +34879,15 @@ const units = {
   const backHomeBtn = document.getElementById("backHome");
   const meaningEl = document.getElementById("meaning");
   const etymologyEl = document.getElementById("etymology");
+  const etymologyTitleEl = document.getElementById("etymologyTitle");
+  const etymologyStoryEl = document.getElementById("etymologyStory");
+  const etymologyMemoryEl = document.getElementById("etymologyMemory");
+  const etymologyFigureEl = document.getElementById("etymologyFigure");
+  const etymologyImageEl = document.getElementById("etymologyImage");
+  const etymologyCaptionEl = document.getElementById("etymologyCaption");
+  const etymologyImageSourceEl = document.getElementById("etymologyImageSource");
+  const etymologyImageLicenseEl = document.getElementById("etymologyImageLicense");
+  const etymologySourceEl = document.getElementById("etymologySource");
   const pronunciationEl = document.getElementById("pronunciation");
   const rangeStartInput = document.getElementById("rangeStart");
   const rangeEndInput = document.getElementById("rangeEnd");
@@ -35272,8 +35281,7 @@ homeBtn.onclick = async () => {
 
     meaningEl.textContent = "";
     meaningEl.classList.add("hidden");
-    etymologyEl.textContent = "";
-    etymologyEl.classList.add("hidden");
+    hideEtymology();
     showPronunciation(q, quizDirection === "enToJa" && pronunciationToggle.checked);
 
     matchRateEl?.classList.add("hidden");
@@ -35326,6 +35334,50 @@ homeBtn.onclick = async () => {
       .trim()
       .toLowerCase()
       .replace(/\s+/g, " ");
+  }
+
+  function hideEtymology() {
+    etymologyEl.classList.add("hidden");
+    etymologyFigureEl.classList.add("hidden");
+    etymologyImageEl.removeAttribute("src");
+    etymologyImageEl.alt = "";
+    etymologyImageEl.onload = null;
+    etymologyImageEl.onerror = null;
+    etymologyTitleEl.textContent = "";
+    etymologyStoryEl.textContent = "";
+    etymologyMemoryEl.textContent = "";
+    etymologyCaptionEl.textContent = "";
+    etymologyImageSourceEl.textContent = "";
+    etymologyImageSourceEl.removeAttribute("href");
+    etymologyImageLicenseEl.textContent = "";
+    etymologyImageLicenseEl.removeAttribute("href");
+    etymologySourceEl.removeAttribute("href");
+  }
+
+  function showEtymologyDetails(q) {
+    const detail = etymologyDetails[q.wordNo];
+    etymologyTitleEl.textContent = `語源・覚え方  ${detail?.word || q.word}`;
+    etymologyStoryEl.textContent = detail?.story || etymologies[q.wordNo] || "語源未収録";
+    etymologyMemoryEl.textContent = `例文で覚える：${sentenceForDisplay(q)}\n${q.jp}`;
+    if (detail?.source) etymologySourceEl.href = detail.source;
+    const picture = detail?.image && etymologyImages[detail.image];
+    if (picture) {
+      etymologyCaptionEl.textContent = detail.caption;
+      etymologyImageSourceEl.textContent = [picture.artist, "画像出典"].filter(Boolean).join(" · ");
+      etymologyImageSourceEl.href = picture.page;
+      etymologyImageLicenseEl.textContent = picture.license;
+      etymologyImageLicenseEl.href = picture.licenseUrl || picture.page;
+      etymologyImageEl.alt = detail.caption;
+      etymologyImageEl.onerror = () => {
+        etymologyImageEl.classList.add("hidden");
+        etymologyCaptionEl.textContent = detail.caption + "（画像は出典リンクから確認できます）";
+      };
+      etymologyImageEl.onload = () => etymologyImageEl.classList.remove("hidden");
+      etymologyImageEl.classList.remove("hidden");
+      etymologyImageEl.src = picture.url;
+      etymologyFigureEl.classList.remove("hidden");
+    }
+    etymologyEl.classList.remove("hidden");
   }
 
   function getPronunciation(q) {
@@ -35922,8 +35974,7 @@ homeBtn.onclick = async () => {
     const showReading = pronunciationToggle.checked;
     showPronunciation(q, showReading);
     if (showEtymology) {
-      etymologyEl.textContent = `語源：${etymologies[q.wordNo] || "語源未収録"}`;
-      etymologyEl.classList.remove("hidden");
+      showEtymologyDetails(q);
     }
 
     matchRateEl && (matchRateEl.textContent = `${matchRate}% match`);

@@ -1,0 +1,558 @@
+# A topic, followed by Japanese cues. Specific word stories take precedence.
+Handshake|賛成|合意|同意|契約|約束|協定|協力|提携
+Debate|反対|論争|議論|論じ|主張|反論|非難|抗議|批判|矛盾
+Public speaking|演説|講演|発言|宣言|述べる|語る|話す|言及|訴える
+Conversation|会話|対話|口頭|おしゃべり|話し合|言葉|ささや|つぶや|伝える
+Writing|書く|書き|筆記|原稿|文章|著者|文書|記録|文字|執筆
+Book|本|書籍|文学|小説|物語|出版|読書|記事|読者
+Education|教育|教授|学習|学校|授業|学生|生徒|学ぶ|学問
+Classroom|課程|講義|教室|試験|予習|発表|勉強|教える|知識
+Library|資料|参考|文献|百科|辞書|情報|研究|調査
+Laboratory|実験|科学|化学|測定|分析|観察|検証|標本|細胞|培養
+Microscope|微生物|顕微鏡|微粒子|細菌|細胞|分子|菌
+Hospital|病院|医療|診断|治療|入院|患者|手術|病気|症状|検査
+Medicine|薬|薬物|投薬|抗生|医薬|処方
+Human body|身体|体内|肉体|体力|生理|人体|器官|臓器
+Human brain|脳|神経|思考|記憶|認識|知覚|意識|認知|判断|知性
+Heart|心臓|心拍|血液|血管|循環
+Emotion|感情|気持ち|気分|心|情緒|情熱|感覚
+Facial expression|表情|顔|眉|目|笑顔|あくび|赤面
+Grief|悲し|悲哀|嘆|喪失|憂うつ|悲痛|苦悩|苦痛
+Anxiety|不安|心配|緊張|恐怖|怯|動揺|パニック
+Celebration|祝|喜び|歓喜|嬉|祝い|幸福|楽し
+Friendship|友|友情|親密|親しい|仲良|交際|仲間
+Family|家族|親|子供|子ども|兄弟|姉妹|夫婦|結婚|祖先|子孫
+Teamwork|集団|団体|組織|共同|チーム|団結|協働|会議
+Human migration|移民|移住|移動|亡命|移転|移民|人口
+City|都市|都会|街|市街|地域|地区|地元|地方
+Village|村|田舎|農村
+House|住宅|家屋|家|宿泊|住居|部屋|建物|住む
+Construction|建設|建築|建て|工事|造る|築く|構造|設置|組み立て
+Bridge|橋|架け|連結|接続|結び|結ぶ
+Road|道路|道|通り|経路|舗装|歩道|交差点|交通
+Public transport|交通|運賃|乗客|電車|列車|乗車|乗り換
+Airplane|航空|飛行|空港|飛行機|飛ぶ|離陸
+Ship|船|航海|港|海運|乗船|航路
+Map|地図|地理|境界|領域|地域|範囲|場所|位置|方向
+Compass|方角|方位|指針|方向
+Travel|旅行|旅|観光|訪問|遠足|出発
+Mountain|山|山地|峰|登山|斜面|丘|高度
+Volcano|火山|噴火|溶岩
+Ocean|海|海洋|潮|波|海岸|海上|海底
+River|川|河川|流れ|流域|水流|水路
+Lake|湖|沼|池
+Water|水|液体|湿|濡|渇|飲む|溶ける|流す
+Rain|降雨|雨|降水|雨量|豪雨
+Snow|雪|氷|凍|寒冷|寒
+Storm|嵐|暴風|台風|雷|風
+Flood|洪水|浸水|氾濫
+Earthquake|地震|震災|揺れ|振動
+Wildfire|火災|炎|火|燃える|燃やす
+Climate|気候|気温|温度|天気|天候|温暖
+Solar System|惑星|太陽系|軌道|天体
+Star|星|恒星|星座
+Forest|森林|木|樹木|森|樹|材木
+Plant|植物|葉|花|芽|種|植える|植生|栽培
+Agriculture|農|農業|農作|畑|耕作|収穫|作物
+Wildlife|野生|動物|生き物|生物|生態|種|動物相
+Animal husbandry|家畜|畜産|飼育
+Bird|鳥|羽|翼|飛び
+Insect|昆虫|虫|幼虫
+Fish|魚|魚類|漁|釣り
+Food|食|料理|食料|食物|食事|味|調理
+Bread|パン|小麦|穀物
+Drink|飲料|飲み|飲酒|飲み物
+Cooking|煮る|焼く|蒸す|炒め|調理|レシピ
+Clothing|衣服|服|衣類|着る|制服|衣装|着用
+Textile|繊維|糸|布|生地|織|縫
+Furniture|家具|机|椅子|棚
+Tool|道具|器具|装置|用具|工具|機器
+Machine|機械|機器|装置|機構|作動|操作
+Factory|工場|製造|生産|産業|工業|製品
+Electricity|電気|電力|電流|電圧|電源
+Computer|コンピュータ|電子|データ|通信|情報処理|ネット|ソフトウェア
+Camera|写真|撮影|映像|映す|カメラ
+Music|音楽|楽曲|音|演奏|楽器|歌
+Painting|絵|絵画|絵を|描く|画家|芸術|美術
+Theatre|劇|舞台|俳優|演劇|役者|公演
+Architecture|建築|彫刻|デザイン|装飾|様式|芸術
+Museum|博物館|展示|展覧|美術館|遺物|資料
+Sport|競技|スポーツ|選手|試合|競争|運動
+Running|走|ランニング|駆け|運動|疾走
+Clock|時間|時刻|時代|時期|期間|期限|時点
+Calendar|日付|日程|予定|年間|月間|暦|日常|期日
+Money|お金|金銭|貨幣|通貨|金額|価格|金を|支払
+Bank|銀行|預金|融資|借金|資本|金融
+Market|市場|商品|売|買|販売|購入|需要|取引|商売
+Stock exchange|株|投資|証券|利益|資産|財政
+Business|会社|企業|経営|事業|業務|営業|職業|職
+Office|事務|事業所|職場|労働|仕事|雇用|管理
+Election|選挙|投票|候補|立候補
+Government|政府|政治|政権|行政|国会|議会|国家|政策
+Law|法律|法|規制|規則|裁判|判決|有罪|罪|訴訟|条例
+Court|裁判|判事|審理|弁護士|判決|証言
+Justice|公正|公平|正義|権利|自由|平等|正当
+Police|警察|逮捕|犯罪|犯人|警備|捜査
+Flag|国旗|国|国民|民族|国籍|愛国
+Peace|平和|和平|和解|紛争|対立
+History|歴史|古代|歴史的|中世|過去|伝統|遺産
+Archaeology|考古|遺跡|発掘|古代|化石
+Religion|宗教|信仰|信者|祈|教義|神|礼拝|聖
+Temple|寺院|神殿|神社|寺|祭り|儀式
+Mathematics|数学|数式|計算|数値|数|比率|割合
+Geometry|幾何|角度|面積|形状|図形|円|直線
+Statistics|統計|平均|確率|割合|データ|傾向|数量
+Balance scale|均衡|均等|重さ|重量|軽い|重い|比較|均衡|公平
+Magnifying glass|詳細|精密|微細|細か|注意深|拡大|見分|探す|探索
+Puzzle|問題|難題|解く|解決|謎|複雑|困難
+Road sign|標識|表示|指示|指図|注意|警告|禁止|制限
+Traffic light|停止|止め|許可|信号|妨げ|阻止|抑制
+Door|入口|出口|開く|閉じ|入る|出る|通過
+Key (lock)|鍵|開錠|開け|閉じ|秘密|アクセス
+Container|容器|入れ物|含む|収容|詰め|容積|貯蔵
+Box|箱|荷物|包装|包む|包装|荷造
+Rope|ロープ|ひも|縄|縛|結束|結ぶ|絡ま
+Scissors|切|分割|切断|削除|除去
+Hammer|打|叩|壊|破壊|叩く|打つ
+Glue|接着|固定|付着|貼|付け|くっつ
+Ladder|上昇|登|上が|階段|向上|高め|上位
+Falling (accident)|落ち|落下|下降|減る|失敗|下が
+Hourglass|長い|短い|続く|継続|遅|早|急|永続|持続|忍耐
+Light|光|明る|輝|照|明確|明らか|透明
+Shadow|影|暗|隠|覆|曖昧|不明|影響
+Color|色|赤|青|白|黒|黄色|色彩
+Shape|形|形態|姿|外見|輪郭
+Texture (visual arts)|表面|質感|滑らか|粗い|硬い|柔らか|感触
+Weight|重|軽|負担|荷重|重力|圧力
+Physical strength|力|強|弱|頑強|丈夫|身体
+Movement (physics)|動|移|進|変化|転換|運ぶ|送る|引く|押す
+Growth curve|増加|成長|増|拡大|発展|増える|上昇|拡張
+Depression (economics)|減少|減る|低下|衰|縮小|悪化|落ち込
+Plant growth|育|成長|発育|発達|発生|生まれ|生命|生き
+Recycling|再利用|再生|資源|廃棄|ごみ|環境|汚染
+Nature|自然|環境|天然|地球|景色|風景
+Safety|安全|保護|守る|防|予防|救|危険
+Gift|贈|与える|提供|授与|寄付|恩|恩恵
+Shopping|買う|買い|売る|選ぶ|選択|値段|値引
+Crowd|人々|人群|群衆|群|大勢|集合|集ま
+Person|人|者|人物|個人|市民|住民
+Human behavior|行動|態度|振る舞|習慣|行為|性格|反応
+Facial expression|顔|表情|感情|性格|気持|感心|驚
+Decision-making|決定|意志|決め|判断|選択|選ぶ|決心
+Cooperation|共同|共に|支援|助け|援助|支える|支援
+Obstacle|障害|妨げ|邪魔|阻害|障壁|困難
+Success|成功|達成|勝利|成果|到達
+Failure|失敗|不成功|敗北|誤|間違|ミス
+Goal setting|目標|目的|狙い|意図|計画|方針|戦略
+Planning|計画|準備|予定|方法|手段|案|政策|取り組
+Choice|選択|選ぶ|選び|好む|好み|選出
+Comparison|比較|異なる|違い|同じ|共通|差|対照|類似
+Classification|分類|種類|区別|分け|分類|種別|グループ
+Quantity|量|数量|程度|少量|多量|多数|割合|部分
+Time|時|瞬間|間|以前|以後|同時|現在|未来|過去
+Jigsaw puzzle|要素|構成|部分|全体|組み合|構成|統合
+Chain|連鎖|関係|関連|結合|つなが|連続|連結
+Question mark|疑問|疑|問い|質問|不明|謎|推測
+Open book|理解|学ぶ|知る|知識|意味|説明|覚え
+Perspective (graphical)|視点|見方|観点|考え|観念|概念|意見|見解
+Information|情報|通知|知らせ|報告|内容|伝達
+Checklist|確認|要件|条件|基準|必要|義務|規定|責任
+Theatre|役割|役|演じ|ふり
+Treasure|宝|貴重|財宝
+Fashion|流行|おしゃれ|服装
+Trade|貿易|輸出|輸入
+Invoice|勘定|請求|料金|費用
+Injury|けが|傷|損害|痛む|痛み|害|負傷
+Footpath|歩き|歩く|放浪|さまよ|散策|ぶらつ
+Avoidance|避け|回避|免れ
+Magnifying glass|調べ|確か|点検|見極|確認|注目
+Elevator|持ち上|高め|引き上|上げ|上げる
+Water pouring|注ぐ|こぼ|浸|漏れ|沈め|浸す
+Exploration|探検|探求|発見|探索
+Stage (theatre)|場面|現れ|現す|登場|演じ|見せ
+Sharing|分け合|共有|分担
+Graduation|卒業|修了|学位|成績|学年
+Ageing|年配|年齢|年老|老|成熟|年長|若い
+Question mark|不思議|疑う|疑問|推定|予想|思う|ようだ
+Focus (optics)|焦点|集中
+Soil|地面|土壌|土|地表
+Flower|咲|花
+Mirror|反射|映る|映す|反映
+Etiquette|礼儀|丁寧|礼
+Loneliness|孤独|寂し|孤立
+Beauty|美し|醜|見事|素晴
+Trophy|優位|優れ|利点|名声|賞
+Check mark|正しい|正確|正誤|適切
+Thickness|薄い|厚い|細い|厚さ|幅
+Rope|きつい|緩い|ゆるい|縛る|締め|束縛|固く
+Raw food|生の|未加工|腐る|腐っ
+Empty set|空の|空っぽ|欠如|欠け|不足
+Variation|異な|変わ|変える|変動|変化|さまざま
+Odd one out|異例|風変わり|珍し|異常|特殊
+Addition|加え|追加|足す
+Subtraction|引く|減ら|減じ
+Anniversary|記念|周年
+Modern architecture|現代|近代|最新
+Loan|借り|貸し|貸す|借金
+Wheel|車輪|輪
+Greeting|挨拶|あいさつ|歓迎
+Restaurant|注文|予約
+Line (geometry)|列|線|一列|境目
+Musical tuning|調律|曲|調子|旋律
+Alphabet|語彙|つづり|綴り|スペル|単語
+Anger|腹|怒|いらいら|うるさ|迷惑
+Compassion|同情|哀れ|憐|親切|慈悲
+Cause and effect|原因|理由|結果|きっかけ
+Balance scale|ちょうど|等しい|平等
+Nearly|ほとんど|わずか|僅か
+Exception|例外|除いて|別に
+Dice|賭|賭け|偶然|運命
+Challenge|挑戦|困難|難
+Rest|休|休憩|休止|休む
+Exhaustion|疲|疲労|消耗|疲れ
+Muscle|筋肉|筋
+Tongue|舌
+Blood donation|血|出血
+Charity (practice)|慈善|福祉|寄付
+Employment|雇|賃金|給与|給料|採用|勤
+Edge|端|縁|へり|ふち|境
+Explosion|爆発|破裂|噴出|吹き出
+Stretching|伸ば|伸び|広げ|延び|延ば|拡張
+Door latch|固定|留め|留ま
+Bending|曲げ|曲が|反る|屈
+Human eye|見つめ|ちら|一瞥|視線|眺め|見える
+Tripping|つまず|よろめ
+Dragging|引きず|引っ張
+Leaning|寄りかか|傾く|傾け
+Scratch|ひっか|かく|擦り
+Bowing|おじぎ|お辞儀
+Nod (gesture)|うなず|頷
+Sigh|ため息
+Paper folding|折る|折り|折りたた|畳
+Hanging|つるす|吊|掛け
+Door|放つ|放す|解放|取り除|撤去
+Skipping|飛ば|省く
+Cooking|かき混ぜ|混ぜ|磨く
+Memory|記憶|思い出|思い起こ|回想
+Abandonment|捨て|放棄|見捨
+Layer|層|重ね
+Shallow water|浅い|浅
+Narrow passage|狭い|狭
+Vacant lot|空き|空席|空室
+Uniqueness|独特|唯一|独自|独創
+Ruler|測る|測定|寸法
+Division|分裂|分割|分ける|区切
+Arrangement|並べ|配置|整え
+Accident|事故|偶然|過失
+Clock|以前|前の|後で|最近|直ちに|すぐ|即|急
+Barter|交換|替え|代替|代わ
+Delivery (commerce)|届け|配送|配達
+Magic (illusion)|だま|欺|策略|トリック|錯覚|幻
+Cleaning|拭|掃く|清掃|拭く|拭き|汚れ
+Divorce|離婚|別れる|分離
+Distance|遠い|遠く|距離|離れ
+Poetry|詩|格言|ことわざ|引用|文芸
+Proof|証明|証拠|立証
+Absorption|吸収|吸い
+Confusion|混乱|困惑|戸惑
+Arrogance|自慢|傲慢|尊大
+Offence (law)|無視|侮辱|侵害|違反|不正
+News media|メディア|報道|新聞|通信
+Possibility|可能性|可能|おそらく|多分|たぶん|ひょっと
+Foundation (engineering)|基礎|土台|基盤|基づ|根拠
+Unification|統一|統合
+Sword|剣|刀
+Theft|盗|強奪
+Car crash|衝突|事故|激突
+Floating|浮か|浮く|浮遊
+Bouncing|跳ね|弾む|跳ぶ
+Metamorphosis|変身|変形|変換|変容
+Lock|保証|確保|確実|守る
+Wealth|豊か|裕福|富|繁栄
+Grasp|つかむ|掴|握|捕ら
+Encounter|出会|遭遇
+Emergence|現れ|出現
+School term|学期|学年
+Fingerprint|識別|特定|身元
+Cultivation|栽培|耕|培う
+Spider web|クモ|網|巣
+Horror|恐ろ|ぞっと|ひど|悲惨|残酷
+Dim light|鈍い|退屈|ぼんやり
+Rot|腐|腐敗
+Scale model|巨大|広大|巨大な|莫大|膨大|小さな|小さい
+Steep slope|急な|急斜面|急激
+Number|数多|多数|たくさん
+Shelter|避難|避難所|保護|避難する
+Distribution|配布|配分|配る
+Moral philosophy|善|悪|邪悪|道徳|倫理
+Anger|激怒|怒り|気性
+Procedure|手順|手続|処置
+Infinity|絶対|永遠|無限
+Mortality rate|死亡|死|死亡率
+Immune system|免疫|免疫力
+Digestion|消化
+Spine|脊髄|背骨|脊椎
+Abuse|虐待|乱用|悪用
+Bias|偏り|偏見|先入観
+Colony|植民|植民地
+Embassy|大使|使節|外交
+Real estate|不動産|土地|財産
+Merge (traffic)|合併|融合|合体|結合
+Framework|枠組|枠
+Quarrel|口論|けんか|喧嘩
+Surrender|降伏|降伏する
+Distortion|歪|ゆが|歪曲|ぼや
+Constraint|制約|拘束|制限
+Compression|絞|圧縮|押し込|圧迫
+Soaking|浸す|浸か|染み込
+Hug|抱き|抱擁|抱く
+Spinning|回転|回す|回る
+Break (work)|中断|止む|やめ|終了
+Fertility|肥沃|豊饒|生殖
+Maturity|成熟|熟し|成長
+Tidiness|きちん|整然|きれい
+Wild animal|荒|野蛮|獰猛|粗野
+Inheritance|遺産|相続|受け継
+Bond (finance)|債券|絆
+Event venue|会場|開催地
+Oath|誓|誓約
+Paradox|逆説|矛盾
+Pleading|懇願|嘆願|哀願
+Hatch|孵化|かえる
+Token coin|硬貨|代用|しるし
+Cue (theatrical)|合図|きっかけ
+Quest|探求|冒険|探索
+Sober|しらふ|酔っていない
+Obsession|取りつか|執着|夢中
+Futility|無駄|無益
+Hollow|空洞|くぼ|うわべ
+Audience|観客|聴衆|聞き手|見物
+Retail clerk|店員|販売員
+Support (structure)|支持|支柱|支え|援護
+Repair|修理|直す|修繕
+Representation (arts)|代表|象徴|表す
+Degree (angle)|度|角度
+Fault (geology)|欠点|過失|落ち度|せい
+Brilliance|輝か|輝く|優秀
+Comfort|快適|心地|楽な
+Convenience|便利|都合
+Similarity|似て|似た|類似
+Suit|スーツ|ふさわ|合う|似合
+Minute|分間|分の|ちょっと|寸前|一瞬
+Yard (land)|庭|ヤード
+Cartoon|漫画|マンガ
+Crying|泣|涙
+Hate|嫌|憎
+Satisfaction|満足|満た|納得
+Demand|要求|要請|求め
+Praise|褒|ほめ|称賛|賞賛|賛美
+Honor|名誉|栄誉|尊敬
+Target|狙|目指|的
+Trial|試し|試練|試み
+Famine|飢|飢餓|飢饉
+Cancer|がん|癌
+Cough|せき|咳
+Syncope (medicine)|気絶|失神
+Stiffness|硬直|こわば|固い|硬さ
+Perspiration|汗
+Volunteering|志願|ボランティア|自発
+Abolitionism|廃止|廃絶|根絶|撤廃
+Income|収入|所得
+System|システム|体系|制度|組織
+Attachment|添付|取り付け|くっつけ
+Enemy|敵|敵対
+Vehicle|車両|乗り物|自動車
+Handle|取っ手|柄|扱う|処理
+Refusal|拒否|拒む|断る|拒絶
+Resistance|抵抗|反抗|逆ら
+Obedience|従う|従順|服従|従って
+Engagement|従事|関わ|婚約|雇う
+Bump|ぶつ|衝突
+Sneeze|くしゃみ
+Arrival|到来|到着
+Acquisition|獲得|入手|取得|得る
+Scholarship|奨学|奨学金
+Hypothesis|仮定|想定|推測|仮説
+Notice|気づ|気付|気がつ
+Weed|雑草|草
+Atmosphere|大気|雰囲気
+Independence|独立|自立|自主
+Clumsiness|ぎこち|不器用|やりにく
+Foreigner|外国人|異邦
+Fragment|破片|断片
+Stereotype|典型|代表的
+Volume|容積|体積|巻|音量
+Dozen|ダース
+Match (fire)|マッチ
+Envelope|封筒|封
+Nap|昼寝|仮眠
+Dye|染料|染める
+Subscription|購読|登録
+Bitterness|苦い|苦味
+Aisle|通路|通り道
+Height|高さ|身長
+Broadcasting|放送|放映
+Fascination|魅了|魅力|魅惑
+Affection|好き|好意|愛情
+Alarm|警報|目覚まし
+Frustration|いらだ|苛立|挫折
+Jealousy|嫉妬|ねた
+Shame|恥|恥ず
+Oxygen|酸素
+Chemical compound|化合物|化合
+Solid|固体|物質
+Pregnancy|妊娠|妊婦
+Infection|感染|伝染
+Ankle|足首|くるぶし
+Forehead|額|ひたい
+Chin|あご|顎
+Skeleton|骨格|骸骨
+Authority|権威|権限|当局
+Insurance|保険
+Poverty|貧困|貧しい|貧乏
+Foundation (institution)|設立|創立
+Minister (government)|大臣|牧師
+Prison|刑務所|牢|監獄
+Military|軍隊|軍|兵士
+Domination|支配|制圧
+Orphan|孤児
+Applause|拍手
+Casting (manufacturing)|鋳|鋳造|投げる
+Perseverance|耐える|がまん|我慢
+Possession|所有|持って
+Philosophy|哲学
+Middle|中間|中級
+Desert|砂漠
+Coral reef|サンゴ|珊瑚|岩礁
+Kitten|子猫|こねこ
+Beast|獣
+Animal breeding|繁殖|品種
+Mental health|狂|正気
+Sphere|球|球体
+Neutrality|中立
+Potential energy|潜在|潜む
+Maximum and minimum|最大|最小
+Brick|レンガ|煉瓦
+Pole|棒|柱
+Superstition|迷信
+Statue|像|彫像
+Funeral|葬儀|葬式
+Islam|イスラム|イスラーム
+Enthusiasm|熱意|熱心|熱中
+Temptation|誘惑|誘う
+Curse|呪|のろ
+Approximation|およそ|概算|約|ほぼ
+Citation|引用|引き合
+Particle|粒子|粒
+Acid|酸
+Mold (fungus)|カビ|かび
+Sanitation|衛生|清潔
+Sucking|吸う|吸い取
+Shrug|肩をすく
+Privilege|特権|特典
+Aristocracy|貴族
+Primitive culture|原始|未開
+Senate|上院|元老
+Troop|部隊|兵
+Hostility|敵意
+Nephew and niece|甥|姪
+Driftwood|漂う|漂流
+Shrinking|縮む|縮め
+Wilting|枯れ|しおれ
+Acceleration|加速|促進
+Refrain|控える|差し控
+Induction|誘導|誘発
+Squeezing|絞る|押し
+Friction|こする|摩擦
+Host (event)|主催|主人
+Disappearance|消え|消失|姿を消
+Rattle|ガタガタ|ガラガラ
+Dormitory|寮
+Intuition|直感|直観
+Drought|干ばつ|干魃|旱魃
+Irrigation|灌漑|かんがい
+Thermal energy|熱の|熱に関
+Roar|ほえる|吠|うな
+Habitat|生息|住み|生育
+Owl|フクロウ|ふくろう
+Skull|頭蓋|どくろ
+Competence|有能|能力
+Trait|特性|特徴|特質
+Prompt|促す|促し|迅速|即座
+Barren land|不毛|荒れ地
+Rag|ぼろ|ボロ
+Outrage|憤慨|憤り|とんでも
+Taming|飼いなら|手なずけ
+Rust|さび|錆
+Dawn|夜明け|明け方
+Tomb|墓
+Legend|伝説|言い伝え
+Prose|散文
+Dread|恐れ|恐怖
+Arousal|呼び起こ|目覚め
+Humiliation|屈辱|恥を
+Utterance|発する|声を
+Resentment|憤|恨
+Incentive|励み|報奨|動機
+Thoroughness|徹底|徹底的
+Plunge|突っ込|飛び込
+Evaporation|蒸発
+Kidnapping|誘拐
+Smuggling|密輸
+Lure|誘い込|おびき
+Enlightenment|啓蒙|悟り
+Thrust|突き刺|押しつけ
+Embodiment|具現|具体化
+Diabetes|糖尿
+Subordination|部下|下位
+Bribery|賄賂|わいろ
+Conspiracy|陰謀
+Odor|臭|におい|匂
+Meadow|草地|牧草地
+Hemisphere|半球
+Lump|しこり|塊
+Anecdote|逸話|秘話
+Verge|瀬戸際
+Feudalism|封建
+Complementary colors|補完|相補
+Masculinity|男性的
+Fable|寓話|素敵
+Proficiency|熟達|熟練
+Omen|不吉|前兆
+Train station|逃す|乗り遅
+Sunshine|まばゆ|眩
+Clock|分間|中年|時分|そのあと|先行
+Compassion|残念|気の毒
+Balance scale|でさえ|公平
+Debate|言い張
+Goal setting|しようと|課題|試行
+Light|かすか
+Back pain|痛い
+Stress (biology)|対処|欲求不満
+Absenteeism|サボ|欠席
+Language learning|習得
+Rules|することになっている
+Empty chair|空いて
+Culture shock|異質
+Planning|手配
+Grief|つらい|悼
+Alarm|ぎょっと
+Choice|さもなければ|必ずしも
+Conversation|率直|率率
+Value (economics)|価値
+Diplomacy|情勢|外交
+Piracy|襲う
+Shadow|日陰
+Disgust|不快
+Bouquet|束
+Brick|れんが
+Academic journal|学会誌
+Photocopier|複製
+Hammer|粉砕
+Stop sign|しなくなる
+Obstacle|厳しい
+Clumsiness|無器用
+Fashion|奇想天外|常軌
+Search and rescue|回収|取り戻
+Family|きずな
+Decision-making|故意

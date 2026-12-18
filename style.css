@@ -785,6 +785,50 @@ body.dark #meaning, body.dark #etymology {
 #etymology {
   line-height: 1.65;
   overflow-wrap: anywhere;
+  padding: 16px;
+}
+#etymology h3 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 16px;
+}
+#etymologyStory, #etymologyMemory {
+  margin: 8px 0;
+  white-space: pre-line;
+}
+#etymologyMemory {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  font-size: 13px;
+}
+#etymologyFigure {
+  margin: 14px 0 10px;
+}
+#etymologyImage {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 50vw, 250px);
+  object-fit: contain;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+#etymologyImage.hidden {
+  display: none;
+}
+#etymologyCaption {
+  font-size: 12px;
+  margin: 6px 0;
+  color: var(--text-sub);
+}
+#etymology a {
+  font-size: 11px;
+  color: var(--text-sub);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+#etymologyImageLicense {
+  margin-left: 8px;
 }
 
 .correct {

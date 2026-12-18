@@ -1,10 +1,11 @@
-const CACHE_NAME = 'leap-cache-v16';
+const CACHE_NAME = 'leap-cache-v17';
 const urlsToCache = [
   './',
   './index.html',
   './style.css',
   './script.js',
   './etymology.js',
+  './etymology-details.js',
   './pronunciations.js',
   './manifest.json',
   './クイズ正解2.mp3',
