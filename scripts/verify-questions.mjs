@@ -69,15 +69,24 @@ const images=vm.runInContext('etymologyImages',context);
 const exampleImages=vm.runInContext('exampleImages',context);
 const exampleAssets=vm.runInContext('exampleImageAssets',context);
 assert.equal(Object.keys(exampleImages).length,all.length);
+const usedExamplePages=new Set(), usedExampleUrls=new Set();
 for(const q of all){
  const selection=exampleImages[q.wordNo+'|'+q.sentence];
+ assert.notEqual(selection,undefined,`Unregistered question ${q.wordNo}`);
+ if(selection===null) continue;
  assert(selection?.caption && !selection.caption.includes('意味を思い出すため'),`Missing caption ${q.wordNo}`);
  const picture=exampleAssets[selection.image]||images[selection.image];
  assert(picture?.url && picture.page && picture.license,`Missing example image ${q.wordNo}`);
+ assert(!usedExamplePages.has(picture.page) && !usedExampleUrls.has(picture.url),`Reused image: ${q.wordNo}`);
+ usedExamplePages.add(picture.page); usedExampleUrls.add(picture.url);
 }
-for(const n of [572,615,1214]){
+for(const n of [572,615,634,872,1095,1214]){
  const selections=all.filter(q=>q.wordNo===n).map(q=>exampleImages[q.wordNo+'|'+q.sentence].image);
  assert.equal(new Set(selections).size,selections.length,`Distinct pictures for senses of ${n}`);
+}
+for(const [n,meaning,image] of [[634,'あくびをする','yawning'],[634,'あくび','yawn-noun'],[872,'（〜に）満足して','happy-at-work'],[872,'中身','bag-contents'],[1095,'特性','dissolving-sugar'],[1095,'所有地','private-property'],[1095,'財産','patent']]){
+ const q=all.find(q=>q.wordNo===n && q.meaning===meaning);
+ assert.equal(exampleImages[q.wordNo+'|'+q.sentence].image,image);
 }
 const identifyImages=all.filter(q=>q.wordNo===1214).map(q=>exampleImages[q.wordNo+'|'+q.sentence]);
 assert.equal(identifyImages.find(s=>s.caption.includes('指紋')).image,'35d66d723e0a4e3a');
@@ -85,7 +94,7 @@ assert.equal(exampleImages['1214|(   ) with that character'].image,'movie-empath
 assert.match(exampleImages['1214|(   ) with that character'].caption,/感情移入/);
 for(const q of all){
  const selection=exampleImages[q.wordNo+'|'+q.sentence];
- if(selection.image==='35d66d723e0a4e3a'){
+ if(selection?.image==='35d66d723e0a4e3a'){
   assert.match(q.jp,/指紋|鑑識|身元/,`Fingerprint image used for unrelated example ${q.wordNo}`);
  }
 }
@@ -166,7 +175,7 @@ for(const mode of ['jaToEn','enToJa']){
  assert(!el('exampleImagePanel').classList.contains('hidden'));
  assert(el('quiz').classList.contains('with-example-image'));
  assert(el('etymology').classList.contains('hidden'));
- assert.match(el('exampleImageCaption').textContent,/靴/);
+ assert.match(el('exampleImageCaption').textContent,/誘惑.*我慢/);
  assert.match(el('exampleImage').src,/^https:\/\/images\.pexels\.com\//);
  assert.match(el('exampleImageSource').href,/^https:\/\/www\.pexels\.com\//);
  el('exampleImage').onerror();
@@ -178,6 +187,15 @@ for(const mode of ['jaToEn','enToJa']){
  assert(el('exampleImagePanel').classList.contains('hidden'));
  assert(!el('quiz').classList.contains('with-example-image'));
 }
+direction='jaToEn';
+el('imageToggle').checked=true;
+el('imageToggle').listeners.change();
+vm.runInContext('startQuizWithWords(getAllWords().filter(e=>e.wordNo===31))',context);
+el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
+el('judgeBtn').onclick();
+assert(el('exampleImagePanel').classList.contains('hidden'));
+assert(!el('quiz').classList.contains('with-example-image'));
+for(const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
 el('settingsPanel').classList.add('hidden');
 el('settingsToggle').listeners.click();
 assert(!el('settingsPanel').classList.contains('hidden'));
