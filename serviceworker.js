@@ -1,4 +1,4 @@
-const CACHE_NAME = 'leap-cache-v23';
+const CACHE_NAME = 'leap-cache-v24';
 const urlsToCache = [
   './',
   './index.html',
@@ -11,7 +11,9 @@ const urlsToCache = [
   './manifest.json',
   './クイズ正解2.mp3',
   './images/logo.png',
-  './images/月のアイコン.png',
+  './images/lucide-settings.svg',
+  './images/lucide-moon.svg',
+  './images/lucide-sun.svg',
   './images/icon-192.png',
   './images/icon-512.png'
 ];

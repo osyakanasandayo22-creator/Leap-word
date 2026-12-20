@@ -35182,13 +35182,10 @@ const units = {
 
   // テーマ切り替え
   if (themeToggle) {
-    const moonIconPath = "images/月のアイコン.png";
     const setThemeIcon = isDark => {
-      if (isDark) {
-        themeToggle.textContent = "☀";
-        return;
-      }
-      themeToggle.innerHTML = `<img src="${moonIconPath}" alt="月アイコン" class="theme-icon">`;
+      const label = isDark ? "ライトテーマに切り替え" : "ダークテーマに切り替え";
+      themeToggle.setAttribute("aria-label", label);
+      themeToggle.setAttribute("title", label);
     };
 
     const savedTheme = localStorage.getItem("theme") || "light";

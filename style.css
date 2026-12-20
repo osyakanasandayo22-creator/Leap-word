@@ -139,6 +139,10 @@ body.dark #logoImg {
 }
 
 .settings-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   width: 100%;
   max-width: 320px;
   padding: 11px 18px;
@@ -372,11 +376,27 @@ body.dark .toggle input[type="checkbox"]:checked::after {
   border-color: var(--border-strong);
 }
 
-.icon-toggle .theme-icon {
+.settings-icon, .icon-toggle .theme-icon {
+  display: inline-block;
+  flex: 0 0 auto;
   width: 20px;
   height: 20px;
-  object-fit: contain;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
   pointer-events: none;
+}
+
+.settings-icon {
+  --icon: url("images/lucide-settings.svg");
+}
+
+.icon-toggle .theme-icon {
+  --icon: url("images/lucide-moon.svg");
+}
+
+body.dark .icon-toggle .theme-icon {
+  --icon: url("images/lucide-sun.svg");
 }
 
 .app-modal {
