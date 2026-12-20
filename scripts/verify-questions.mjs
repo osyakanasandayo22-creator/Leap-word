@@ -72,11 +72,10 @@ assert.equal(Object.keys(exampleImages).length,all.length);
 const usedExamplePages=new Set(), usedExampleUrls=new Set();
 for(const q of all){
  const selection=exampleImages[q.wordNo+'|'+q.sentence];
- assert.notEqual(selection,undefined,`Unregistered question ${q.wordNo}`);
- if(selection===null) continue;
+ assert(selection,`Unregistered question ${q.wordNo}`);
  assert(selection?.caption && !selection.caption.includes('意味を思い出すため'),`Missing caption ${q.wordNo}`);
  const picture=exampleAssets[selection.image]||images[selection.image];
- assert(picture?.url && picture.page && picture.license,`Missing example image ${q.wordNo}`);
+ assert(picture?.url && picture.page && picture.license && picture.artist,`Missing example image ${q.wordNo}`);
  assert(!usedExamplePages.has(picture.page) && !usedExampleUrls.has(picture.url),`Reused image: ${q.wordNo}`);
  usedExamplePages.add(picture.page); usedExampleUrls.add(picture.url);
 }
@@ -190,12 +189,17 @@ for(const mode of ['jaToEn','enToJa']){
 direction='jaToEn';
 el('imageToggle').checked=true;
 el('imageToggle').listeners.change();
-vm.runInContext('startQuizWithWords(getAllWords().filter(e=>e.wordNo===31))',context);
+context.unassignedQuestion=all[0];
+const unassignedKey=context.unassignedQuestion.wordNo+'|'+context.unassignedQuestion.sentence;
+const originalSelection=exampleImages[unassignedKey];
+exampleImages[unassignedKey]=null;
+vm.runInContext('startQuizWithWords([unassignedQuestion])',context);
 el('answerInput').value=vm.runInContext('getCorrectAnswer(currentUnit[0])',context);
 el('judgeBtn').onclick();
 assert(el('exampleImagePanel').classList.contains('hidden'));
 assert(!el('quiz').classList.contains('with-example-image'));
 for(const {callback} of pending.splice(0).sort((a,b)=>a.delay-b.delay)) callback();
+exampleImages[unassignedKey]=originalSelection;
 el('settingsPanel').classList.add('hidden');
 el('settingsToggle').listeners.click();
 assert(!el('settingsPanel').classList.contains('hidden'));

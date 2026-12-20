@@ -35381,7 +35381,13 @@ homeBtn.onclick = async () => {
     exampleImageSourceEl.href = picture.page;
     exampleImageLicenseEl.textContent = picture.license;
     exampleImageLicenseEl.href = picture.licenseUrl || picture.page;
+    let triedOriginal = false;
     exampleImageEl.onerror = () => {
+      if (picture.originalUrl && !triedOriginal) {
+        triedOriginal = true;
+        exampleImageEl.src = picture.originalUrl;
+        return;
+      }
       exampleImageEl.classList.add("hidden");
       exampleImageCaptionEl.textContent = selection.caption + "（画像は出典リンクから確認できます）";
       exampleImageCreditsEl.open = true;
