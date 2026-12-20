@@ -904,6 +904,7 @@ body:has(#quiz:not(.hidden)) {
 
 html:has(#quiz:not(.hidden)) {
   scrollbar-gutter: stable;
+  overflow-x: clip;
 }
 
 #quiz {
@@ -1066,6 +1067,10 @@ html:has(#quiz:not(.hidden)) {
 }
 
 @media (max-width: 759px) {
+  html:has(#quiz:not(.hidden)) {
+    scrollbar-gutter: auto;
+  }
+
   body:has(#quiz:not(.hidden)) {
     padding-inline: 10px;
     padding-bottom: calc(72px + env(safe-area-inset-bottom));
@@ -1129,6 +1134,11 @@ html:has(#quiz:not(.hidden)) {
 
   #quiz.with-example-image:has(#etymology:not(.hidden)) .quiz-layout {
     grid-template-rows: auto minmax(170px, 1fr) auto;
+  }
+
+  #quiz.with-example-image:has(#etymology:not(.hidden)) #etymology {
+    max-height: 26svh;
+    overflow-y: auto;
   }
 
   #exampleImagePanel {
