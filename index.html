@@ -114,10 +114,10 @@
   </div>
 </div>
 <div id="quiz" class="screen hidden">
-  <p id="progress"></p>
-
-  <!-- コンボ表示（問題文と重ならない位置） -->
-  <div id="comboDisplay" class="combo-display hidden" aria-hidden="true"></div>
+  <div class="quiz-header">
+    <p id="progress"></p>
+    <div id="comboDisplay" class="combo-display hidden" aria-hidden="true"></div>
+  </div>
 
   <div class="quiz-layout">
   <div class="card">
@@ -136,29 +136,21 @@
     </div>
 
     <div class="answer-area">
+      <div class="answer-entry">
         <input id="answerInput" />
         <button id="judgeBtn">判定</button>
+      </div>
+      <div class="answer-feedback">
         <div id="result"></div>
         <div id="matchRate" class="hidden match-rate"></div>
-        <div id="meaning" class="hidden"></div>
-        <section id="etymology" class="hidden" aria-label="語源">
-          <h3>語源</h3>
-          <p id="etymologyStory"></p>
-          <a id="etymologySource" target="_blank" rel="noopener noreferrer">語源の原典</a>
-        </section>
       </div>
-
-    <div class="controls">
-        <button id="homeBtn" class="home-btn" aria-label="ホームへ戻る">🏠</button>
-        <button id="speakBtn" class="btn-speak hidden">🔊</button>
-        <button id="nextBtn" class="btn-next hidden">▶</button>
-    </div>
-      
+        <div id="meaning" class="hidden"></div>
+      </div>
   </div>
 
   <aside id="exampleImagePanel" class="hidden" aria-label="用例の画像">
     <figure id="exampleImageFigure">
-      <img id="exampleImage" alt="" decoding="async" referrerpolicy="no-referrer">
+      <img id="exampleImage" alt="" draggable="false" decoding="async" referrerpolicy="no-referrer">
       <figcaption id="exampleImageCaption"></figcaption>
       <details id="exampleImageCredits">
         <summary>画像出典</summary>
@@ -167,6 +159,17 @@
       </details>
     </figure>
   </aside>
+  <section id="etymology" class="hidden" aria-label="語源">
+    <h3>語源</h3>
+    <p id="etymologyStory"></p>
+    <a id="etymologySource" target="_blank" rel="noopener noreferrer">語源の原典</a>
+  </section>
+  </div>
+
+  <div class="controls">
+    <button id="homeBtn" class="home-btn" aria-label="ホームへ戻る">🏠</button>
+    <button id="speakBtn" class="btn-speak hidden" aria-label="読み上げ">🔊</button>
+    <button id="nextBtn" class="btn-next hidden" aria-label="次の問題">▶</button>
   </div>
 
   <!-- 全画面FX（判定時にだけ表示） -->

@@ -35294,6 +35294,8 @@ homeBtn.onclick = async () => {
     meaningEl.classList.add("hidden");
     hideEtymology();
     hideExampleImage();
+    quiz.classList.toggle("image-mode", imageToggle.checked);
+    quiz.classList.toggle("reading-mode", pronunciationToggle.checked);
     showPronunciation(q, quizDirection === "enToJa" && pronunciationToggle.checked);
 
     matchRateEl?.classList.add("hidden");
@@ -35336,7 +35338,8 @@ homeBtn.onclick = async () => {
 
     const numberLabel = q.number ? `No.${q.number} ` : "";
     progress.textContent = `${numberLabel}${currentIndex + 1} / ${currentUnit.length}`;
-    input.focus();
+    window.scrollTo?.(0, 0);
+    input.focus({ preventScroll: true });
   }
 
   // ====== Word Animation helpers ======
@@ -35615,6 +35618,8 @@ homeBtn.onclick = async () => {
       const inputRect = input.getBoundingClientRect();
       const stageY = (inputRect.top - cardRect.top) + inputRect.height * 0.55;
       wordStageEl.style.top = `${stageY}px`;
+      wordStageEl.style.left = `${inputRect.left - cardRect.left + inputRect.width / 2}px`;
+      wordStageEl.style.width = `${inputRect.width}px`;
     }
 
     // mode + combo
